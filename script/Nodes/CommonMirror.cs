@@ -30,6 +30,8 @@ namespace LacieEngine.Nodes
 
 		private Vector2 _floorPoint = Vector2.Zero;
 
+		private float _mobileUpdateElapsed;
+
 		public override void _Ready()
 		{
 			base._Ready();
@@ -44,6 +46,15 @@ namespace LacieEngine.Nodes
 			if (!OverrideColorOn)
 			{
 				Color = Game.Room.Modulate;
+			}
+			if (OS.HasFeature("mobile"))
+			{
+				_mobileUpdateElapsed += delta;
+				if (_mobileUpdateElapsed < 0.033f)
+				{
+					return;
+				}
+				_mobileUpdateElapsed = 0f;
 			}
 			foreach (IReflectable mirrorReflection in Game.Room.MirrorReflections)
 			{

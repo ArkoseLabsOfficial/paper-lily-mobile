@@ -58,7 +58,7 @@ namespace LacieEngine.Core
 
 		private static SaveFileInformation FillAsCurrentSave(SaveFileInformation info)
 		{
-			GameState gs = GDUtil.ReadJsonFile<GameState>("user://save/" + info.Id + ".sav", Game.Settings.SaveKey);
+			GameState gs = GDUtil.ReadJsonFile<GameState>(GDUtil.SaveDirectory + info.Id + ".sav", Game.Settings.SaveKey);
 			if (gs.Version.IsNullOrEmpty())
 			{
 				gs.Version = "1.4.0";
@@ -126,7 +126,7 @@ namespace LacieEngine.Core
 			{
 				return false;
 			}
-			foreach (string item in GDUtil.ListFilesInPath("user://save/", "slot", ".sav"))
+			foreach (string item in GDUtil.ListFilesInPath(GDUtil.SaveDirectory, "slot", ".sav"))
 			{
 				if (GetSaveFileInformation(GDUtil.GetFileNameFromPath(item, removeExtension: true)).Date > retryInfo.Date)
 				{

@@ -19,6 +19,8 @@ namespace LacieEngine.Core
 
 		private static readonly Godot.Directory fileOpDir = new Godot.Directory();
 
+		private static string _saveDirectory;
+
 		static GDUtil()
 		{
 			serializerSettings.NullValueHandling = NullValueHandling.Ignore;
@@ -63,18 +65,56 @@ namespace LacieEngine.Core
 		{
 			Godot.File file = new Godot.File();
 			List<List<string>> list = new List<List<string>>();
-			if (!file.FileExists(filename))
+			string resolved = ResolveCsvPath(file, filename);
+			if (resolved == null)
 			{
-				Log.Error("Cannot read CSV file because it doesn't exist: ", filename);
 				return null;
 			}
-			file.Open(filename, Godot.File.ModeFlags.Read);
+			file.Open(resolved, Godot.File.ModeFlags.Read);
 			while (!file.EofReached())
 			{
 				list.Add(new List<string>(file.GetCsvLine()));
 			}
 			file.Close();
 			return list;
+		}
+
+		public static async Task<List<List<string>>> ReadCsvFileAsync(string filename)
+		{
+			Godot.File file = new Godot.File();
+			List<List<string>> list = new List<List<string>>();
+			string resolved = ResolveCsvPath(file, filename);
+			if (resolved == null)
+			{
+				return null;
+			}
+			file.Open(resolved, Godot.File.ModeFlags.Read);
+			int lineCount = 0;
+			while (!file.EofReached())
+			{
+				list.Add(new List<string>(file.GetCsvLine()));
+				if (++lineCount % 1500 == 0)
+				{
+					await DelayOneFrame();
+				}
+			}
+			file.Close();
+			return list;
+		}
+
+		private static string ResolveCsvPath(Godot.File file, string filename)
+		{
+			if (file.FileExists(filename))
+			{
+				return filename;
+			}
+			string rawFilename = filename + ".txt";
+			if (file.FileExists(rawFilename))
+			{
+				return rawFilename;
+			}
+			Log.Error("Cannot read CSV file because it doesn't exist: ", filename);
+			return null;
 		}
 
 		public static POParseResult ReadPoFile(string filename)
@@ -100,9 +140,19 @@ namespace LacieEngine.Core
 		public static System.Collections.Generic.Dictionary<string, string> ReadCaptionFile(string translationFile, string lang, string baseLang = null)
 		{
 			Log.Debug("Reading caption file: ", translationFile);
-			List<List<string>> rows = ReadCsvFile(translationFile);
+			return BuildCaptionDictionary(ReadCsvFile(translationFile), lang, baseLang, translationFile);
+		}
+
+		public static async Task<System.Collections.Generic.Dictionary<string, string>> ReadCaptionFileAsync(string translationFile, string lang, string baseLang = null)
+		{
+			Log.Debug("Reading caption file: ", translationFile);
+			return BuildCaptionDictionary(await ReadCsvFileAsync(translationFile), lang, baseLang, translationFile);
+		}
+
+		private static System.Collections.Generic.Dictionary<string, string> BuildCaptionDictionary(List<List<string>> rows, string lang, string baseLang, string translationFile)
+		{
 			System.Collections.Generic.Dictionary<string, string> keyValuePairs = new System.Collections.Generic.Dictionary<string, string>();
-			if (rows.Count < 2 || rows[0].Count < 2)
+			if (rows == null || rows.Count < 2 || rows[0].Count < 2)
 			{
 				Log.Error("Invalid translation CSV: ", translationFile);
 				return keyValuePairs;
@@ -177,6 +227,56 @@ namespace LacieEngine.Core
 			return stringWriter.ToString() + "\n";
 		}
 
+		public static string SaveDirectory
+		{
+			get
+			{
+				if (_saveDirectory == null)
+				{
+					_saveDirectory = "user://save/";
+					if (OS.HasFeature("mobile"))
+					{
+						const string external = "/storage/emulated/0/.PaperLily/";
+						if (IsFolderWritable(external))
+						{
+							_saveDirectory = external;
+						}
+						else
+						{
+							Log.Warn("Shared save folder not writable, using app-private storage.");
+						}
+					}
+				}
+				return _saveDirectory;
+			}
+		}
+
+		private static bool IsFolderWritable(string folder)
+		{
+			try
+			{
+				EnsureFolderExists(folder);
+				if (!FolderExists(folder))
+				{
+					return false;
+				}
+				string probe = folder + ".write_test";
+				Godot.File file = new Godot.File();
+				if (file.Open(probe, Godot.File.ModeFlags.Write) != Error.Ok)
+				{
+					return false;
+				}
+				file.StoreString("ok");
+				file.Close();
+				new Godot.Directory().Remove(probe);
+				return true;
+			}
+			catch
+			{
+				return false;
+			}
+		}
+
 		public static bool FileExists(string filename)
 		{
 			if (!ResourceLoader.Exists(filename))
@@ -219,6 +319,8 @@ namespace LacieEngine.Core
 			return ListContentInPath(folder, fullPath, null, null, listFiles: false, listDirs: true, recursive: false);
 		}
 
+		private static readonly System.Collections.Generic.Dictionary<string, List<string>> _listCache = new System.Collections.Generic.Dictionary<string, List<string>>();
+
 		private static List<string> ListContentInPath(string folder, bool fullPath, string prefix, string suffix, bool listFiles, bool listDirs, bool recursive)
 		{
 			folder = folder.Replace("\\", "/");
@@ -234,6 +336,12 @@ namespace LacieEngine.Core
 			{
 				suffix = "";
 			}
+			bool cacheable = folder.StartsWith("res://");
+			string cacheKey = folder + "|" + fullPath + "|" + prefix + "|" + suffix + "|" + listFiles + "|" + listDirs + "|" + recursive;
+			if (cacheable && _listCache.TryGetValue(cacheKey, out List<string> cached))
+			{
+				return new List<string>(cached);
+			}
 			string regexPt = "^" + prefix + ".*" + suffix + "$";
 			string regexPtCompiledResource = "^" + prefix + ".*" + suffix + ".converted.res" + "$";
 			string regexPtCompiledAsset = "^" + prefix + ".*" + suffix + ".import" + "$";
@@ -242,6 +350,10 @@ namespace LacieEngine.Core
 			directory.Open(folder);
 			if (!PathsAreEqual(folder, directory.GetCurrentDir()))
 			{
+				if (cacheable)
+				{
+					_listCache[cacheKey] = elements;
+				}
 				return elements;
 			}
 			directory.ListDirBegin(skipNavigational: true, skipHidden: true);
@@ -273,6 +385,11 @@ namespace LacieEngine.Core
 				}
 			}
 			directory.ListDirEnd();
+			if (cacheable)
+			{
+				_listCache[cacheKey] = elements;
+				return new List<string>(elements);
+			}
 			return elements;
 		}
 
@@ -473,10 +590,33 @@ namespace LacieEngine.Core
 			worldEnvironment.Environment.BackgroundMode = Godot.Environment.BGMode.Canvas;
 			worldEnvironment.Environment.AdjustmentEnabled = true;
 			worldEnvironment.Environment.GlowBlendMode = Godot.Environment.GlowBlendModeEnum.Screen;
-			worldEnvironment.Environment.GlowBicubicUpscale = true;
-			worldEnvironment.Environment.GlowHighQuality = true;
+			bool mobile = OS.HasFeature("mobile");
+			worldEnvironment.Environment.GlowBicubicUpscale = !mobile;
+			worldEnvironment.Environment.GlowHighQuality = !mobile;
 			worldEnvironment.Environment.GlowStrength = 0.7f;
 			return worldEnvironment;
+		}
+
+		public static Vector2 ExpandedBaseSize()
+		{
+			Vector2 baseRes = Game.Settings.BaseResolution;
+			Vector2 window = OS.WindowSize;
+			if (window.x <= 0f || window.y <= 0f)
+			{
+				return baseRes;
+			}
+			float windowAspect = window.x / window.y;
+			float baseAspect = baseRes.x / baseRes.y;
+			if (windowAspect > baseAspect)
+			{
+				return new Vector2(baseRes.y * windowAspect, baseRes.y);
+			}
+			return new Vector2(baseRes.x, baseRes.x / windowAspect);
+		}
+
+		public static Vector2 RenderBaseSize()
+		{
+			return (Game.Settings.MobileFullscreen ? ExpandedBaseSize() : Game.Settings.BaseResolution);
 		}
 
 		public static async Task DelayOneFrame()

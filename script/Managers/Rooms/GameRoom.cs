@@ -116,6 +116,38 @@ namespace LacieEngine.Rooms
 			return GetNode<Node2D>("Main");
 		}
 
+		private Rect2? _contentBounds;
+
+		public Rect2 GetContentBounds()
+		{
+			if (!_contentBounds.HasValue)
+			{
+				Rect2 bounds = new Rect2();
+				bool has = false;
+				CollectTilemapBounds(this, ref bounds, ref has);
+				_contentBounds = (has ? bounds : new Rect2(-10000000f, -10000000f, 20000000f, 20000000f));
+			}
+			return _contentBounds.Value;
+		}
+
+		private static void CollectTilemapBounds(Node node, ref Rect2 bounds, ref bool has)
+		{
+			foreach (Node child in node.GetChildren())
+			{
+				if (child is TileMap tileMap)
+				{
+					Rect2 used = tileMap.GetUsedRect();
+					if (used.Size.x > 0f && used.Size.y > 0f)
+					{
+						Rect2 rect = new Rect2(used.Position * tileMap.CellSize, used.Size * tileMap.CellSize);
+						bounds = (has ? bounds.Merge(rect) : rect);
+						has = true;
+					}
+				}
+				CollectTilemapBounds(child, ref bounds, ref has);
+			}
+		}
+
 		public virtual Node FindNodeInRoom(string nodeName)
 		{
 			if (Game.Room.RegisteredNPCs.ContainsKey(nodeName.ToLower()))

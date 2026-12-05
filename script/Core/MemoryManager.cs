@@ -26,6 +26,7 @@ namespace LacieEngine.Core
 				userCache = new Dictionary<string, Resource>();
 				_loadQueue = new Queue<string>();
 				Game.Root.AddChild(this);
+				SetProcess(true);
 			}
 		}
 
@@ -34,6 +35,14 @@ namespace LacieEngine.Core
 			if (!userCache.ContainsKey(path))
 			{
 				_loadQueue.Enqueue(path);
+			}
+		}
+
+		public override void _Process(float delta)
+		{
+			if (!_loadQueue.IsEmpty())
+			{
+				StartBackgroundLoading();
 			}
 		}
 

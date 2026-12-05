@@ -45,8 +45,35 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-      - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
+      - name: Set up Android SDK
+        # Do NOT use android-actions/setup-android@v3: it runs `sdkmanager tools`,
+        # a package that no longer exists, which fails the whole job. The
+        # ubuntu-latest image already ships a complete Android SDK, so just use
+        # it and install the build tools the exporter needs.
+        run: |
+          set -e
+          SDK="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-/usr/local/lib/android/sdk}}"
+          if [ ! -d "$SDK" ]; then
+            echo "::error::Android SDK not found at $SDK"
+            exit 1
+          fi
+          echo "ANDROID_SDK_ROOT=$SDK" >> "$GITHUB_ENV"
+          echo "ANDROID_HOME=$SDK" >> "$GITHUB_ENV"
+          # Put the SDK tools on PATH. The cmdline-tools directory is versioned
+          # (e.g. cmdline-tools/16.0), so match whatever exists.
+          for d in "$SDK"/cmdline-tools/latest/bin "$SDK"/cmdline-tools/*/bin "$SDK"/platform-tools "$SDK"/build-tools/*; do
+            if [ -d "$d" ]; then
+              echo "$d" >> "$GITHUB_PATH"
+            fi
+          done
+          SDKMANAGER="$(find "$SDK/cmdline-tools" -type f -name sdkmanager 2>/dev/null | sort | tail -1)"
+          if [ -z "$SDKMANAGER" ]; then
+            echo "::error::sdkmanager not found under $SDK/cmdline-tools"
+            exit 1
+          fi
+          echo "Using sdkmanager: $SDKMANAGER"
+          yes | "$SDKMANAGER" --licenses >/dev/null 2>&1 || true
+          "$SDKMANAGER" "platform-tools" "build-tools;34.0.0" "platforms;android-34"
 
       - name: Configure Godot editor settings (Android SDK path)
         run: |
@@ -76,16 +103,6 @@ jobs:
               -dname "CN=Android Debug,O=Android,C=US"
           fi
 
-      - name: Install Android build tools
-        run: |
-          set -e
-          SDKMANAGER="$(command -v sdkmanager || true)"
-          if [ -z "$SDKMANAGER" ]; then
-            SDKMANAGER="$ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager"
-          fi
-          yes | "$SDKMANAGER" --licenses >/dev/null 2>&1 || true
-          "$SDKMANAGER" "platform-tools" "build-tools;34.0.0"
-
       - name: Install Godot 3.5.3 Mono (headless)
         run: |
           set -e
@@ -102,15 +119,11 @@ jobs:
           set -e
           BASE="https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}-${GODOT_CHANNEL}"
           TPZ="Godot_v${GODOT_VERSION}-${GODOT_CHANNEL}_mono_export_templates.tpz"
-          wget -q "$BASE/$TPZ"
+          wget -q "$TPZ"
           mkdir -p "$HOME/.local/share/godot/templates"
           unzip -q "$TPZ" -d "$HOME/.local/share/godot/templates"
           mv "$HOME/.local/share/godot/templates/templates" \
              "$HOME/.local/share/godot/templates/${GODOT_VERSION}.${GODOT_CHANNEL}.mono"
-
-      - name: Import project (generates .import/.mono data)
-        run: |
-          "$GODOT" --path . --editor --quit || true
 
       - name: Provide GodotSharp assemblies for the C# build
         run: |
@@ -122,6 +135,61 @@ jobs:
           cp godot-mono/GodotSharp/Api/Release/*.dll ".mono/assemblies/Release/" 2>/dev/null || true
           cp godot-mono/GodotSharp/Api/Debug/*.dll   ".mono/assemblies/ExportDebug/" 2>/dev/null || true
           cp godot-mono/GodotSharp/Api/Release/*.dll ".mono/assemblies/ExportRelease/" 2>/dev/null || true
+
+      - name: Import project assets
+        # Godot 3.x imports assets on a background thread. `--editor --quit`
+        # exits after the first frame and aborts that thread on a large project,
+        # leaving .import/ incomplete (missing .oggstr/.stex files) and breaking
+        # the export with "Cannot open file 'res://.import/...'". Run the editor
+        # and wait for the import cache to settle before stopping it, retrying
+        # in case the editor exits early.
+        run: |
+          set -e
+          ogg_total=$(find . -name '*.ogg' -not -path './.import/*' | wc -l | tr -d ' ')
+          for attempt in 1 2 3; do
+            echo "=== Import attempt $attempt ==="
+            "$GODOT" --path . --editor > godot-import.log 2>&1 &
+            pid=$!
+            prev=-1
+            stable=0
+            for i in $(seq 1 240); do
+              if ! kill -0 "$pid" 2>/dev/null; then
+                echo "Godot editor exited on its own."
+                break
+              fi
+              cur=$(find .import -type f 2>/dev/null | wc -l | tr -d ' ')
+              if [ "$cur" -eq "$prev" ] && [ "$cur" -gt 0 ]; then
+                stable=$((stable + 1))
+              else
+                stable=0
+              fi
+              if [ $((i % 6)) -eq 0 ]; then
+                echo "[$((i * 10))s] imported files: $cur (stable for $((stable * 10))s)"
+              fi
+              if [ "$stable" -ge 18 ]; then
+                echo "Import settled at $cur files."
+                break
+              fi
+              prev="$cur"
+              sleep 10
+            done
+            kill "$pid" 2>/dev/null || true
+            wait "$pid" 2>/dev/null || true
+            echo "Total imported cache files: $(find .import -type f | wc -l)"
+            oggstr=$(ls .import/*.oggstr 2>/dev/null | wc -l | tr -d ' ')
+            echo "Ogg imported: $oggstr / $ogg_total"
+            if [ "$oggstr" -ge "$ogg_total" ]; then
+              break
+            fi
+            echo "Asset import incomplete; retrying."
+          done
+          # Fail fast (and clearly) if audio did not import, instead of shipping a
+          # silently silent build.
+          oggstr=$(ls .import/*.oggstr 2>/dev/null | wc -l | tr -d ' ')
+          if [ "$oggstr" -lt "$ogg_total" ]; then
+            echo "::error::Asset import is incomplete ($oggstr/$ogg_total ogg files); aborting."
+            exit 1
+          fi
 
       - name: Choose export mode
         id: mode

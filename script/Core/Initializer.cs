@@ -5,6 +5,7 @@ using System.Threading;
 using System.Threading.Tasks;
 using Godot;
 using LacieEngine.API;
+using LacieEngine.Mobile;
 using LacieEngine.Settings;
 using LacieEngine.UI;
 
@@ -27,13 +28,17 @@ namespace LacieEngine.Core
 			Log.Init();
 			Log.Info("Dependency injector initialized!");
 			TranslationServer.SetLocale(ProjectSettings.GetSetting("lacie_engine/core/translation_base_locale") as string);
-			string packPath = OS.GetExecutablePath().GetBaseDir() + "/pack/";
-			List<string> list = GDUtil.ListFilesInPath(packPath, null, ".pck", fullPath: false);
-			list.Sort();
-			foreach (string filename in list)
+			if (OS.HasFeature("mobile"))
 			{
-				Log.Info("Loading PCK file: ", filename);
-				ProjectSettings.LoadResourcePack(packPath + filename);
+				Log.Info("Mobile build: translations are embedded in the app.");
+			}
+			else if (OS.HasFeature("editor"))
+			{
+				LoadExternalPacks("res://pack/");
+			}
+			else
+			{
+				LoadExternalPacks(OS.GetExecutablePath().GetBaseDir() + "/pack/");
 			}
 			foreach (string filename2 in GDUtil.ListFilesInPath("res://definitions/config/", ".cfg"))
 			{
@@ -71,15 +76,14 @@ namespace LacieEngine.Core
 		{
 			await GDUtil.DelayOneFrame();
 			await Game.Screen.ShowLoadingScreenInstantly();
-			Task task = Task.Run(() =>
-			{
-				LoadingProc();
-			});
-			while (!task.IsCompleted)
-			{
-				await GDUtil.DelayOneFrame();
-			}
+			await LoadingProc();
+			await GDUtil.DelayOneFrame();
 			await Game.Screen.HideLoadingScreen();
+			if (OS.HasFeature("mobile"))
+			{
+				Log.Info("Enabling mobile touch controls...");
+				Game.Root.AddChild(new MobileControlsLayer());
+			}
 			Log.Info(Game.Settings.ProductName, " ", Game.Settings.ProductVersion, ", Game start!");
 			if (Game.Language.GetAvailableLanguages().Count > 1 && Game.Settings.TranslationSelected.IsNullOrEmpty())
 			{
@@ -92,28 +96,82 @@ namespace LacieEngine.Core
 			this.Delete();
 		}
 
-		private void LoadingProc()
+		private async Task LoadingProc()
 		{
 			try
 			{
 				Injector.Get<IPlatformInitializer>().Init();
 				Game.Memory.Init();
-				SystemPreload();
-				Inputs.Init();
-				Game.Core.InitPersistentState();
-				Log.Info("Initializing modules...");
-				Injector.GetAll<IModule>().ForEach((IModule module) =>
+				await GDUtil.DelayOneFrame();
+				if (OS.HasFeature("mobile"))
 				{
-					module.Init();
-				});
+					Log.Info("Mobile build: skipping system preload.");
+					await ApplyMobileShaderQuality();
+					GDUtil.EnsureFolderExists(GDUtil.SaveDirectory);
+				}
+				else
+				{
+					SystemPreload();
+				}
+				await GDUtil.DelayOneFrame();
+				Inputs.Init();
+				await GDUtil.DelayOneFrame();
+				Game.Core.InitPersistentState();
+				await GDUtil.DelayOneFrame();
+				Log.Info("Initializing modules...");
+				foreach (IModule module in Injector.GetAll<IModule>())
+				{
+					if (module is IAsyncModule asyncModule)
+					{
+						await asyncModule.InitAsync();
+					}
+					else
+					{
+						module.Init();
+					}
+					await GDUtil.DelayOneFrame();
+				}
 				Log.Info("Modules initialized!");
+				await GDUtil.DelayOneFrame();
 				Log.Info("Initializing language...");
 				Game.Language.LoadLanguage(Game.Settings.TranslationSelected);
+				await GDUtil.DelayOneFrame();
 				Game.Settings.ApplyAll();
 			}
 			catch (Exception exception)
 			{
 				Log.Exception(exception, "An error occurred while initializing the game.");
+			}
+		}
+
+		private static void LoadExternalPacks(string packPath)
+		{
+			List<string> list = GDUtil.ListFilesInPath(packPath, null, ".pck", fullPath: false);
+			list.Sort();
+			foreach (string filename in list)
+			{
+				Log.Info("Loading PCK file: ", filename);
+				ProjectSettings.LoadResourcePack(packPath + filename);
+			}
+		}
+
+		private static async Task ApplyMobileShaderQuality()
+		{
+			foreach (string materialPath in GDUtil.ListFilesInPath("res://resources/material/", ".tres"))
+			{
+				if (!materialPath.ToLower().Contains("water"))
+				{
+					continue;
+				}
+				ShaderMaterial material = GD.Load<ShaderMaterial>(materialPath);
+				if (material == null)
+				{
+					continue;
+				}
+				if (WaterShaderFix.Apply(material))
+				{
+					await GDUtil.DelayOneFrame();
+				}
 			}
 		}
 

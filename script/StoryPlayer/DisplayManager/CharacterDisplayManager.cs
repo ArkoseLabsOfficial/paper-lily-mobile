@@ -7,9 +7,9 @@ namespace LacieEngine.StoryPlayer
 {
 	public class CharacterDisplayManager
 	{
-		private static readonly Vector2 CharLeftVisiblePos = new Vector2(0f, 0f);
+		private static Vector2 CharLeftVisiblePos => new Vector2(0f, 0f);
 
-		private static readonly Vector2 CharRightVisiblePos = new Vector2(640f, 0f);
+		private static Vector2 CharRightVisiblePos => new Vector2(GDUtil.RenderBaseSize().x, 0f);
 
 		private const float CharAnimationDisplacement = 50f;
 
@@ -174,6 +174,18 @@ namespace LacieEngine.StoryPlayer
 		public bool IsCharacterSet(string characterId)
 		{
 			return characterLocations.ContainsKey(characterId);
+		}
+
+		public void RefreshLayout()
+		{
+			if (curCharLeft != null && curCharLeftNode.IsValid())
+			{
+				curCharLeftNode.RectPosition = CharLeftVisiblePos;
+			}
+			if (curCharRight != null && curCharRightNode.IsValid())
+			{
+				curCharRightNode.RectPosition = CharRightVisiblePos;
+			}
 		}
 
 		private void AnimateInLeft(Texture newTexture)

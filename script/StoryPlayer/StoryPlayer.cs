@@ -112,6 +112,8 @@ namespace LacieEngine.StoryPlayer
 			nTransitionOverlay = GetNode("TransitionOverlay") as Control;
 			nFadeOverlay = GetNode("FadeOverlay") as ColorRect;
 			nFlashOverlay = GetNode("FlashOverlay") as ColorRect;
+			nFadeOverlay.SetAnchorsAndMarginsPreset(Control.LayoutPreset.Wide);
+			nFlashOverlay.SetAnchorsAndMarginsPreset(Control.LayoutPreset.Wide);
 			nDialogueFrame = Game.Settings.UiProvider.MakeDialogueBox();
 			nFrame.AddChild(nDialogueFrame);
 			nContinueIndicator2 = MakeContinueIndicator();
@@ -333,6 +335,13 @@ namespace LacieEngine.StoryPlayer
 		{
 			Characters.HideAllCharacters();
 			UI.HideDialogueBox();
+		}
+
+		public void RefreshLayout()
+		{
+			UI.RefreshLayout();
+			Characters.RefreshLayout();
+			CG.RefreshLayout();
 		}
 
 		public void SetNextBlockEnd()

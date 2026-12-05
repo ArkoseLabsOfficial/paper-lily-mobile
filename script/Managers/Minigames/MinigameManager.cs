@@ -26,7 +26,7 @@ namespace LacieEngine.Minigames
 			Game.InputProcessor = Inputs.Processor.None;
 			MinigameResource minigameRes = GD.Load<MinigameResource>("res://resources/minigame/" + file + ".tres");
 			nMinigameContainer = GDUtil.MakeNode<CenterContainer>("MinigameContainer");
-			nMinigameContainer.RectPosition = new Vector2(0f, Game.Settings.BaseResolution.y);
+			nMinigameContainer.RectPosition = new Vector2(0f, GDUtil.RenderBaseSize().y);
 			nMinigameContainer.SetAnchorsAndMarginsPreset(Control.LayoutPreset.Wide);
 			minigame = minigameRes.MakeMinigame();
 			nMinigameContainer.AddChild(minigame.Node);
@@ -39,7 +39,7 @@ namespace LacieEngine.Minigames
 			{
 				Game.Screen.DarkenScreen();
 				Game.Screen.AddToLayer(IScreenManager.Layer.Minigame, nMinigameContainer);
-				LacieAnimation animation = new SlideInBottomAnimation(nMinigameContainer, Game.Settings.BaseResolution.y, Vector2.Zero, 0.3f);
+				LacieAnimation animation = new SlideInBottomAnimation(nMinigameContainer, GDUtil.RenderBaseSize().y, Vector2.Zero, 0.3f);
 				Game.Animations.Play(animation);
 				await animation.WaitUntilFinished();
 			}
@@ -63,7 +63,7 @@ namespace LacieEngine.Minigames
 				}
 				else
 				{
-					LacieAnimation animation = new SlideOutBottomAnimation(nMinigameContainer, Game.Settings.BaseResolution.y, Vector2.Zero, 0.3f);
+					LacieAnimation animation = new SlideOutBottomAnimation(nMinigameContainer, GDUtil.RenderBaseSize().y, Vector2.Zero, 0.3f);
 					Game.Animations.Play(animation);
 					await animation.WaitUntilFinished();
 				}

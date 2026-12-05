@@ -18,9 +18,9 @@ namespace LacieEngine.UI
 
 		public static ColorRect CreateOverlay(Color color)
 		{
-			ColorRect colorRect = GDUtil.MakeNode<ColorRect>("Overlay");
+			ColorRect colorRect = GDUtil.MakeNode<FullScreenOverlay>("Overlay");
 			colorRect.Color = color;
-			colorRect.RectMinSize = Game.Settings.BaseResolution;
+			colorRect.RectMinSize = GDUtil.RenderBaseSize();
 			return colorRect;
 		}
 

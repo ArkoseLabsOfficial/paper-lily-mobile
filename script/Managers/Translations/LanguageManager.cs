@@ -8,7 +8,7 @@ using LacieEngine.Core;
 namespace LacieEngine.Translations
 {
 	[Injectable]
-	public class LanguageManager : ILanguageManager, IModule
+	public class LanguageManager : ILanguageManager, IModule, IAsyncModule
 	{
 		private const string CaptionPrefixSystem = "system.";
 
@@ -42,13 +42,15 @@ namespace LacieEngine.Translations
 
 		private Dictionary<string, LanguageCaptionSet> storyCaptions;
 
+		private Dictionary<string, string> _translationBasePaths;
+
 		public List<string> LanguageList { get; private set; }
 
 		public Dictionary<string, string> LanguageNames { get; private set; }
 
 		public bool TranslationEnabled { get; private set; }
 
-		public void Init()
+		public async System.Threading.Tasks.Task InitAsync()
 		{
 			_agent = new LanguageAgent();
 			Game.Root.AddChild(_agent);
@@ -57,6 +59,7 @@ namespace LacieEngine.Translations
 			LanguageList.Add(Game.Settings.TranslationBaseLocale);
 			LanguageNames[Game.Settings.TranslationBaseLocale] = Game.Settings.TranslationBaseName;
 			_translationList = new Dictionary<string, TranslationDTO>();
+			_translationBasePaths = new Dictionary<string, string>();
 			_translationList[Game.Settings.TranslationBaseLocale] = new TranslationDTO
 			{
 				Name = Game.Settings.TranslationBaseName,
@@ -69,25 +72,25 @@ namespace LacieEngine.Translations
 			}
 			foreach (string langDefinitionFile in GDUtil.ListFilesInPath("res://definitions/translations/", ".json"))
 			{
-				TranslationDTO translationDto = GDUtil.ReadJsonFile<TranslationDTO>(langDefinitionFile);
-				if (!Game.Settings.ProductName.In(translationDto.Compatibility))
-				{
-					continue;
-				}
-				Log.Info("External language found: ", translationDto.Name);
 				string translationId = langDefinitionFile.StripPrefix("res://definitions/translations/").StripSuffix(".json");
-				_translationList[translationId] = translationDto;
-				LanguageList.Add(translationId);
-				LanguageNames[translationId] = translationDto.Name;
-				if (translationDto.FallbackFonts.IsNullOrEmpty())
+				RegisterLanguage(langDefinitionFile, translationId, null);
+			}
+			await GDUtil.DelayOneFrame();
+			if (OS.HasFeature("mobile"))
+			{
+				foreach (string langDir in GDUtil.ListFoldersInPath("res://translations/", fullPath: true))
 				{
-					continue;
-				}
-				foreach (string baseFont in translationDto.FallbackFonts.Keys)
-				{
-					if (GDUtil.FileExists("res://resources/font/" + baseFont + ".tres"))
+					string definitionsDir = langDir + "/definitions/translations/";
+					if (!GDUtil.FolderExists(definitionsDir))
 					{
-						GD.Load<DynamicFont>("res://resources/font/" + baseFont + ".tres").AddFallback(GD.Load<DynamicFontData>(translationDto.FallbackFonts[baseFont]));
+						continue;
+					}
+					foreach (string embeddedDefinition in GDUtil.ListFilesInPath(definitionsDir, null, ".json", fullPath: true))
+					{
+						string fileName = embeddedDefinition.Substring(embeddedDefinition.LastIndexOf('/') + 1);
+						string embeddedId = fileName.StripSuffix(".json");
+						RegisterLanguage(embeddedDefinition, embeddedId, langDir + "/");
+						await GDUtil.DelayOneFrame();
 					}
 				}
 			}
@@ -104,7 +107,7 @@ namespace LacieEngine.Translations
 			foreach (string translationFile in GDUtil.ListFilesInPath("res://definitions/captions/", ".csv"))
 			{
 				baseGroups.Add(translationFile.StripPrefix("res://definitions/captions/").StripSuffix(".csv"));
-				foreach (KeyValuePair<string, string> entry in GDUtil.ReadCaptionFile(translationFile, Game.Settings.TranslationBaseLocale))
+				foreach (KeyValuePair<string, string> entry in await GDUtil.ReadCaptionFileAsync(translationFile, Game.Settings.TranslationBaseLocale))
 				{
 					baseCaptions[entry.Key] = entry.Value;
 				}
@@ -131,7 +134,7 @@ namespace LacieEngine.Translations
 				_curTranslationId = translationId;
 				TranslationDTO translationMeta = _translationList[translationId];
 				locale = (currentTranslation.Locale = translationMeta.Locale);
-				string translationPath = "res://definitions/locale/" + translationMeta.Path + "/";
+				string translationPath = ResolveTranslationPath(translationId, "res://definitions/locale/" + translationMeta.Path + "/");
 				foreach (string translationFile in GDUtil.ListFilesInPath(translationPath, ".po"))
 				{
 					string fileName = translationFile.StripPrefix(translationPath).StripSuffix(".po");
@@ -162,7 +165,8 @@ namespace LacieEngine.Translations
 				}
 				foreach (string resource in translationMeta.ResourceRemaps.Keys)
 				{
-					_agent.OverrideResource(translationMeta.ResourceRemaps[resource], resource);
+					string overridePath = ResolveTranslationPath(translationId, translationMeta.ResourceRemaps[resource]);
+					_agent.OverrideResource(overridePath, resource);
 				}
 			}
 			TranslationServer.AddTranslation(currentTranslation);
@@ -263,6 +267,48 @@ namespace LacieEngine.Translations
 		public string GetTranslatorWebsite()
 		{
 			return _translationList[_curTranslationId]?.Website;
+		}
+
+		private void RegisterLanguage(string langDefinitionFile, string translationId, string basePath)
+		{
+			if (_translationList.ContainsKey(translationId))
+			{
+				return;
+			}
+			TranslationDTO translationDto = GDUtil.ReadJsonFile<TranslationDTO>(langDefinitionFile);
+			if (translationDto == null || translationDto.Compatibility == null || !Game.Settings.ProductName.In(translationDto.Compatibility))
+			{
+				return;
+			}
+			Log.Info("External language found: ", translationDto.Name);
+			_translationList[translationId] = translationDto;
+			LanguageList.Add(translationId);
+			LanguageNames[translationId] = translationDto.Name;
+			if (!basePath.IsNullOrEmpty())
+			{
+				_translationBasePaths[translationId] = basePath;
+			}
+			if (translationDto.FallbackFonts.IsNullOrEmpty())
+			{
+				return;
+			}
+			foreach (string baseFont in translationDto.FallbackFonts.Keys)
+			{
+				if (GDUtil.FileExists("res://resources/font/" + baseFont + ".tres"))
+				{
+					string fallbackPath = ResolveTranslationPath(translationId, translationDto.FallbackFonts[baseFont]);
+					GD.Load<DynamicFont>("res://resources/font/" + baseFont + ".tres").AddFallback(GD.Load<DynamicFontData>(fallbackPath));
+				}
+			}
+		}
+
+		private string ResolveTranslationPath(string translationId, string path)
+		{
+			if (_translationBasePaths != null && _translationBasePaths.TryGetValue(translationId, out string basePath) && !basePath.IsNullOrEmpty())
+			{
+				return basePath + path.StripPrefix("res://");
+			}
+			return path;
 		}
 
 		private void InitLanguage()

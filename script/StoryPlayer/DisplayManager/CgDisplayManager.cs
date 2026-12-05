@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using Godot;
 using LacieEngine.Animation;
 using LacieEngine.Core;
@@ -18,6 +19,17 @@ namespace LacieEngine.StoryPlayer
 
 		private const float DefaultPanDuration = 2f;
 
+		private static readonly HashSet<string> NoLetterboxCg = new HashSet<string>
+		{
+			"ch1_todolist",
+			"forest_ticket_1",
+			"forest_ticket_2",
+			"forest_ticket_3",
+			"letter",
+			"facility_map_1",
+			"facility_map_2"
+		};
+
 		private readonly Color ColorNotVisible = UIUtil.Transparent;
 
 		private readonly Color ColorVisible = Colors.White;
@@ -31,6 +43,16 @@ namespace LacieEngine.StoryPlayer
 		private CgLayer curCgLayer;
 
 		private Control curCg;
+
+		private string curCgImage;
+
+		private StoryPlayerCgCommand.CGPosition curCgPosition;
+
+		private bool curCgScene;
+
+		private TextureRect curCgImageNode;
+
+		private Control curCgSceneNode;
 
 		public CgDisplayManager(StoryPlayer storyPlayer)
 		{
@@ -73,24 +95,26 @@ namespace LacieEngine.StoryPlayer
 					return;
 				}
 				StopPanningAnimations();
-				if (curCg.IsEmpty() || !(curCg.GetChild(0) is TextureRect))
+				TextureRect img = FindCgImage(curCg);
+				if (curCg.IsEmpty() || img == null)
 				{
 					Log.Error("Attempt to PAN something that isn't a CG or no CG present");
 					return;
 				}
-				TextureRect img = curCg.GetChild<TextureRect>(0);
-				float height = (float)img.Texture.GetHeight() * Game.Settings.BaseResolution.x / (float)img.Texture.GetWidth();
-				float startX = 0f;
+				Vector2 baseSize = Game.Settings.BaseResolution;
+				float offsetX = (GDUtil.RenderBaseSize().x - baseSize.x) / 2f;
+				float height = (float)img.Texture.GetHeight() * baseSize.x / (float)img.Texture.GetWidth();
+				float startX = offsetX;
 				float startY = 0f;
-				float endX = 0f;
+				float endX = offsetX;
 				float endY = 0f;
 				if (block.Direction == Direction.Up)
 				{
-					startY = 0f - height + Game.Settings.BaseResolution.y;
+					startY = 0f - height + baseSize.y;
 				}
 				else if (block.Direction == Direction.Down)
 				{
-					endY = 0f - height + Game.Settings.BaseResolution.y;
+					endY = 0f - height + baseSize.y;
 				}
 				Game.Animations.Play(new PanAnimationControl(img, new Vector2(startX, startY), new Vector2(endX, endY), block.Time ?? 2f));
 			}
@@ -133,10 +157,30 @@ namespace LacieEngine.StoryPlayer
 				Game.Screen.DarkenScreen();
 			}
 			newCgNode.Clear();
+			curCgImage = image;
+			curCgPosition = position;
+			curCgScene = scene;
+			curCgImageNode = null;
+			curCgSceneNode = null;
+			Vector2 baseSize = Game.Settings.BaseResolution;
+			Vector2 canvasSize = GDUtil.RenderBaseSize();
+			float offsetX = (canvasSize.x - baseSize.x) / 2f;
+			if (offsetX > 0f && ShouldLetterbox(image))
+			{
+				AddBlackBar(newCgNode, new Rect2(0f, 0f, offsetX, canvasSize.y));
+				AddBlackBar(newCgNode, new Rect2(offsetX + baseSize.x, 0f, offsetX, canvasSize.y));
+			}
 			if (scene)
 			{
 				Node scn = GDUtil.Instance<Node>("res://resources/nodes/cg/" + image + ".tscn");
 				newCgNode.AddChild(scn);
+				if (scn is Control cgRoot)
+				{
+					cgRoot.SetAnchorsAndMarginsPreset(Control.LayoutPreset.TopLeft);
+					cgRoot.RectPosition = new Vector2(offsetX, 0f);
+					cgRoot.RectSize = baseSize;
+					curCgSceneNode = cgRoot;
+				}
 			}
 			else
 			{
@@ -145,29 +189,8 @@ namespace LacieEngine.StoryPlayer
 				img.StretchMode = TextureRect.StretchModeEnum.KeepAspectCovered;
 				img.Texture = GD.Load<Texture>("res://assets/img/cg/" + image + ".png");
 				newCgNode.AddChild(img);
-				switch (position)
-				{
-				case StoryPlayerCgCommand.CGPosition.Fill:
-					img.RectSize = Game.Settings.BaseResolution;
-					img.RectPosition = new Vector2(0f, 0f);
-					break;
-				case StoryPlayerCgCommand.CGPosition.Top:
-				case StoryPlayerCgCommand.CGPosition.Bottom:
-				{
-					float height = (float)img.Texture.GetHeight() * Game.Settings.BaseResolution.x / (float)img.Texture.GetWidth();
-					img.RectSize = new Vector2(Game.Settings.BaseResolution.x, height);
-					float vPos = ((position == StoryPlayerCgCommand.CGPosition.Top) ? 0f : (0f - height + Game.Settings.BaseResolution.y));
-					img.RectPosition = new Vector2(0f, vPos);
-					break;
-				}
-				case StoryPlayerCgCommand.CGPosition.AboveText:
-				{
-					float scale = 0.8f;
-					img.RectSize = new Vector2(Game.Settings.BaseResolution.x * scale, Game.Settings.BaseResolution.y * scale);
-					img.RectPosition = new Vector2((1f - scale) * (Game.Settings.BaseResolution.x / 2f), 0f);
-					break;
-				}
-				}
+				PositionCgImage(img, position);
+				curCgImageNode = img;
 			}
 			StoryPlayerCgCommand.TransitionType transition = ((!(duration > 0f)) ? StoryPlayerCgCommand.TransitionType.Instant : StoryPlayerCgCommand.TransitionType.Fade);
 			if (flag && (curCgLayer == layer || layer == CgLayer.BG))
@@ -184,6 +207,134 @@ namespace LacieEngine.StoryPlayer
 			{
 				FlipIdentifiers();
 			}
+		}
+
+		private static void AddBlackBar(Control parent, Rect2 rect)
+		{
+			ColorRect bar = GDUtil.MakeNode<ColorRect>("CgLetterbox");
+			bar.Color = Colors.Black;
+			bar.SetAnchorsAndMarginsPreset(Control.LayoutPreset.TopLeft);
+			bar.RectPosition = rect.Position;
+			bar.RectSize = rect.Size;
+			parent.AddChild(bar);
+		}
+
+		private static void PositionCgImage(TextureRect img, StoryPlayerCgCommand.CGPosition position)
+		{
+			Vector2 baseSize = Game.Settings.BaseResolution;
+			Vector2 canvasSize = GDUtil.RenderBaseSize();
+			float offsetX = (canvasSize.x - baseSize.x) / 2f;
+			switch (position)
+			{
+			case StoryPlayerCgCommand.CGPosition.Fill:
+				img.RectSize = baseSize;
+				img.RectPosition = new Vector2(offsetX, 0f);
+				break;
+			case StoryPlayerCgCommand.CGPosition.Top:
+			case StoryPlayerCgCommand.CGPosition.Bottom:
+			{
+				float height = (float)img.Texture.GetHeight() * baseSize.x / (float)img.Texture.GetWidth();
+				img.RectSize = new Vector2(baseSize.x, height);
+				float vPos = ((position == StoryPlayerCgCommand.CGPosition.Top) ? 0f : (0f - height + baseSize.y));
+				img.RectPosition = new Vector2(offsetX, vPos);
+				break;
+			}
+			case StoryPlayerCgCommand.CGPosition.AboveText:
+			{
+				float scale = 0.8f;
+				img.RectSize = new Vector2(baseSize.x * scale, baseSize.y * scale);
+				img.RectPosition = new Vector2(offsetX + (1f - scale) * (baseSize.x / 2f), 0f);
+				break;
+			}
+			}
+		}
+
+		public void RefreshLayout()
+		{
+			if (!curCg.IsValid() || curCgImage.IsNullOrEmpty())
+			{
+				return;
+			}
+			Vector2 baseSize = Game.Settings.BaseResolution;
+			Vector2 canvasSize = GDUtil.RenderBaseSize();
+			float offsetX = (canvasSize.x - baseSize.x) / 2f;
+			List<ColorRect> bars = new List<ColorRect>();
+			foreach (Node child in curCg.GetChildren())
+			{
+				if (child is ColorRect bar && bar.Name == "CgLetterbox")
+				{
+					bars.Add(bar);
+				}
+			}
+			bool wantBars = offsetX > 0f && ShouldLetterbox(curCgImage);
+			if (wantBars)
+			{
+				while (bars.Count < 2)
+				{
+					ColorRect bar = GDUtil.MakeNode<ColorRect>("CgLetterbox");
+					bar.Color = Colors.Black;
+					bar.SetAnchorsAndMarginsPreset(Control.LayoutPreset.TopLeft);
+					curCg.AddChild(bar);
+					curCg.MoveChild(bar, 0);
+					bars.Add(bar);
+				}
+				bars[0].RectPosition = new Vector2(0f, 0f);
+				bars[0].RectSize = new Vector2(offsetX, canvasSize.y);
+				bars[1].RectPosition = new Vector2(offsetX + baseSize.x, 0f);
+				bars[1].RectSize = new Vector2(offsetX, canvasSize.y);
+			}
+			else
+			{
+				foreach (ColorRect bar in bars)
+				{
+					bar.Delete();
+				}
+			}
+			if (curCgScene)
+			{
+				if (curCgSceneNode.IsValid())
+				{
+					curCgSceneNode.SetAnchorsAndMarginsPreset(Control.LayoutPreset.TopLeft);
+					curCgSceneNode.RectPosition = new Vector2(offsetX, 0f);
+					curCgSceneNode.RectSize = baseSize;
+				}
+			}
+			else if (curCgImageNode.IsValid())
+			{
+				PositionCgImage(curCgImageNode, curCgPosition);
+			}
+		}
+
+		private static bool ShouldLetterbox(string image)
+		{
+			string name = image ?? "";
+			int slash = name.LastIndexOf('/');
+			if (slash >= 0)
+			{
+				name = name.Substring(slash + 1);
+			}
+			return !NoLetterboxCg.Contains(name);
+		}
+
+		private static TextureRect FindCgImage(Node node)
+		{
+			if (node == null)
+			{
+				return null;
+			}
+			foreach (Node child in node.GetChildren())
+			{
+				if (child is TextureRect textureRect)
+				{
+					return textureRect;
+				}
+				TextureRect found = FindCgImage(child);
+				if (found != null)
+				{
+					return found;
+				}
+			}
+			return null;
 		}
 
 		private void StopInOutAnimations()

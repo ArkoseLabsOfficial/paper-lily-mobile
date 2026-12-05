@@ -116,8 +116,59 @@ jobs:
           test -f "$TPL/${GODOT_VERSION}.${GODOT_CHANNEL}.mono/bcl/monotouch/mscorlib.dll"
           rm -f "$TPZ"
 
-      - name: Import project (generates .import/.mono data)
-        run: '"$GODOT" --path . --audio-driver Dummy --editor --quit'
+      - name: Import project assets (generates .import data)
+        # Godot 3.x imports assets on a background thread. `--editor --quit`
+        # exits after the first frame and aborts that thread on a large project,
+        # leaving .import/ incomplete (missing .oggstr/.stex files). The export
+        # then fails with "Cannot open file 'res://.import/...'". Run the editor
+        # and wait for the import cache to settle before stopping it, retrying
+        # in case the editor exits early.
+        run: |
+          set -e
+          ogg_total=$(find . -name '*.ogg' -not -path './.import/*' | wc -l | tr -d ' ')
+          for attempt in 1 2 3; do
+            echo "=== Import attempt $attempt ==="
+            "$GODOT" --path . --audio-driver Dummy --editor > godot-import.log 2>&1 &
+            pid=$!
+            prev=-1
+            stable=0
+            for i in $(seq 1 240); do
+              if ! kill -0 "$pid" 2>/dev/null; then
+                echo "Godot editor exited on its own."
+                break
+              fi
+              cur=$(find .import -type f 2>/dev/null | wc -l | tr -d ' ')
+              if [ "$cur" -eq "$prev" ] && [ "$cur" -gt 0 ]; then
+                stable=$((stable + 1))
+              else
+                stable=0
+              fi
+              if [ $((i % 6)) -eq 0 ]; then
+                echo "[$((i * 10))s] imported files: $cur (stable for $((stable * 10))s)"
+              fi
+              if [ "$stable" -ge 18 ]; then
+                echo "Import settled at $cur files."
+                break
+              fi
+              prev="$cur"
+              sleep 10
+            done
+            kill "$pid" 2>/dev/null || true
+            wait "$pid" 2>/dev/null || true
+            echo "Total imported cache files: $(find .import -type f | wc -l)"
+            oggstr=$(ls .import/*.oggstr 2>/dev/null | wc -l | tr -d ' ')
+            echo "Ogg imported: $oggstr / $ogg_total"
+            if [ "$oggstr" -ge "$ogg_total" ]; then
+              break
+            fi
+            echo "Asset import incomplete; retrying."
+          done
+          # Fail fast (and clearly) if audio did not import.
+          oggstr=$(ls .import/*.oggstr 2>/dev/null | wc -l | tr -d ' ')
+          if [ "$oggstr" -lt "$ogg_total" ]; then
+            echo "::error::Asset import is incomplete ($oggstr/$ogg_total ogg files); aborting."
+            exit 1
+          fi
 
       - name: Build C# solution (ExportDebug, matching the export config)
         run: dotnet build "Lacie Engine.sln" -c ExportDebug

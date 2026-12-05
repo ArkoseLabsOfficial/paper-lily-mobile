@@ -1,0 +1,34 @@
+GDRE Tools v2.8.0-beta.2
+Windows 10.0.26100, Intel(R) UHD Graphics, vulkan
+Opening file: C:/Users/lab_212/Desktop/translation_tr.pck
+Guessing best bytecode revision from engine version 3.2.1: 3.2.0-stable (rev 0x5565f55)
+Loaded 8 imported files
+Detected Engine Version: 3.2.1
+Detected Bytecode Revision: 3.2.0-stable (5565f55)
+Verified 0 files, 165 files skipped (MD5 hash entry was empty)
+Extracted 165 files, no errors detected!
+Saved project config.
+
+
+********************************EXPORT REPORT********************************
+
+Totals:                                 
+Decompiled scripts:                     0
+Scripts not decompiled:                 0
+Imported resources for export session:  8
+Successfully converted:                 8
+Lossy:                                  0
+Rewrote metadata:                       0
+Non-importable conversions:             0
+Not converted:                          0
+Failed conversions:                     0
+-------------
+
+
+
+------------------------------------------------------------------------------------
+
+Use Godot editor version 3.2.1 to edit the project.
+
+*******************************************************************************
+

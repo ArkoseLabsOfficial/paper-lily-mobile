@@ -33,7 +33,14 @@ namespace LacieEngine.UI
 			audioOptions.AddEntry(new BackMenuEntry("system.common.back", audioOptions));
 			Entries.Add(audioOptions);
 			SubMenuEntry videoOptions = new SubMenuEntry("system.settings.video", this, container);
-			videoOptions.AddEntry(new FullScreenMenuEntry(videoOptions));
+			if (Godot.OS.HasFeature("mobile"))
+			{
+				videoOptions.AddEntry(new SettingMenuEntry<ExperimentalFullscreenSetting, bool>(videoOptions));
+			}
+			else
+			{
+				videoOptions.AddEntry(new FullScreenMenuEntry(videoOptions));
+			}
 			videoOptions.AddEntry(new ResolutionMenuEntry(videoOptions));
 			videoOptions.AddEntry(new SettingMenuEntry2<ResolutionScaleSetting, int>(videoOptions));
 			videoOptions.AddEntry(new SettingMenuEntry2<FpsLimitSetting, string>(videoOptions));

@@ -1,4 +1,5 @@
 using Godot;
+using LacieEngine.Core;
 
 namespace LacieEngine.Subgame.Chapter1
 {
@@ -7,7 +8,10 @@ namespace LacieEngine.Subgame.Chapter1
 	{
 		public override void _Process(float _)
 		{
-			(Material as ShaderMaterial).SetShaderParam("camera_matrix", GetViewport().CanvasTransform.AffineInverse());
+			if (Material is ShaderMaterial shader)
+			{
+				shader.SetShaderParam("camera_matrix", GetViewport().CanvasTransform.AffineInverse());
+			}
 		}
 	}
 }

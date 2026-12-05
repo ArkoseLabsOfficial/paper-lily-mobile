@@ -4,6 +4,7 @@ using System.Threading.Tasks;
 using Godot;
 using LacieEngine.API;
 using LacieEngine.Core;
+using LacieEngine.Mobile;
 using LacieEngine.Nodes;
 
 namespace LacieEngine.Rooms
@@ -15,7 +16,7 @@ namespace LacieEngine.Rooms
 		{
 			public override void _Ready()
 			{
-				Scale = Game.Settings.BaseResolution;
+				Scale = GDUtil.RenderBaseSize();
 				Texture = GD.Load<Texture>("res://assets/sprite/common/white.png");
 				Centered = false;
 			}
@@ -24,7 +25,7 @@ namespace LacieEngine.Rooms
 			{
 				if (Visible && Game.Camera.Node.IsValid())
 				{
-					Position = Game.Camera.Node.GetCameraScreenCenter() - Game.Settings.BaseResolution / 2f;
+					Position = Game.Camera.Node.GetCameraScreenCenter() - GDUtil.RenderBaseSize() / 2f;
 				}
 			}
 		}
@@ -108,6 +109,7 @@ namespace LacieEngine.Rooms
 				CurrentRoom._AfterFadeOut();
 				nRoomContainer.Clear();
 				Camera.Current = false;
+				Game.Memory.Clean();
 			}
 			Player = null;
 			Camera = null;
@@ -203,6 +205,7 @@ namespace LacieEngine.Rooms
 					Cutscene = true;
 				}
 				ResolveRoomInjections(CurrentRoom);
+				ApplyMobileWaterTweaks(CurrentRoom);
 				nRoomContainer.AddChild(CurrentRoom);
 				await GDUtil.DelayOneFrame();
 				Game.State.Room = room;
@@ -298,7 +301,7 @@ namespace LacieEngine.Rooms
 			{
 				nBgColor = GDUtil.MakeNode<Sprite>("BgSprite");
 				nBgColor.Texture = GD.Load<Texture>("res://assets/sprite/common/white.png");
-				nBgColor.Scale = Game.Settings.BaseResolution * Game.Settings.ResolutionScalePixel;
+				nBgColor.Scale = GDUtil.RenderBaseSize() * Game.Settings.ResolutionScalePixel;
 				nBgColor.Centered = false;
 				nBgModulate = GDUtil.MakeNode<CanvasModulate>("Modulate");
 				nBgLayer = GDUtil.MakeNode<CanvasLayer>("Background");
@@ -417,6 +420,42 @@ namespace LacieEngine.Rooms
 			}
 		}
 
+		private void ApplyMobileWaterTweaks(Node room)
+		{
+			if (!OS.HasFeature("mobile"))
+			{
+				return;
+			}
+			List<ShaderMaterial> materials = new List<ShaderMaterial>();
+			CollectMobileWaterMaterials(room, materials);
+			if (materials.Count > 0)
+			{
+				room.AddChild(new MobileWaterUpdater(materials));
+			}
+		}
+
+		private static void CollectMobileWaterMaterials(Node node, List<ShaderMaterial> materials)
+		{
+			foreach (Node child in node.GetChildren())
+			{
+				if (child is TileMap tileMap && child.Name.Contains("Water"))
+				{
+					tileMap.CellQuadrantSize = 8;
+					if (tileMap.Material is ShaderMaterial shaderMaterial)
+					{
+						EnsureMobileWaterShader(shaderMaterial);
+						materials.Add(shaderMaterial);
+					}
+				}
+				CollectMobileWaterMaterials(child, materials);
+			}
+		}
+
+		private static void EnsureMobileWaterShader(ShaderMaterial material)
+		{
+			WaterShaderFix.Apply(material);
+		}
+
 		public void Clean()
 		{
 			Player = null;
@@ -427,7 +466,7 @@ namespace LacieEngine.Rooms
 		{
 			if (nBgLayer.IsValid())
 			{
-				nBgColor.Scale = Game.Settings.BaseResolution * Game.Settings.ResolutionScalePixel;
+				nBgColor.Scale = GDUtil.RenderBaseSize() * Game.Settings.ResolutionScalePixel;
 			}
 		}
 	}

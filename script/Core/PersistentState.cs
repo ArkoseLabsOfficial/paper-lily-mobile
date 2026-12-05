@@ -17,7 +17,7 @@ namespace LacieEngine.Core
 		{
 			Log.Info("Saving persistent state...");
 			string saveName = "persistent";
-			string path = "user://save/";
+			string path = GDUtil.SaveDirectory;
 			GDUtil.EnsureFolderExists(path);
 			if (GameState.SaveExists(saveName))
 			{
@@ -37,7 +37,7 @@ namespace LacieEngine.Core
 				{
 					return new PersistentState();
 				}
-				PersistentState ps = GDUtil.ReadJsonFile<PersistentState>("user://save/" + saveName + ".sav", Game.Settings.SaveKey);
+				PersistentState ps = GDUtil.ReadJsonFile<PersistentState>(GDUtil.SaveDirectory + saveName + ".sav", Game.Settings.SaveKey);
 				Log.Info("Persistent state loaded!");
 				return ps;
 			}

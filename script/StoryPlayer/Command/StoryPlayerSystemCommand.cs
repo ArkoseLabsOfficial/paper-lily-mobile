@@ -133,7 +133,7 @@ namespace LacieEngine.StoryPlayer
 				{
 					if (!Value.IsNullOrEmpty() && !Value2.IsNullOrEmpty() && GameState.SaveExists(Value))
 					{
-						new Directory().Copy("user://save/" + Value + ".sav", "user://save/" + Value2 + ".sav");
+						new Directory().Copy(GDUtil.SaveDirectory + Value + ".sav", GDUtil.SaveDirectory + Value2 + ".sav");
 					}
 				}
 				else

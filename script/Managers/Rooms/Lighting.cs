@@ -48,15 +48,17 @@ namespace LacieEngine.Rooms
 
 		public void ApplyToWorldEnvironment(WorldEnvironment world)
 		{
+			bool mobile = OS.HasFeature("mobile");
+			int glowLevel = (mobile && GlowLevel > 2) ? 2 : GlowLevel;
 			world.Environment.AdjustmentColorCorrection = ColorCorrection;
-			world.Environment.GlowEnabled = GlowLevel > 0;
-			world.Environment.GlowLevels__1 = GlowLevel >= 1;
-			world.Environment.GlowLevels__2 = GlowLevel >= 2;
-			world.Environment.GlowLevels__3 = GlowLevel >= 3;
-			world.Environment.GlowLevels__4 = GlowLevel >= 4;
-			world.Environment.GlowLevels__5 = GlowLevel >= 5;
-			world.Environment.GlowLevels__6 = GlowLevel >= 6;
-			world.Environment.GlowLevels__7 = GlowLevel >= 7;
+			world.Environment.GlowEnabled = glowLevel > 0;
+			world.Environment.GlowLevels__1 = glowLevel >= 1;
+			world.Environment.GlowLevels__2 = glowLevel >= 2;
+			world.Environment.GlowLevels__3 = glowLevel >= 3;
+			world.Environment.GlowLevels__4 = glowLevel >= 4;
+			world.Environment.GlowLevels__5 = glowLevel >= 5;
+			world.Environment.GlowLevels__6 = glowLevel >= 6;
+			world.Environment.GlowLevels__7 = glowLevel >= 7;
 		}
 	}
 }

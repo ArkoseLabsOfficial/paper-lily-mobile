@@ -10,7 +10,25 @@ namespace LacieEngine.Characters
 	{
 		public class CharacterStateSprites
 		{
-			public Texture Texture;
+			private Texture _texture;
+
+			public string TexturePath;
+
+			public Texture Texture
+			{
+				get
+				{
+					if (_texture == null && !string.IsNullOrEmpty(TexturePath))
+					{
+						_texture = GD.Load<Texture>(TexturePath);
+					}
+					return _texture;
+				}
+				set
+				{
+					_texture = value;
+				}
+			}
 
 			public Texture NormalMap;
 
@@ -50,7 +68,7 @@ namespace LacieEngine.Characters
 
 			public CharacterStateSprites(CharacterStateSprites source)
 			{
-				Texture = source.Texture;
+				TexturePath = source.TexturePath;
 				NormalMap = source.NormalMap;
 				TextureVariation = source.TextureVariation;
 				Hframes = source.Hframes;
@@ -134,11 +152,28 @@ namespace LacieEngine.Characters
 
 		public List<string> Costumes { get; set; } = new List<string>();
 
-		public List<string> Moods { get; set; } = new List<string>();
+		private List<string> _moods;
+
+		public Func<List<string>> MoodsLoader;
+
+		public List<string> Moods
+		{
+			get
+			{
+				if (_moods == null)
+				{
+					_moods = ((MoodsLoader != null) ? MoodsLoader() : new List<string>());
+				}
+				return _moods;
+			}
+			set
+			{
+				_moods = value;
+			}
+		}
 
 		public Character()
 		{
-			Moods = new List<string>();
 			IdleAnimation = false;
 		}
 
@@ -149,12 +184,13 @@ namespace LacieEngine.Characters
 				throw new NotSupportedException("Only CharacterSprite is currently supported.");
 			}
 			CharacterStateSprites stateSprites = StateSprites[state];
+			Texture texture = stateSprites.Texture;
 			sprite.Playing = false;
 			sprite.Frame = 0;
-			sprite.Texture = stateSprites.Texture;
+			sprite.Texture = texture;
 			sprite.Hframes = stateSprites.Hframes;
 			sprite.Vframes = stateSprites.Vframes;
-			sprite.Offset = stateSprites.OffsetOverride ?? (Vector2.Up * sprite.Texture.GetSize().y / sprite.Vframes / 2f);
+			sprite.Offset = stateSprites.OffsetOverride ?? ((texture != null) ? (Vector2.Up * texture.GetSize().y / sprite.Vframes / 2f) : Vector2.Zero);
 			sprite.Loop = stateSprites.Loop;
 			sprite.FPS = stateSprites.AnimationFps;
 			sprite.AnimationFrames = null;

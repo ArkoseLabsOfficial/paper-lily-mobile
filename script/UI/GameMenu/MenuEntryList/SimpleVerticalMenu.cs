@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using Godot;
+using LacieEngine.Core;
 
 namespace LacieEngine.UI
 {
@@ -26,6 +27,29 @@ namespace LacieEngine.UI
 		public virtual void HandleInput(InputEvent @event)
 		{
 			UIUtil.HandleVerticalNavigationInput(this, @event);
+		}
+
+		public bool TryHandleTouch(Vector2 position)
+		{
+			if (_selectBgs == null)
+			{
+				return false;
+			}
+			for (int i = 0; i < _selectBgs.Count && i < Entries.Count; i++)
+			{
+				if (_selectBgs[i].IsValid() && _selectBgs[i].GetGlobalRect().HasPoint(position))
+				{
+					if (Selection != i)
+					{
+						Game.Audio.PlaySystemSound("res://assets/sfx/ui_navigation.ogg");
+					}
+					Selection = i;
+					HighlightSelection();
+					Entries[i].Accept();
+					return true;
+				}
+			}
+			return false;
 		}
 
 		public virtual void HighlightSelection()

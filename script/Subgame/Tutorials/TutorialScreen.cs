@@ -60,16 +60,26 @@ namespace LacieEngine.Modules.Tutorials
 
 		public override void _Input(InputEvent @event)
 		{
+			if (@event is InputEventScreenTouch touch && touch.Pressed)
+			{
+				Advance();
+				return;
+			}
 			if (Inputs.Handle(@event, Inputs.Processor.Tutorial, HandledInputs) == "input_action")
 			{
-				if (Tutorial.NextPage != null)
-				{
-					ShowNextPage();
-				}
-				else
-				{
-					Injector.Get<ITutorialManager>().HideTutorial();
-				}
+				Advance();
+			}
+		}
+
+		private void Advance()
+		{
+			if (Tutorial.NextPage != null)
+			{
+				ShowNextPage();
+			}
+			else
+			{
+				Injector.Get<ITutorialManager>().HideTutorial();
 			}
 		}
 
@@ -77,13 +87,13 @@ namespace LacieEngine.Modules.Tutorials
 		{
 			if (animate)
 			{
-				LacieAnimation animation = new ResizeAnimationControl(nBackground, Vector2.Zero, Game.Settings.BaseResolution, 0.25f);
+				LacieAnimation animation = new ResizeAnimationControl(nBackground, Vector2.Zero, GDUtil.RenderBaseSize(), 0.25f);
 				Game.Animations.Play(animation);
 				await animation.WaitUntilFinished();
 			}
 			else
 			{
-				nBackground.RectMinSize = Game.Settings.BaseResolution;
+				nBackground.RectMinSize = GDUtil.RenderBaseSize();
 			}
 			nImage.Visible = true;
 			nText.Visible = true;

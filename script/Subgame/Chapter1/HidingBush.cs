@@ -22,6 +22,8 @@ namespace LacieEngine.Subgame.Chapter1
 
 		private bool _closeCallDanger;
 
+		public static HidingBush Current { get; private set; }
+
 		public bool CloseCall { get; set; }
 
 		public string CloseCallSuccessEvent { get; set; }
@@ -36,6 +38,14 @@ namespace LacieEngine.Subgame.Chapter1
 			this.InjectNodes();
 		}
 
+		public override void _ExitTree()
+		{
+			if (Current == this)
+			{
+				Current = null;
+			}
+		}
+
 		public void Activate()
 		{
 			Game.Audio.PlaySfx(SfxBush);
@@ -44,6 +54,7 @@ namespace LacieEngine.Subgame.Chapter1
 			((ShaderMaterial)Material).SetShaderParam("shakes", 2);
 			Game.Animations.Play(new ShaderProgressAnimation(this, 0.4f));
 			Game.InputProcessor = Inputs.Processor.PlayerInObject;
+			Current = this;
 			Game.Player.Node.Visible = false;
 			Game.Player.SetPlayerState(CharacterState.InObject);
 			GameCamera obj = Game.Camera as GameCamera;
@@ -89,6 +100,10 @@ namespace LacieEngine.Subgame.Chapter1
 				Game.Player.Node.GlobalPosition = nPoint.GlobalPosition;
 				Game.Player.Turn(nPoint.Direction);
 				Game.InputProcessor = Inputs.Processor.Player;
+				if (Current == this)
+				{
+					Current = null;
+				}
 				IGameCamera camera = Game.Camera;
 				camera.TrackPlayer();
 				camera.ApplyRoomSettings();

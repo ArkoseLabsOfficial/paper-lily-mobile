@@ -353,6 +353,31 @@ namespace LacieEngine.StoryPlayer
 
 		private void LoadEventIntoBundle(StoryPlayerEvent @event, EventBundle eventBundle)
 		{
+			HashSet<string> preloadedBusts = new HashSet<string>();
+			StoryPlayerCommand[] dialogue = @event.Dialogue;
+			foreach (StoryPlayerCommand block in dialogue)
+			{
+				if (block is StoryPlayerCgCommand cg && cg.Operation == StoryPlayerCgCommand.CGOperation.Show)
+				{
+					foreach (string dependency in cg.GetDependencies())
+					{
+						Game.Memory.Cache(dependency);
+					}
+				}
+				switch (block)
+				{
+				case StoryPlayerTextCommand text:
+					PreloadBust(preloadedBusts, text.Who, text.Mood);
+					break;
+				case StoryPlayerCharacterCommand chara:
+					PreloadBust(preloadedBusts, chara.Character, chara.Mood);
+					if (chara.Operation == StoryPlayerCharacterCommand.CharacterOperation.ReMood)
+					{
+						PreloadBust(preloadedBusts, chara.Character, chara.NewMood);
+					}
+					break;
+				}
+			}
 			if (@event.Room == eventBundle.Room)
 			{
 				eventBundle.Events[@event.Name] = @event;
@@ -363,6 +388,28 @@ namespace LacieEngine.StoryPlayer
 			}
 			LoadPrerequisites(@event, eventBundle);
 			LoadRelatedEvents(@event, eventBundle);
+		}
+
+		private void PreloadBust(HashSet<string> preloaded, string characterId, string mood)
+		{
+			if (characterId.IsNullOrEmpty() || !Game.Characters.Exists(characterId))
+			{
+				return;
+			}
+			QueueBust(preloaded, characterId, mood.IsNullOrEmpty() ? "default" : mood);
+			QueueBust(preloaded, characterId, Game.Characters.ResolveMood(characterId, mood));
+		}
+
+		private void QueueBust(HashSet<string> preloaded, string characterId, string mood)
+		{
+			if (Game.Characters.IsMoodValid(characterId, mood))
+			{
+				string path = Constants.Paths.Busts + characterId + "/" + mood + ".png";
+				if (preloaded.Add(path))
+				{
+					Game.Memory.Cache(path);
+				}
+			}
 		}
 
 		private void LoadPrerequisites(StoryPlayerEvent @event, EventBundle eventBundle)

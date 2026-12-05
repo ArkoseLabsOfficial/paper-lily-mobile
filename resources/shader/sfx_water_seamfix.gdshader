@@ -78,6 +78,14 @@ float get_blob_noise_value(vec2 at, vec2 flow_dir, float time) {
 	return (noise_1 + noise_2 + noise_3);
 }
 
+float cel_blob(float x) {
+	return step(0.34375, x) * 0.0352941 + step(0.4296875, x) * 0.0313725;
+}
+
+float cel_sparkle(float x) {
+	return step(0.8671875, x) * 0.2196078 + step(0.953125, x) * 0.4784314;
+}
+
 
 void fragment() {
     vec4 input = texture(TEXTURE, UV);
@@ -163,8 +171,8 @@ void fragment() {
         // Done with making sparkles.
 
         // apply cel "shading".
-        blob_light = texture(cel_scale, vec2(blob_light, 0.0)).r;
-        sparkle_light = texture(cel_scale, vec2(sparkle_light, 1.0)).r;
+        blob_light = cel_blob(blob_light);
+        sparkle_light = cel_sparkle(sparkle_light);
         
         float total_light = max(blob_light, sparkle_light);
 

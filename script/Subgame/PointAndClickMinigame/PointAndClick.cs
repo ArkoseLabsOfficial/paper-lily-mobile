@@ -98,6 +98,23 @@ namespace LacieEngine.Minigames
 
 		public override void _Input(InputEvent @event)
 		{
+			if (@event is InputEventScreenTouch touch && touch.Pressed && Game.InputProcessor == Inputs.Processor.Minigame)
+			{
+				Control touched = GetTargetAtGlobalPosition(touch.Position);
+				if (touched != null)
+				{
+					if (SnapEnabled && touched is PointAndClickSnapTarget)
+					{
+						NavigateToSnapTarget(touched.Name);
+					}
+					else
+					{
+						nCursor.RectPosition = touched.RectPosition + touched.RectSize / 2f;
+					}
+					CallTarget(touched.Name);
+					return;
+				}
+			}
 			string text = Inputs.Handle(@event, Inputs.Processor.Minigame, HandledInputs);
 			if (!(text == "input_action"))
 			{
@@ -242,6 +259,27 @@ namespace LacieEngine.Minigames
 					{
 						return target;
 					}
+				}
+			}
+			return null;
+		}
+
+		private Control GetTargetAtGlobalPosition(Vector2 position)
+		{
+			foreach (Control target in _targets)
+			{
+				Rect2 rect = target.GetGlobalRect();
+				if (!target.Visible || !rect.HasPoint(position))
+				{
+					continue;
+				}
+				if (!(target is TextureRect texture))
+				{
+					return target;
+				}
+				if (texture.GetPixelAt(position - rect.Position).a != 0f)
+				{
+					return target;
 				}
 			}
 			return null;

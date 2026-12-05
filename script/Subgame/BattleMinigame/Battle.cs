@@ -195,6 +195,12 @@ namespace LacieEngine.Minigames
 
 		private int _curAtkId;
 
+		private Vector2 _swipeStart;
+
+		private bool _swipeTracking;
+
+		private bool _swipeUsed;
+
 		public bool Invincible;
 
 		private SortedSet<BattleProcess> _pendingProcesses = new SortedSet<BattleProcess>(new BattleProcess.Comparer());
@@ -352,6 +358,7 @@ namespace LacieEngine.Minigames
 
 		public override void _Input(InputEvent @event)
 		{
+			ProcessSwipe(@event);
 			if (CanProcessInput())
 			{
 				ProcessInput(Inputs.Handle(@event, Inputs.Processor.Minigame, Inputs.AllMovement));
@@ -359,6 +366,58 @@ namespace LacieEngine.Minigames
 			else
 			{
 				_inputQueue.Enqueue(Inputs.Handle(@event, Inputs.Processor.Minigame, Inputs.AllMovement));
+			}
+		}
+
+		private void ProcessSwipe(InputEvent @event)
+		{
+			if (@event is InputEventScreenTouch touch)
+			{
+				if (touch.Pressed)
+				{
+					_swipeStart = touch.Position;
+					_swipeTracking = true;
+					_swipeUsed = false;
+				}
+				else if (_swipeTracking)
+				{
+					if (!_swipeUsed)
+					{
+						TrySwipeMove(touch.Position - _swipeStart);
+					}
+					_swipeTracking = false;
+				}
+			}
+			else if (@event is InputEventScreenDrag drag && _swipeTracking && !_swipeUsed)
+			{
+				TrySwipeMove(drag.Position - _swipeStart);
+			}
+		}
+
+		private void TrySwipeMove(Vector2 delta)
+		{
+			float threshold = Mathf.Max(40f, GetViewportRect().Size.x * 0.05f);
+			if (delta.Length() < threshold)
+			{
+				return;
+			}
+			_swipeUsed = true;
+			string input;
+			if (Mathf.Abs(delta.x) > Mathf.Abs(delta.y))
+			{
+				input = ((delta.x > 0f) ? "input_right" : "input_left");
+			}
+			else
+			{
+				input = ((delta.y > 0f) ? "input_down" : "input_up");
+			}
+			if (CanProcessInput())
+			{
+				ProcessInput(input);
+			}
+			else
+			{
+				_inputQueue.Enqueue(input);
 			}
 		}
 

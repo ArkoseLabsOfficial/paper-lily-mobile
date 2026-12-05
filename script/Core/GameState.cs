@@ -92,7 +92,7 @@ namespace LacieEngine.Core
 				Game.State.Position = Vector2.Zero;
 				Game.State.Direction = "down";
 			}
-			string path = "user://save/";
+			string path = GDUtil.SaveDirectory;
 			GDUtil.EnsureFolderExists(path);
 			Delete(saveName);
 			GDUtil.SaveJsonFile(Game.State, path + saveName + ".sav", Game.Settings.SaveKey);
@@ -110,7 +110,7 @@ namespace LacieEngine.Core
 					Log.Error("Save file doesn't exist: ", saveName);
 					return;
 				}
-				GameState gs = GDUtil.ReadJsonFile<GameState>("user://save/" + saveName + ".sav", Game.Settings.SaveKey);
+				GameState gs = GDUtil.ReadJsonFile<GameState>(GDUtil.SaveDirectory + saveName + ".sav", Game.Settings.SaveKey);
 				Game.State.Date = gs.Date;
 				Game.State.Playtime = gs.Playtime;
 				Game.State.LocationStr = gs.LocationStr;
@@ -146,18 +146,18 @@ namespace LacieEngine.Core
 		{
 			if (SaveExists(saveName))
 			{
-				new Directory().Rename("user://save/" + saveName + ".sav", "user://save/" + saveName + ".bak");
+				new Directory().Rename(GDUtil.SaveDirectory + saveName + ".sav", GDUtil.SaveDirectory + saveName + ".bak");
 			}
 		}
 
 		public static bool SaveExists(string saveName)
 		{
-			return GDUtil.FileExists("user://save/" + saveName + ".sav");
+			return GDUtil.FileExists(GDUtil.SaveDirectory + saveName + ".sav");
 		}
 
 		public static bool AnySaveExists()
 		{
-			return GDUtil.ListFilesInPath("user://save/", ".sav").Count > 0;
+			return GDUtil.ListFilesInPath(GDUtil.SaveDirectory, ".sav").Count > 0;
 		}
 	}
 }

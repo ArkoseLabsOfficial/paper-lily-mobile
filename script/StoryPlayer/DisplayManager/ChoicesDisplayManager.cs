@@ -88,5 +88,26 @@ namespace LacieEngine.StoryPlayer
 				storyPlayer.Next();
 			}
 		}
+
+		public bool HandleTouch(Vector2 globalPosition)
+		{
+			if (!Visible || nChoiceList == null)
+			{
+				return false;
+			}
+			for (int i = 0; i < nChoiceList.GetChildCount() && i < choiceJumps.Count; i++)
+			{
+				if (nChoiceList.GetChild(i) is Control row && row.GetGlobalRect().HasPoint(globalPosition))
+				{
+					Game.Audio.PlaySystemSound("res://assets/sfx/ui_start.ogg");
+					int gotoLine = choiceJumps[i];
+					storyPlayer.SetNextBlockToLine(gotoLine);
+					ClearAndHide();
+					storyPlayer.Next();
+					return true;
+				}
+			}
+			return false;
+		}
 	}
 }

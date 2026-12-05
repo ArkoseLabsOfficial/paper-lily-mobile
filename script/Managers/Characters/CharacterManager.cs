@@ -58,8 +58,7 @@ namespace LacieEngine.Characters
 				string name = (character.OriginalName = characterDto.Name);
 				character.Name = name;
 				character.Costumes.AddRange(characterDto.Costumes);
-				character.Moods.AddRange(FindMoodsForCharacter(id));
-				GatherResourcesForCharacter(character.Id);
+				character.MoodsLoader = () => FindMoodsForCharacter(id);
 				LoadCharacterSpriteData(character, characterDto);
 				characters.Add(id, character);
 			}
@@ -67,28 +66,56 @@ namespace LacieEngine.Characters
 
 		public IList<string> GetDependencies(string characterId)
 		{
-			if (characterResources.ContainsKey(characterId))
+			EnsureResources(characterId);
+			if (characterResources.TryGetValue(characterId, out IList<string> resources))
 			{
-				return characterResources[characterId];
+				return resources;
 			}
 			return Array.Empty<string>();
 		}
 
 		public void LoadResourcesForCharacter(string characterId)
 		{
-			if (!characters.ContainsKey(characterId) || !characterResources.ContainsKey(characterId) || (lastLoadDate.ContainsKey(characterId) && lastLoadDate[characterId].AddSeconds(5.0) > DateTime.Now))
+			if (!characters.ContainsKey(characterId) || (lastLoadDate.ContainsKey(characterId) && lastLoadDate[characterId].AddSeconds(5.0) > DateTime.Now))
+			{
+				return;
+			}
+			EnsureResources(characterId);
+			if (!characterResources.TryGetValue(characterId, out IList<string> resources))
 			{
 				return;
 			}
 			lastLoadDate[characterId] = DateTime.Now;
 			Log.Trace("Loading character resources for ", characterId);
-			foreach (string path in characterResources[characterId])
+			foreach (string path in resources)
 			{
 				if (!path.EndsWith(".json"))
 				{
 					Game.Memory.Cache(path);
 				}
 			}
+		}
+
+		private void EnsureResources(string characterId)
+		{
+			if (characterResources.ContainsKey(characterId) || !characters.TryGetValue(characterId, out Character character))
+			{
+				return;
+			}
+			List<string> resources = new List<string>();
+			resources.Add("res://definitions/characters/" + characterId + ".json");
+			foreach (Character.CharacterStateSprites state in character.StateSprites.Values)
+			{
+				if (!string.IsNullOrEmpty(state.TexturePath))
+				{
+					resources.Add(state.TexturePath);
+				}
+			}
+			foreach (string mood in character.Moods)
+			{
+				resources.Add("res://assets/img/bust/" + characterId + "/" + mood + ".png");
+			}
+			characterResources[characterId] = resources;
 		}
 
 		public void OverrideCharacterName(string characterId, string newName)
@@ -120,8 +147,12 @@ namespace LacieEngine.Characters
 			Game.State.Overrides.RemoveAll((string k, string v) => k.StartsWith("chara." + characterId + ".busts."));
 		}
 
-		public Texture GetMoodTexture(string characterId, string mood)
+		public string ResolveMood(string characterId, string mood)
 		{
+			if (mood.IsNullOrEmpty())
+			{
+				mood = "default";
+			}
 			if (Game.State.Overrides.ContainsKey("chara." + characterId + ".busts." + mood))
 			{
 				mood = Game.State.Overrides["chara." + characterId + ".busts." + mood];
@@ -130,25 +161,20 @@ namespace LacieEngine.Characters
 			{
 				mood = Game.State.Overrides["chara." + characterId + ".busts.all"];
 			}
-			return GD.Load<Texture>("res://assets/img/bust/" + characterId + "/" + mood + ".png");
+			return mood;
 		}
 
-		private void GatherResourcesForCharacter(string characterId)
+		public string GetBustPath(string characterId, string mood)
 		{
-			List<string> resources = new List<string>();
-			resources.Add("res://definitions/characters/" + characterId + ".json");
-			if (GDUtil.FolderExists("res://assets/sprite/common/character/" + characterId))
-			{
-				resources.AddRange(GDUtil.ListFilesInPath("res://assets/sprite/common/character/" + characterId + "/", ".png"));
-			}
-			if (GDUtil.FolderExists("res://assets/img/bust/" + characterId))
-			{
-				resources.AddRange(GDUtil.ListFilesInPath("res://assets/img/bust/" + characterId + "/", ".png"));
-			}
-			characterResources[characterId] = resources;
+			return Constants.Paths.Busts + characterId + "/" + ResolveMood(characterId, mood) + ".png";
 		}
 
-		private IList<string> FindMoodsForCharacter(string characterId)
+		public Texture GetMoodTexture(string characterId, string mood)
+		{
+			return GD.Load<Texture>(GetBustPath(characterId, mood));
+		}
+
+		private List<string> FindMoodsForCharacter(string characterId)
 		{
 			if (GDUtil.FolderExists("res://assets/img/bust/" + characterId))
 			{
@@ -161,7 +187,7 @@ namespace LacieEngine.Characters
 					return moods;
 				}
 			}
-			return Array.Empty<string>();
+			return new List<string>();
 		}
 
 		private void LoadCharacterSpriteData(Character character, CharacterDTO characterDto)
@@ -208,11 +234,9 @@ namespace LacieEngine.Characters
 			string p = "res://assets/sprite/common/character/" + character.Id + "/" + character.Id;
 			foreach (Character.CharacterStateSprites stateSprite2 in character.StateSprites.Values)
 			{
-				string s = stateSprite2.TextureVariation + ".png";
-				string n = stateSprite2.TextureVariation + "_n.png";
-				stateSprite2.Texture = (GDUtil.FileExists(p + s) ? GD.Load<Texture>(p + s) : null);
-				stateSprite2.NormalMap = (GDUtil.FileExists(p + n) ? GD.Load<Texture>(p + n) : null);
-				if (stateSprite2.Texture == null)
+				string path = p + stateSprite2.TextureVariation + ".png";
+				stateSprite2.TexturePath = (GDUtil.FileExists(path) ? path : null);
+				if (stateSprite2.TexturePath == null)
 				{
 					Log.Error("[CharacterManager] [", character.Id, "] No texture variation found ", stateSprite2.TextureVariation);
 				}

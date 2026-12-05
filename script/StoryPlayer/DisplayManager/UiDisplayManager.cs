@@ -51,16 +51,35 @@ namespace LacieEngine.StoryPlayer
 			if (currentFramePos != pos)
 			{
 				currentFramePos = pos;
-				switch (pos)
-				{
-				case FramePosition.Bottom:
-					visiblePos = new Vector2((Game.Settings.BaseResolution.x - storyPlayer.nFrame.RectSize.x) / 2f, Game.Settings.BaseResolution.y - storyPlayer.nFrame.RectSize.y - 10f);
-					break;
-				case FramePosition.Center:
-					visiblePos = new Vector2((Game.Settings.BaseResolution.x - storyPlayer.nFrame.RectSize.x) / 2f, (Game.Settings.BaseResolution.y - storyPlayer.nFrame.RectSize.y - 10f) / 2f);
-					break;
-				}
+				RecalculateVisiblePos();
 				HideUi();
+			}
+		}
+
+		private void RecalculateVisiblePos()
+		{
+			Vector2 baseSize = GDUtil.RenderBaseSize();
+			switch (currentFramePos)
+			{
+			case FramePosition.Bottom:
+				visiblePos = new Vector2((baseSize.x - storyPlayer.nFrame.RectSize.x) / 2f, baseSize.y - storyPlayer.nFrame.RectSize.y - 10f);
+				break;
+			case FramePosition.Center:
+				visiblePos = new Vector2((baseSize.x - storyPlayer.nFrame.RectSize.x) / 2f, (baseSize.y - storyPlayer.nFrame.RectSize.y - 10f) / 2f);
+				break;
+			}
+		}
+
+		public void RefreshLayout()
+		{
+			if (currentFramePos == FramePosition.None)
+			{
+				return;
+			}
+			RecalculateVisiblePos();
+			if (Visible)
+			{
+				storyPlayer.nFrame.RectPosition = visiblePos;
 			}
 		}
 

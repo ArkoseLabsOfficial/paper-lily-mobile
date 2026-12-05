@@ -37,6 +37,8 @@ namespace LacieEngine.Core
 
 		private bool flyoutInProgress;
 
+		private bool _layoutRefreshPending;
+
 		private Queue<Tuple<Control, float>> pendingFlyouts = new Queue<Tuple<Control, float>>();
 
 		public void Init()
@@ -46,7 +48,7 @@ namespace LacieEngine.Core
 				Name = "Screen";
 				SetAnchorsAndMarginsPreset(LayoutPreset.Wide);
 				nPixelLayer = GDUtil.MakeNode<Viewport>("PixelLayer");
-				nPixelLayer.Size = Game.Settings.BaseResolution * Game.Settings.ResolutionScalePixel;
+				nPixelLayer.Size = PixelLayerSize();
 				nPixelLayer.HandleInputLocally = false;
 				nPixelLayer.RenderTargetUpdateMode = Viewport.UpdateMode.Always;
 				nPixelLayer.OwnWorld = true;
@@ -156,11 +158,23 @@ namespace LacieEngine.Core
 
 		public void UpdateShaders()
 		{
-			ShaderMaterial obj = nPixelLayerDisplay.Material as ShaderMaterial;
+			ShaderMaterial obj = nPixelLayerDisplay?.Material as ShaderMaterial;
+			if (obj == null)
+			{
+				return;
+			}
 			obj.SetShaderParam("brightness", decimal.ToSingle(Game.Settings.Brightness));
 			obj.SetShaderParam("contrast", decimal.ToSingle(Game.Settings.Contrast));
 			obj.SetShaderParam("saturation", decimal.ToSingle(Game.Settings.Saturation));
 			obj.SetShaderParam("gamma", decimal.ToSingle(Game.Settings.Gamma));
+			bool nearestUpscale = false;
+			if (OS.HasFeature("mobile") && nPixelLayer.IsValid() && nPixelLayer.Size.x > 0f && Game.Root.Size.x > 0f)
+			{
+				float ratioX = Game.Root.Size.x / nPixelLayer.Size.x;
+				float ratioY = Game.Root.Size.y / nPixelLayer.Size.y;
+				nearestUpscale = Mathf.Abs(ratioX - Mathf.Round(ratioX)) < 0.01f && Mathf.Abs(ratioY - Mathf.Round(ratioY)) < 0.01f;
+			}
+			obj.SetShaderParam("mobile", nearestUpscale);
 		}
 
 		public void OpenMenu()
@@ -285,8 +299,7 @@ namespace LacieEngine.Core
 				flyoutInProgress = true;
 				Control nFlyoutLayer = (Control)layers[IScreenManager.Layer.Flyout];
 				nFlyoutLayer.AddChild(flyout);
-				new Vector2(Game.Settings.BaseResolution.x, 15f);
-				Vector2 to = new Vector2(Game.Settings.BaseResolution.x - flyout.RectSize.x - 15f, 15f);
+				Vector2 to = new Vector2(GDUtil.RenderBaseSize().x - flyout.RectSize.x - 15f, 15f);
 				LacieAnimation slideIn = new SlideInRightAnimation(nFlyoutLayer, flyout.RectSize.x - 15f, to, 0.3f);
 				LacieAnimation slideOut = new SlideOutRightAnimation(nFlyoutLayer, flyout.RectSize.x - 15f, to, 0.3f);
 				Game.Audio.PlaySystemSound("res://assets/sfx/ui_objective.ogg");
@@ -315,7 +328,90 @@ namespace LacieEngine.Core
 
 		public void RefreshPixelScaling()
 		{
-			nPixelLayer.Size = Game.Settings.BaseResolution * Game.Settings.ResolutionScalePixel;
+			nPixelLayer.Size = PixelLayerSize();
+			ResizeLayersForViewport(GDUtil.RenderBaseSize());
+		}
+
+		public void QueueLayoutRefresh()
+		{
+			_layoutRefreshPending = true;
+			SetProcess(true);
+		}
+
+		public override void _Process(float delta)
+		{
+			if (_layoutRefreshPending)
+			{
+				_layoutRefreshPending = false;
+				ResizeLayersForViewport(GDUtil.RenderBaseSize());
+			}
+		}
+
+		private void ResizeLayersForViewport(Vector2 baseSize)
+		{
+			SetAnchorsAndMarginsPreset(LayoutPreset.Wide);
+			if (RectSize != baseSize)
+			{
+				RectSize = baseSize;
+			}
+			foreach (Node layer in layers.Values)
+			{
+				if (layer is Control control)
+				{
+					control.SetAnchorsAndMarginsPreset(LayoutPreset.Wide);
+					if (control.RectSize != baseSize)
+					{
+						control.RectSize = baseSize;
+					}
+					NotifyLayoutChanged(control);
+				}
+			}
+			if (nPixelLayerDisplay.IsValid())
+			{
+				nPixelLayerDisplay.SetAnchorsAndMarginsPreset(LayoutPreset.Wide);
+				if (nPixelLayerDisplay.RectSize != baseSize)
+				{
+					nPixelLayerDisplay.RectSize = baseSize;
+				}
+			}
+			if (nScreenDarkener.IsValid() && nScreenDarkener.RectSize != baseSize)
+			{
+				nScreenDarkener.RectSize = baseSize;
+			}
+			if (nBlackOverlay.IsValid() && nBlackOverlay.RectSize != baseSize)
+			{
+				nBlackOverlay.RectSize = baseSize;
+			}
+		}
+
+		private Vector2 PixelLayerSize()
+		{
+			float scale = Game.Settings.ResolutionScalePixel;
+			return (GDUtil.RenderBaseSize() * scale).Floor();
+		}
+
+		private static void NotifyLayoutChanged(Control control)
+		{
+			control.MinimumSizeChanged();
+			foreach (Node child in control.GetChildren())
+			{
+				if (child is Control childControl)
+				{
+					NotifyLayoutChanged(childControl);
+				}
+			}
+		}
+
+		public void AddUnderFade(Node node)
+		{
+			AddChild(node);
+			MoveChild(node, nBlackOverlay.GetIndex());
+		}
+
+		public Node GetCurrentScreen()
+		{
+			Node screenLayer = layers[IScreenManager.Layer.Screen];
+			return screenLayer.GetChildCount() > 0 ? screenLayer.GetChild(0) : null;
 		}
 	}
 }

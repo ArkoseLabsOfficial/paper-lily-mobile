@@ -45,9 +45,12 @@ namespace LacieEngine.Nodes
 			Name = "Timer";
 			nLabel = GDUtil.MakeNode<Label>("TimerLabel");
 			nLabel.SetDefaultFontAndColor();
-			nLabel.RectPosition = new Vector2(300f, 5f);
+			nLabel.Align = Label.AlignEnum.Center;
+			nLabel.Valign = Label.VAlign.Top;
 			nLabel.Visible = _visible;
 			Game.Screen.AddToLayer(IScreenManager.Layer.HUD, nLabel);
+			nLabel.SetAnchorsAndMarginsPreset(Control.LayoutPreset.Wide);
+			nLabel.MarginTop = 5f;
 		}
 
 		public override void _ExitTree()

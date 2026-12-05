@@ -4,6 +4,7 @@ uniform float brightness = 1.0;
 uniform float contrast = 1.0;
 uniform float saturation = 1.0;
 uniform float gamma = 0.0;
+uniform bool mobile = false;
 
 vec4 texturePointSmooth(sampler2D tex, vec2 uv) {
 	vec2 size = vec2(textureSize(tex, 0));
@@ -41,7 +42,7 @@ vec4 imageCorrection(vec4 c) {
 }
 
 void fragment() {
-	vec4 output = texturePointSmooth(TEXTURE, UV);
+	vec4 output = mobile ? texture(TEXTURE, UV) : texturePointSmooth(TEXTURE, UV);
     output = imageCorrection(output);
 	COLOR = output.rgba;
 }

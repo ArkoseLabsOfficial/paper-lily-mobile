@@ -68,6 +68,8 @@ namespace LacieEngine.Minigames
 
 		private int attemptsLeft;
 
+		private bool ended;
+
 		private Random random = new Random();
 
 		[Export(PropertyHint.None, "")]
@@ -97,14 +99,28 @@ namespace LacieEngine.Minigames
 
 		public override void _Input(InputEvent @event)
 		{
-			string text = Inputs.Handle(@event, Inputs.Processor.Minigame, HandledInputs);
-			if (!(text == "input_action"))
+			if (@event is InputEventScreenTouch touch && touch.Pressed)
 			{
-				if (text == "debug_key")
-				{
-					Game.InputProcessor = Inputs.Processor.None;
-					Game.Minigames.End(OnSuccessEvent);
-				}
+				StopBar();
+				return;
+			}
+			string text = Inputs.Handle(@event, Inputs.Processor.Minigame, HandledInputs);
+			if (text == "input_action")
+			{
+				StopBar();
+			}
+			else if (text == "debug_key")
+			{
+				ended = true;
+				Game.InputProcessor = Inputs.Processor.None;
+				Game.Minigames.End(OnSuccessEvent);
+			}
+		}
+
+		private void StopBar()
+		{
+			if (ended)
+			{
 				return;
 			}
 			float position = nPlayer.RectPosition.x - 54f + (float)arrowOffset;
@@ -114,6 +130,7 @@ namespace LacieEngine.Minigames
 				nProgress.Value = (float)(currentSegment - 1) / (float)Segments.Length * 100f;
 				if (currentSegment > Segments.Length)
 				{
+					ended = true;
 					Game.InputProcessor = Inputs.Processor.None;
 					EndMinigameOnSuccess();
 				}
@@ -130,6 +147,7 @@ namespace LacieEngine.Minigames
 				attemptIndicators[attemptsLeft].Texture = GD.Load("res://assets/sprite/common/minigame/timingbar/attempt_used.png") as Texture;
 				if (attemptsLeft <= 0)
 				{
+					ended = true;
 					Game.InputProcessor = Inputs.Processor.None;
 					Game.Minigames.End(OnFailureEvent);
 				}

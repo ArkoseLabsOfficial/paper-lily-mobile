@@ -119,7 +119,7 @@ namespace LacieEngine.UI
 			{
 				NewGame();
 			}, this));
-			if (OS.IsDebugBuild())
+			if (OS.IsDebugBuild() && Game.Settings.HasDebugRoom)
 			{
 				Entries.Add(new SimpleMenuEntry("system.menu.debugroom", () =>
 				{

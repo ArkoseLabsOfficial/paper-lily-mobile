@@ -62,6 +62,14 @@ namespace LacieEngine.Settings
 
 		public string DebugRoom { get; private set; }
 
+		public bool HasDebugRoom
+		{
+			get
+			{
+				return !DebugRoom.IsNullOrEmpty() && GDUtil.FileExists("res://resources/nodes/rooms/" + DebugRoom + ".tscn");
+			}
+		}
+
 		public bool DebugQuickstartOn { get; private set; }
 
 		public string DebugQuickstartRoom { get; private set; }
@@ -103,6 +111,8 @@ namespace LacieEngine.Settings
 		public bool BatterySaver { get; private set; }
 
 		public bool HideCursor { get; private set; }
+
+		public bool MobileFullscreen { get; private set; }
 
 		public bool ObjectiveNotifications { get; private set; }
 
@@ -152,6 +162,7 @@ namespace LacieEngine.Settings
 			Renderer = GDUtil.ReadSetting<string>("rendering/quality/driver/driver_name");
 			BatterySaver = GDUtil.ReadSetting<bool>("application/run/low_processor_mode");
 			HideCursor = GDUtil.ReadSetting<bool>("lacie_engine/input/hide_cursor");
+			MobileFullscreen = GDUtil.ReadSetting<bool>("lacie_engine/video/mobile_fullscreen");
 			ObjectiveNotifications = GDUtil.ReadSetting<bool>("lacie_engine/game/objective_notifications");
 			InputProfile = GDUtil.ReadSetting<string>("lacie_engine/input/profile");
 			InputProfileCustom = GDUtil.ReadSetting<bool>("lacie_engine/input/profile_custom");
@@ -242,6 +253,46 @@ namespace LacieEngine.Settings
 			foreach (SettingParent value in _settings.Values)
 			{
 				value.Apply();
+			}
+			ApplyMobileFullscreen();
+		}
+
+		public void ApplyMobileFullscreen()
+		{
+			if (!OS.HasFeature("mobile"))
+			{
+				return;
+			}
+			SceneTree.StretchAspect aspect = (MobileFullscreen ? SceneTree.StretchAspect.Expand : SceneTree.StretchAspect.Keep);
+			Game.Tree.SetScreenStretch(SceneTree.StretchMode.Mode2d, aspect, BaseResolution);
+			if (Game.Screen is ScreenManager screenManager)
+			{
+				screenManager.RefreshPixelScaling();
+				screenManager.QueueLayoutRefresh();
+			}
+			else
+			{
+				Game.Screen?.RefreshPixelScaling();
+			}
+			Game.Room?.RefreshPixelScaling();
+			Game.StoryPlayer?.RefreshLayout();
+			if (Game.Room?.CurrentRoom != null)
+			{
+				Game.Camera?.ApplyRoomSettings();
+			}
+			else
+			{
+				Game.Camera?.RefreshZoom();
+			}
+		}
+
+		public void SetMobileFullscreen(bool value)
+		{
+			if (MobileFullscreen != value)
+			{
+				MobileFullscreen = value;
+				unsaved["lacie_engine/video/mobile_fullscreen"] = MobileFullscreen;
+				ApplyMobileFullscreen();
 			}
 		}
 

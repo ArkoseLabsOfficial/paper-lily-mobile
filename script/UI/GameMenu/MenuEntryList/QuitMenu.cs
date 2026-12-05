@@ -11,7 +11,7 @@ namespace LacieEngine.UI
 		{
 			Container = container;
 			Entries = new List<IMenuEntry>();
-			if (OS.IsDebugBuild())
+			if (OS.IsDebugBuild() && Game.Settings.HasDebugRoom)
 			{
 				Entries.Add(new SimpleMenuEntry("system.menu.quit.debugroom", () =>
 				{

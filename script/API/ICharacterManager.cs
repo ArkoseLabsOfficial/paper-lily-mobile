@@ -24,6 +24,10 @@ namespace LacieEngine.API
 
 		Texture GetMoodTexture(string characterId, string mood);
 
+		string GetBustPath(string characterId, string mood);
+
+		string ResolveMood(string characterId, string mood);
+
 		IList<string> GetDependencies(string characterId);
 	}
 }
