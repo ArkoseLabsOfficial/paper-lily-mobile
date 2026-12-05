@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/floor_pebblestone_tiles.png-d2f29b1c5fceb07d29c38e84989b716b.stex"
+path.s3tc="res://.import/floor_pebblestone_tiles.png-d2f29b1c5fceb07d29c38e84989b716b.s3tc.stex"
+path.etc2="res://.import/floor_pebblestone_tiles.png-d2f29b1c5fceb07d29c38e84989b716b.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/forest/station_stop/tiles/floor_pebblestone_tiles.png"
-dest_files=[ "res://.import/floor_pebblestone_tiles.png-d2f29b1c5fceb07d29c38e84989b716b.stex" ]
+dest_files=[ "res://.import/floor_pebblestone_tiles.png-d2f29b1c5fceb07d29c38e84989b716b.s3tc.stex", "res://.import/floor_pebblestone_tiles.png-d2f29b1c5fceb07d29c38e84989b716b.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

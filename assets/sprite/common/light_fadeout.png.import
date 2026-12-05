@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/light_fadeout.png-f9e555ca282a95aa076d369fd94d4dcb.stex"
+path.s3tc="res://.import/light_fadeout.png-f9e555ca282a95aa076d369fd94d4dcb.s3tc.stex"
+path.etc2="res://.import/light_fadeout.png-f9e555ca282a95aa076d369fd94d4dcb.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/common/light_fadeout.png"
-dest_files=[ "res://.import/light_fadeout.png-f9e555ca282a95aa076d369fd94d4dcb.stex" ]
+dest_files=[ "res://.import/light_fadeout.png-f9e555ca282a95aa076d369fd94d4dcb.s3tc.stex", "res://.import/light_fadeout.png-f9e555ca282a95aa076d369fd94d4dcb.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/smile7.png-a5a65abb9e351095b6e8d0dc30a39931.stex"
+path.s3tc="res://.import/smile7.png-a5a65abb9e351095b6e8d0dc30a39931.s3tc.stex"
+path.etc2="res://.import/smile7.png-a5a65abb9e351095b6e8d0dc30a39931.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/bust/sai/smile7.png"
-dest_files=[ "res://.import/smile7.png-a5a65abb9e351095b6e8d0dc30a39931.stex" ]
+dest_files=[ "res://.import/smile7.png-a5a65abb9e351095b6e8d0dc30a39931.s3tc.stex", "res://.import/smile7.png-a5a65abb9e351095b6e8d0dc30a39931.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

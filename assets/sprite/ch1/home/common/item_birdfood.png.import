@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/item_birdfood.png-ed8513c6c093f9e8f0315c9e2f70339f.stex"
+path.s3tc="res://.import/item_birdfood.png-ed8513c6c093f9e8f0315c9e2f70339f.s3tc.stex"
+path.etc2="res://.import/item_birdfood.png-ed8513c6c093f9e8f0315c9e2f70339f.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/home/common/item_birdfood.png"
-dest_files=[ "res://.import/item_birdfood.png-ed8513c6c093f9e8f0315c9e2f70339f.stex" ]
+dest_files=[ "res://.import/item_birdfood.png-ed8513c6c093f9e8f0315c9e2f70339f.s3tc.stex", "res://.import/item_birdfood.png-ed8513c6c093f9e8f0315c9e2f70339f.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

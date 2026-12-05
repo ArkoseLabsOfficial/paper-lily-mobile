@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/misc_bag_1.png-08d54d7183764e6aa85a2e6c996a607a.stex"
+path.s3tc="res://.import/misc_bag_1.png-08d54d7183764e6aa85a2e6c996a607a.s3tc.stex"
+path.etc2="res://.import/misc_bag_1.png-08d54d7183764e6aa85a2e6c996a607a.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/facility/lab/misc_bag_1.png"
-dest_files=[ "res://.import/misc_bag_1.png-08d54d7183764e6aa85a2e6c996a607a.stex" ]
+dest_files=[ "res://.import/misc_bag_1.png-08d54d7183764e6aa85a2e6c996a607a.s3tc.stex", "res://.import/misc_bag_1.png-08d54d7183764e6aa85a2e6c996a607a.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

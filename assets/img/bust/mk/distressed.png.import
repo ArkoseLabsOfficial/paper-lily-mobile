@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/distressed.png-d17d986be18d2cd316a51dd4322a7071.stex"
+path.s3tc="res://.import/distressed.png-d17d986be18d2cd316a51dd4322a7071.s3tc.stex"
+path.etc2="res://.import/distressed.png-d17d986be18d2cd316a51dd4322a7071.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/bust/mk/distressed.png"
-dest_files=[ "res://.import/distressed.png-d17d986be18d2cd316a51dd4322a7071.stex" ]
+dest_files=[ "res://.import/distressed.png-d17d986be18d2cd316a51dd4322a7071.s3tc.stex", "res://.import/distressed.png-d17d986be18d2cd316a51dd4322a7071.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

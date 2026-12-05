@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/sad4.png-490cb9c8524c82cbc5d33e4967d8e883.stex"
+path.s3tc="res://.import/sad4.png-490cb9c8524c82cbc5d33e4967d8e883.s3tc.stex"
+path.etc2="res://.import/sad4.png-490cb9c8524c82cbc5d33e4967d8e883.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/bust/aoi/sad4.png"
-dest_files=[ "res://.import/sad4.png-490cb9c8524c82cbc5d33e4967d8e883.stex" ]
+dest_files=[ "res://.import/sad4.png-490cb9c8524c82cbc5d33e4967d8e883.s3tc.stex", "res://.import/sad4.png-490cb9c8524c82cbc5d33e4967d8e883.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

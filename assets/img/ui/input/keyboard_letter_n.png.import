@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/keyboard_letter_n.png-5e029164e3be1c5f1712f2870ab4ec82.stex"
+path.s3tc="res://.import/keyboard_letter_n.png-5e029164e3be1c5f1712f2870ab4ec82.s3tc.stex"
+path.etc2="res://.import/keyboard_letter_n.png-5e029164e3be1c5f1712f2870ab4ec82.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/ui/input/keyboard_letter_n.png"
-dest_files=[ "res://.import/keyboard_letter_n.png-5e029164e3be1c5f1712f2870ab4ec82.stex" ]
+dest_files=[ "res://.import/keyboard_letter_n.png-5e029164e3be1c5f1712f2870ab4ec82.s3tc.stex", "res://.import/keyboard_letter_n.png-5e029164e3be1c5f1712f2870ab4ec82.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

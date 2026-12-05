@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/wall_lightswitch.png-3105c728b1a0bdc19fed27b1a5c9321a.stex"
+path.s3tc="res://.import/wall_lightswitch.png-3105c728b1a0bdc19fed27b1a5c9321a.s3tc.stex"
+path.etc2="res://.import/wall_lightswitch.png-3105c728b1a0bdc19fed27b1a5c9321a.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/home/kitchen/wall_lightswitch.png"
-dest_files=[ "res://.import/wall_lightswitch.png-3105c728b1a0bdc19fed27b1a5c9321a.stex" ]
+dest_files=[ "res://.import/wall_lightswitch.png-3105c728b1a0bdc19fed27b1a5c9321a.s3tc.stex", "res://.import/wall_lightswitch.png-3105c728b1a0bdc19fed27b1a5c9321a.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

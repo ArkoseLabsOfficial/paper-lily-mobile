@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/coy.png-a4c4915aa00ad1253d824c45e3ce1606.stex"
+path.s3tc="res://.import/coy.png-a4c4915aa00ad1253d824c45e3ce1606.s3tc.stex"
+path.etc2="res://.import/coy.png-a4c4915aa00ad1253d824c45e3ce1606.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/bust/aoi/coy.png"
-dest_files=[ "res://.import/coy.png-a4c4915aa00ad1253d824c45e3ce1606.stex" ]
+dest_files=[ "res://.import/coy.png-a4c4915aa00ad1253d824c45e3ce1606.s3tc.stex", "res://.import/coy.png-a4c4915aa00ad1253d824c45e3ce1606.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

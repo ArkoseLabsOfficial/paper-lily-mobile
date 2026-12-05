@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/struct_well.png-4464839ace5ecfd483c5defe1c361236.stex"
+path.s3tc="res://.import/struct_well.png-4464839ace5ecfd483c5defe1c361236.s3tc.stex"
+path.etc2="res://.import/struct_well.png-4464839ace5ecfd483c5defe1c361236.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/facility/lab/struct_well.png"
-dest_files=[ "res://.import/struct_well.png-4464839ace5ecfd483c5defe1c361236.stex" ]
+dest_files=[ "res://.import/struct_well.png-4464839ace5ecfd483c5defe1c361236.s3tc.stex", "res://.import/struct_well.png-4464839ace5ecfd483c5defe1c361236.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

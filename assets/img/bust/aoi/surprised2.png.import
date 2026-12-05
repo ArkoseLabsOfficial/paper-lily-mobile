@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/surprised2.png-85aeddcf13bb8d5a11c6151fd17adf12.stex"
+path.s3tc="res://.import/surprised2.png-85aeddcf13bb8d5a11c6151fd17adf12.s3tc.stex"
+path.etc2="res://.import/surprised2.png-85aeddcf13bb8d5a11c6151fd17adf12.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/bust/aoi/surprised2.png"
-dest_files=[ "res://.import/surprised2.png-85aeddcf13bb8d5a11c6151fd17adf12.stex" ]
+dest_files=[ "res://.import/surprised2.png-85aeddcf13bb8d5a11c6151fd17adf12.s3tc.stex", "res://.import/surprised2.png-85aeddcf13bb8d5a11c6151fd17adf12.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

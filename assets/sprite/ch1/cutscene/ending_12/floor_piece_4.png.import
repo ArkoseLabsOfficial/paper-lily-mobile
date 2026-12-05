@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/floor_piece_4.png-ed8b7f66f8f12bfd46724ac6fda140fc.stex"
+path.s3tc="res://.import/floor_piece_4.png-ed8b7f66f8f12bfd46724ac6fda140fc.s3tc.stex"
+path.etc2="res://.import/floor_piece_4.png-ed8b7f66f8f12bfd46724ac6fda140fc.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/cutscene/ending_12/floor_piece_4.png"
-dest_files=[ "res://.import/floor_piece_4.png-ed8b7f66f8f12bfd46724ac6fda140fc.stex" ]
+dest_files=[ "res://.import/floor_piece_4.png-ed8b7f66f8f12bfd46724ac6fda140fc.s3tc.stex", "res://.import/floor_piece_4.png-ed8b7f66f8f12bfd46724ac6fda140fc.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

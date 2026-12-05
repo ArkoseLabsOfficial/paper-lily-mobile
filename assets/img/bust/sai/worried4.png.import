@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/worried4.png-da40c277993a148193be619d3ac3a272.stex"
+path.s3tc="res://.import/worried4.png-da40c277993a148193be619d3ac3a272.s3tc.stex"
+path.etc2="res://.import/worried4.png-da40c277993a148193be619d3ac3a272.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/bust/sai/worried4.png"
-dest_files=[ "res://.import/worried4.png-da40c277993a148193be619d3ac3a272.stex" ]
+dest_files=[ "res://.import/worried4.png-da40c277993a148193be619d3ac3a272.s3tc.stex", "res://.import/worried4.png-da40c277993a148193be619d3ac3a272.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

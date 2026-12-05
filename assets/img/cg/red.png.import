@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/red.png-dd0e417269dd7881e1ad444228453993.stex"
+path.s3tc="res://.import/red.png-dd0e417269dd7881e1ad444228453993.s3tc.stex"
+path.etc2="res://.import/red.png-dd0e417269dd7881e1ad444228453993.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/cg/red.png"
-dest_files=[ "res://.import/red.png-dd0e417269dd7881e1ad444228453993.stex" ]
+dest_files=[ "res://.import/red.png-dd0e417269dd7881e1ad444228453993.s3tc.stex", "res://.import/red.png-dd0e417269dd7881e1ad444228453993.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/boxpuzzle.png-690c02be62b6bb2b19ad88707cfe4997.stex"
+path.s3tc="res://.import/boxpuzzle.png-690c02be62b6bb2b19ad88707cfe4997.s3tc.stex"
+path.etc2="res://.import/boxpuzzle.png-690c02be62b6bb2b19ad88707cfe4997.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/tutorial/boxpuzzle.png"
-dest_files=[ "res://.import/boxpuzzle.png-690c02be62b6bb2b19ad88707cfe4997.stex" ]
+dest_files=[ "res://.import/boxpuzzle.png-690c02be62b6bb2b19ad88707cfe4997.s3tc.stex", "res://.import/boxpuzzle.png-690c02be62b6bb2b19ad88707cfe4997.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

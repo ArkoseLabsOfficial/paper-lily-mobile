@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/icon_fishing.png-1a636c59869732603833d830d79060d2.stex"
+path.s3tc="res://.import/icon_fishing.png-1a636c59869732603833d830d79060d2.s3tc.stex"
+path.etc2="res://.import/icon_fishing.png-1a636c59869732603833d830d79060d2.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/common/minigame/timingbar/icon_fishing.png"
-dest_files=[ "res://.import/icon_fishing.png-1a636c59869732603833d830d79060d2.stex" ]
+dest_files=[ "res://.import/icon_fishing.png-1a636c59869732603833d830d79060d2.s3tc.stex", "res://.import/icon_fishing.png-1a636c59869732603833d830d79060d2.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

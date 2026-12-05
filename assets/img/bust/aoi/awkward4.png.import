@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/awkward4.png-f8cc2ae57345cc88570cb6126e15e278.stex"
+path.s3tc="res://.import/awkward4.png-f8cc2ae57345cc88570cb6126e15e278.s3tc.stex"
+path.etc2="res://.import/awkward4.png-f8cc2ae57345cc88570cb6126e15e278.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/bust/aoi/awkward4.png"
-dest_files=[ "res://.import/awkward4.png-f8cc2ae57345cc88570cb6126e15e278.stex" ]
+dest_files=[ "res://.import/awkward4.png-f8cc2ae57345cc88570cb6126e15e278.s3tc.stex", "res://.import/awkward4.png-f8cc2ae57345cc88570cb6126e15e278.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

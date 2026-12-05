@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/wall_panel.png-d9f9728eea4b8a4b4a0f2b07220d014b.stex"
+path.s3tc="res://.import/wall_panel.png-d9f9728eea4b8a4b4a0f2b07220d014b.s3tc.stex"
+path.etc2="res://.import/wall_panel.png-d9f9728eea4b8a4b4a0f2b07220d014b.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/facility/controlroom/wall_panel.png"
-dest_files=[ "res://.import/wall_panel.png-d9f9728eea4b8a4b4a0f2b07220d014b.stex" ]
+dest_files=[ "res://.import/wall_panel.png-d9f9728eea4b8a4b4a0f2b07220d014b.s3tc.stex", "res://.import/wall_panel.png-d9f9728eea4b8a4b4a0f2b07220d014b.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/floor_mushroom2.png-b9798b8798b4f5370ceaae78bb43f727.stex"
+path.s3tc="res://.import/floor_mushroom2.png-b9798b8798b4f5370ceaae78bb43f727.s3tc.stex"
+path.etc2="res://.import/floor_mushroom2.png-b9798b8798b4f5370ceaae78bb43f727.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/forest/center/floor_mushroom2.png"
-dest_files=[ "res://.import/floor_mushroom2.png-b9798b8798b4f5370ceaae78bb43f727.stex" ]
+dest_files=[ "res://.import/floor_mushroom2.png-b9798b8798b4f5370ceaae78bb43f727.s3tc.stex", "res://.import/floor_mushroom2.png-b9798b8798b4f5370ceaae78bb43f727.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

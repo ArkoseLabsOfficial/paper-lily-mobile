@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/button_9_night.png-b277205814048c66693f2e802b7403d9.stex"
+path.s3tc="res://.import/button_9_night.png-b277205814048c66693f2e802b7403d9.s3tc.stex"
+path.etc2="res://.import/button_9_night.png-b277205814048c66693f2e802b7403d9.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/minigame/pointandclick/phone/button_9_night.png"
-dest_files=[ "res://.import/button_9_night.png-b277205814048c66693f2e802b7403d9.stex" ]
+dest_files=[ "res://.import/button_9_night.png-b277205814048c66693f2e802b7403d9.s3tc.stex", "res://.import/button_9_night.png-b277205814048c66693f2e802b7403d9.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

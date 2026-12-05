@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/aoi_dark.png-a72f0c3fcc0cb627e3b5e67608853aac.stex"
+path.s3tc="res://.import/aoi_dark.png-a72f0c3fcc0cb627e3b5e67608853aac.s3tc.stex"
+path.etc2="res://.import/aoi_dark.png-a72f0c3fcc0cb627e3b5e67608853aac.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/common/character/aoi/aoi_dark.png"
-dest_files=[ "res://.import/aoi_dark.png-a72f0c3fcc0cb627e3b5e67608853aac.stex" ]
+dest_files=[ "res://.import/aoi_dark.png-a72f0c3fcc0cb627e3b5e67608853aac.s3tc.stex", "res://.import/aoi_dark.png-a72f0c3fcc0cb627e3b5e67608853aac.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

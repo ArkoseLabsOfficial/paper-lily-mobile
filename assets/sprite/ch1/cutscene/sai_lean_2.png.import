@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/sai_lean_2.png-492ab5fb1388df373dea250c8b0b4c96.stex"
+path.s3tc="res://.import/sai_lean_2.png-492ab5fb1388df373dea250c8b0b4c96.s3tc.stex"
+path.etc2="res://.import/sai_lean_2.png-492ab5fb1388df373dea250c8b0b4c96.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/cutscene/sai_lean_2.png"
-dest_files=[ "res://.import/sai_lean_2.png-492ab5fb1388df373dea250c8b0b4c96.stex" ]
+dest_files=[ "res://.import/sai_lean_2.png-492ab5fb1388df373dea250c8b0b4c96.s3tc.stex", "res://.import/sai_lean_2.png-492ab5fb1388df373dea250c8b0b4c96.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/annoyed2.png-bf86c30b4607ffcaf4aaeee9a03c2a93.stex"
+path.s3tc="res://.import/annoyed2.png-bf86c30b4607ffcaf4aaeee9a03c2a93.s3tc.stex"
+path.etc2="res://.import/annoyed2.png-bf86c30b4607ffcaf4aaeee9a03c2a93.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/bust/ch1_moth_girl/annoyed2.png"
-dest_files=[ "res://.import/annoyed2.png-bf86c30b4607ffcaf4aaeee9a03c2a93.stex" ]
+dest_files=[ "res://.import/annoyed2.png-bf86c30b4607ffcaf4aaeee9a03c2a93.s3tc.stex", "res://.import/annoyed2.png-bf86c30b4607ffcaf4aaeee9a03c2a93.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

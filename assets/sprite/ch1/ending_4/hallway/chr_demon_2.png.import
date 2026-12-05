@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/chr_demon_2.png-d9e6b08cf2aa601ad4c685151b96c12c.stex"
+path.s3tc="res://.import/chr_demon_2.png-d9e6b08cf2aa601ad4c685151b96c12c.s3tc.stex"
+path.etc2="res://.import/chr_demon_2.png-d9e6b08cf2aa601ad4c685151b96c12c.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/ending_4/hallway/chr_demon_2.png"
-dest_files=[ "res://.import/chr_demon_2.png-d9e6b08cf2aa601ad4c685151b96c12c.stex" ]
+dest_files=[ "res://.import/chr_demon_2.png-d9e6b08cf2aa601ad4c685151b96c12c.s3tc.stex", "res://.import/chr_demon_2.png-d9e6b08cf2aa601ad4c685151b96c12c.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

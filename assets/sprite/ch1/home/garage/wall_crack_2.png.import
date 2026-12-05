@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/wall_crack_2.png-c19fe2dbc3341c1f4e8e89138abcd3cd.stex"
+path.s3tc="res://.import/wall_crack_2.png-c19fe2dbc3341c1f4e8e89138abcd3cd.s3tc.stex"
+path.etc2="res://.import/wall_crack_2.png-c19fe2dbc3341c1f4e8e89138abcd3cd.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/home/garage/wall_crack_2.png"
-dest_files=[ "res://.import/wall_crack_2.png-c19fe2dbc3341c1f4e8e89138abcd3cd.stex" ]
+dest_files=[ "res://.import/wall_crack_2.png-c19fe2dbc3341c1f4e8e89138abcd3cd.s3tc.stex", "res://.import/wall_crack_2.png-c19fe2dbc3341c1f4e8e89138abcd3cd.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

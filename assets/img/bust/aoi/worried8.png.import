@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/worried8.png-5eecc8596d95ea0fdecaff44865940b5.stex"
+path.s3tc="res://.import/worried8.png-5eecc8596d95ea0fdecaff44865940b5.s3tc.stex"
+path.etc2="res://.import/worried8.png-5eecc8596d95ea0fdecaff44865940b5.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/bust/aoi/worried8.png"
-dest_files=[ "res://.import/worried8.png-5eecc8596d95ea0fdecaff44865940b5.stex" ]
+dest_files=[ "res://.import/worried8.png-5eecc8596d95ea0fdecaff44865940b5.s3tc.stex", "res://.import/worried8.png-5eecc8596d95ea0fdecaff44865940b5.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

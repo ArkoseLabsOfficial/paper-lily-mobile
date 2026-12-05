@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/frame_dialogue_tamajump.png-70964844e7409b28fbb2e37631dcfd16.stex"
+path.s3tc="res://.import/frame_dialogue_tamajump.png-70964844e7409b28fbb2e37631dcfd16.s3tc.stex"
+path.etc2="res://.import/frame_dialogue_tamajump.png-70964844e7409b28fbb2e37631dcfd16.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/ui/frame_dialogue_tamajump.png"
-dest_files=[ "res://.import/frame_dialogue_tamajump.png-70964844e7409b28fbb2e37631dcfd16.stex" ]
+dest_files=[ "res://.import/frame_dialogue_tamajump.png-70964844e7409b28fbb2e37631dcfd16.s3tc.stex", "res://.import/frame_dialogue_tamajump.png-70964844e7409b28fbb2e37631dcfd16.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/panic7.png-daa371854d7fb50ae06a6a10fd11c7e9.stex"
+path.s3tc="res://.import/panic7.png-daa371854d7fb50ae06a6a10fd11c7e9.s3tc.stex"
+path.etc2="res://.import/panic7.png-daa371854d7fb50ae06a6a10fd11c7e9.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/bust/aoi/panic7.png"
-dest_files=[ "res://.import/panic7.png-daa371854d7fb50ae06a6a10fd11c7e9.stex" ]
+dest_files=[ "res://.import/panic7.png-daa371854d7fb50ae06a6a10fd11c7e9.s3tc.stex", "res://.import/panic7.png-daa371854d7fb50ae06a6a10fd11c7e9.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/flower5.png-6e2933a436662a980811e9bc8ec6b6ec.stex"
+path.s3tc="res://.import/flower5.png-6e2933a436662a980811e9bc8ec6b6ec.s3tc.stex"
+path.etc2="res://.import/flower5.png-6e2933a436662a980811e9bc8ec6b6ec.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/bust/kett/flower5.png"
-dest_files=[ "res://.import/flower5.png-6e2933a436662a980811e9bc8ec6b6ec.stex" ]
+dest_files=[ "res://.import/flower5.png-6e2933a436662a980811e9bc8ec6b6ec.s3tc.stex", "res://.import/flower5.png-6e2933a436662a980811e9bc8ec6b6ec.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

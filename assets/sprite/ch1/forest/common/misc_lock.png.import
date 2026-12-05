@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/misc_lock.png-273cf149e75a229ebffb815802b6f8be.stex"
+path.s3tc="res://.import/misc_lock.png-273cf149e75a229ebffb815802b6f8be.s3tc.stex"
+path.etc2="res://.import/misc_lock.png-273cf149e75a229ebffb815802b6f8be.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/forest/common/misc_lock.png"
-dest_files=[ "res://.import/misc_lock.png-273cf149e75a229ebffb815802b6f8be.stex" ]
+dest_files=[ "res://.import/misc_lock.png-273cf149e75a229ebffb815802b6f8be.s3tc.stex", "res://.import/misc_lock.png-273cf149e75a229ebffb815802b6f8be.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

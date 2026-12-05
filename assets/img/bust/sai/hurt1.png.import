@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/hurt1.png-c0f425efa704bc7aacd7515a5b708246.stex"
+path.s3tc="res://.import/hurt1.png-c0f425efa704bc7aacd7515a5b708246.s3tc.stex"
+path.etc2="res://.import/hurt1.png-c0f425efa704bc7aacd7515a5b708246.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/bust/sai/hurt1.png"
-dest_files=[ "res://.import/hurt1.png-c0f425efa704bc7aacd7515a5b708246.stex" ]
+dest_files=[ "res://.import/hurt1.png-c0f425efa704bc7aacd7515a5b708246.s3tc.stex", "res://.import/hurt1.png-c0f425efa704bc7aacd7515a5b708246.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

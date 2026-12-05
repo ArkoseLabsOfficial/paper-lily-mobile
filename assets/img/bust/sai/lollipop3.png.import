@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/lollipop3.png-2e39bb24aa6c23e590be015889f79005.stex"
+path.s3tc="res://.import/lollipop3.png-2e39bb24aa6c23e590be015889f79005.s3tc.stex"
+path.etc2="res://.import/lollipop3.png-2e39bb24aa6c23e590be015889f79005.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/bust/sai/lollipop3.png"
-dest_files=[ "res://.import/lollipop3.png-2e39bb24aa6c23e590be015889f79005.stex" ]
+dest_files=[ "res://.import/lollipop3.png-2e39bb24aa6c23e590be015889f79005.s3tc.stex", "res://.import/lollipop3.png-2e39bb24aa6c23e590be015889f79005.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

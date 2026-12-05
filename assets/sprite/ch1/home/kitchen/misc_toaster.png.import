@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/misc_toaster.png-b96fe19b108c3d32691258d7de9f9141.stex"
+path.s3tc="res://.import/misc_toaster.png-b96fe19b108c3d32691258d7de9f9141.s3tc.stex"
+path.etc2="res://.import/misc_toaster.png-b96fe19b108c3d32691258d7de9f9141.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/home/kitchen/misc_toaster.png"
-dest_files=[ "res://.import/misc_toaster.png-b96fe19b108c3d32691258d7de9f9141.stex" ]
+dest_files=[ "res://.import/misc_toaster.png-b96fe19b108c3d32691258d7de9f9141.s3tc.stex", "res://.import/misc_toaster.png-b96fe19b108c3d32691258d7de9f9141.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

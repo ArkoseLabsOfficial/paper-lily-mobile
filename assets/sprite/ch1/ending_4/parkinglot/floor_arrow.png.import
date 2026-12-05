@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/floor_arrow.png-eba81e8b29c4ebe8bf14f7c5a275bec8.stex"
+path.s3tc="res://.import/floor_arrow.png-eba81e8b29c4ebe8bf14f7c5a275bec8.s3tc.stex"
+path.etc2="res://.import/floor_arrow.png-eba81e8b29c4ebe8bf14f7c5a275bec8.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/ending_4/parkinglot/floor_arrow.png"
-dest_files=[ "res://.import/floor_arrow.png-eba81e8b29c4ebe8bf14f7c5a275bec8.stex" ]
+dest_files=[ "res://.import/floor_arrow.png-eba81e8b29c4ebe8bf14f7c5a275bec8.s3tc.stex", "res://.import/floor_arrow.png-eba81e8b29c4ebe8bf14f7c5a275bec8.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

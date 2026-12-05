@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/misc_candy.png-88f1ccc000be69af8032800029b6afac.stex"
+path.s3tc="res://.import/misc_candy.png-88f1ccc000be69af8032800029b6afac.s3tc.stex"
+path.etc2="res://.import/misc_candy.png-88f1ccc000be69af8032800029b6afac.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch2/cafe/misc_candy.png"
-dest_files=[ "res://.import/misc_candy.png-88f1ccc000be69af8032800029b6afac.stex" ]
+dest_files=[ "res://.import/misc_candy.png-88f1ccc000be69af8032800029b6afac.s3tc.stex", "res://.import/misc_candy.png-88f1ccc000be69af8032800029b6afac.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/paper4.png-e14c763193936800175ef99a00bb9334.stex"
+path.s3tc="res://.import/paper4.png-e14c763193936800175ef99a00bb9334.s3tc.stex"
+path.etc2="res://.import/paper4.png-e14c763193936800175ef99a00bb9334.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/common/item/paper4.png"
-dest_files=[ "res://.import/paper4.png-e14c763193936800175ef99a00bb9334.stex" ]
+dest_files=[ "res://.import/paper4.png-e14c763193936800175ef99a00bb9334.s3tc.stex", "res://.import/paper4.png-e14c763193936800175ef99a00bb9334.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

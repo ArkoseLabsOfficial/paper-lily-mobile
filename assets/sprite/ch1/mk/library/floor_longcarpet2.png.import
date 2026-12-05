@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/floor_longcarpet2.png-d7c6183aa82e069321dcbb01b8fa764e.stex"
+path.s3tc="res://.import/floor_longcarpet2.png-d7c6183aa82e069321dcbb01b8fa764e.s3tc.stex"
+path.etc2="res://.import/floor_longcarpet2.png-d7c6183aa82e069321dcbb01b8fa764e.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/mk/library/floor_longcarpet2.png"
-dest_files=[ "res://.import/floor_longcarpet2.png-d7c6183aa82e069321dcbb01b8fa764e.stex" ]
+dest_files=[ "res://.import/floor_longcarpet2.png-d7c6183aa82e069321dcbb01b8fa764e.s3tc.stex", "res://.import/floor_longcarpet2.png-d7c6183aa82e069321dcbb01b8fa764e.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

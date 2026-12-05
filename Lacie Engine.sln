@@ -7,11 +7,17 @@ EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|AnyCPU = Debug|AnyCPU
+		ExportDebug|AnyCPU = ExportDebug|AnyCPU
+		ExportRelease|AnyCPU = ExportRelease|AnyCPU
 		Release|AnyCPU = Release|AnyCPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
 		{C83F0C87-9F46-BD83-F3B4-9A6DCDAFBA61}.Debug|AnyCPU.ActiveCfg = Debug|AnyCPU
 		{C83F0C87-9F46-BD83-F3B4-9A6DCDAFBA61}.Debug|AnyCPU.Build.0 = Debug|AnyCPU
+		{C83F0C87-9F46-BD83-F3B4-9A6DCDAFBA61}.ExportDebug|AnyCPU.ActiveCfg = ExportDebug|AnyCPU
+		{C83F0C87-9F46-BD83-F3B4-9A6DCDAFBA61}.ExportDebug|AnyCPU.Build.0 = ExportDebug|AnyCPU
+		{C83F0C87-9F46-BD83-F3B4-9A6DCDAFBA61}.ExportRelease|AnyCPU.ActiveCfg = ExportRelease|AnyCPU
+		{C83F0C87-9F46-BD83-F3B4-9A6DCDAFBA61}.ExportRelease|AnyCPU.Build.0 = ExportRelease|AnyCPU
 		{C83F0C87-9F46-BD83-F3B4-9A6DCDAFBA61}.Release|AnyCPU.ActiveCfg = Release|AnyCPU
 		{C83F0C87-9F46-BD83-F3B4-9A6DCDAFBA61}.Release|AnyCPU.Build.0 = Release|AnyCPU
 	EndGlobalSection

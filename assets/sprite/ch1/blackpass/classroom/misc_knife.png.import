@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/misc_knife.png-8d87e50e3bddf2a41072353357102aae.stex"
+path.s3tc="res://.import/misc_knife.png-8d87e50e3bddf2a41072353357102aae.s3tc.stex"
+path.etc2="res://.import/misc_knife.png-8d87e50e3bddf2a41072353357102aae.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/blackpass/classroom/misc_knife.png"
-dest_files=[ "res://.import/misc_knife.png-8d87e50e3bddf2a41072353357102aae.stex" ]
+dest_files=[ "res://.import/misc_knife.png-8d87e50e3bddf2a41072353357102aae.s3tc.stex", "res://.import/misc_knife.png-8d87e50e3bddf2a41072353357102aae.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

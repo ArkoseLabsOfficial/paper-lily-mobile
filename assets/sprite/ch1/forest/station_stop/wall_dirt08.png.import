@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/wall_dirt08.png-bd5b308e5052610358465f80fee7e54b.stex"
+path.s3tc="res://.import/wall_dirt08.png-bd5b308e5052610358465f80fee7e54b.s3tc.stex"
+path.etc2="res://.import/wall_dirt08.png-bd5b308e5052610358465f80fee7e54b.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/forest/station_stop/wall_dirt08.png"
-dest_files=[ "res://.import/wall_dirt08.png-bd5b308e5052610358465f80fee7e54b.stex" ]
+dest_files=[ "res://.import/wall_dirt08.png-bd5b308e5052610358465f80fee7e54b.s3tc.stex", "res://.import/wall_dirt08.png-bd5b308e5052610358465f80fee7e54b.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/chillplz3.png-0fe6a708c2700f64c81e65cc415ce1f2.stex"
+path.s3tc="res://.import/chillplz3.png-0fe6a708c2700f64c81e65cc415ce1f2.s3tc.stex"
+path.etc2="res://.import/chillplz3.png-0fe6a708c2700f64c81e65cc415ce1f2.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/bust/sai/chillplz3.png"
-dest_files=[ "res://.import/chillplz3.png-0fe6a708c2700f64c81e65cc415ce1f2.stex" ]
+dest_files=[ "res://.import/chillplz3.png-0fe6a708c2700f64c81e65cc415ce1f2.s3tc.stex", "res://.import/chillplz3.png-0fe6a708c2700f64c81e65cc415ce1f2.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

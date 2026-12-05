@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/ch2_maze.png-83a1cb740563979a0c68563c589dc01b.stex"
+path.s3tc="res://.import/ch2_maze.png-83a1cb740563979a0c68563c589dc01b.s3tc.stex"
+path.etc2="res://.import/ch2_maze.png-83a1cb740563979a0c68563c589dc01b.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/ui/save/ch2_maze.png"
-dest_files=[ "res://.import/ch2_maze.png-83a1cb740563979a0c68563c589dc01b.stex" ]
+dest_files=[ "res://.import/ch2_maze.png-83a1cb740563979a0c68563c589dc01b.s3tc.stex", "res://.import/ch2_maze.png-83a1cb740563979a0c68563c589dc01b.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

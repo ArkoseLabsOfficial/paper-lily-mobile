@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/running_lacie.png-2d3b90c9e1e8001df9ce73923cf366ea.stex"
+path.s3tc="res://.import/running_lacie.png-2d3b90c9e1e8001df9ce73923cf366ea.s3tc.stex"
+path.etc2="res://.import/running_lacie.png-2d3b90c9e1e8001df9ce73923cf366ea.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/tutorial/running_lacie.png"
-dest_files=[ "res://.import/running_lacie.png-2d3b90c9e1e8001df9ce73923cf366ea.stex" ]
+dest_files=[ "res://.import/running_lacie.png-2d3b90c9e1e8001df9ce73923cf366ea.s3tc.stex", "res://.import/running_lacie.png-2d3b90c9e1e8001df9ce73923cf366ea.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

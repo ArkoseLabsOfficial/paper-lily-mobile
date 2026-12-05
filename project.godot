@@ -10,7 +10,7 @@ config_version=4
 
 [application]
 
-config/name="Lacie Engine"
+config/name="Paper Lily"
 run/main_scene="res://Initializer.tscn"
 config/use_custom_user_dir=true
 config/custom_user_dir_name="Paper Lily"
@@ -21,6 +21,7 @@ boot_splash/bg_color=Color( 0, 0, 0, 1 )
 config/icon="res://icon.png"
 config/macos_native_icon="res://icon.icns"
 config/windows_native_icon="res://icon.ico"
+config/quit_on_go_back=false
 config/custom_user_dir_name.tamajump="Tamaghost Jump"
 
 [debug]
@@ -31,10 +32,10 @@ shapes/collision/shape_color=Color( 1, 1, 1, 0.419608 )
 
 window/size/width=640
 window/size/height=360
-window/size/fullscreen=true
-window/size/test_width=1280
-window/size/test_height=720
+window/size/test_width=1920
+window/size/test_height=1172
 window/dpi/allow_hidpi=true
+window/handheld/orientation=4
 window/stretch/mode="2d"
 window/stretch/aspect="keep"
 
@@ -171,14 +172,15 @@ video/brightness=1.0
 video/contrast=1.0
 video/saturation=1.0
 video/gamma=0.0
-video/resolution_scale_pixel=2
+video/resolution_scale_pixel=1
 video/base_resolution=Vector2( 640, 360 )
-video/fps_limit="vsync"
-input/hide_cursor=true
+video/mobile_fullscreen=false
+video/fps_limit="120"
+input/hide_cursor=false
 input/profile="classic"
 input/default_profile="classic"
 input/default_profile_kb="classic"
-input/default_profile_pad="xbox"
+input/default_profile_pad="ds4jp"
 input/profile_custom=false
 input/auto_switch=true
 input/joystick_deadzone=0.2
@@ -218,6 +220,7 @@ file_logging/log_path="user://logs/game.log"
 
 runtime/unhandled_exception_policy=1
 project/assembly_name="Lacie Engine"
+export/aot/full_aot=true
 unhandled_exception_policy=1
 
 [physics]
@@ -227,6 +230,6 @@ common/physics_jitter_fix=0.0
 [rendering]
 
 quality/intended_usage/framebuffer_allocation=0
-quality/intended_usage/framebuffer_allocation.mobile=0
+quality/intended_usage/framebuffer_allocation.mobile=1
 batching/precision/uv_contract=true
 quality/2d/use_pixel_snap=false

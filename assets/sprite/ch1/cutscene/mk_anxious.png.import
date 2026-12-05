@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/mk_anxious.png-e130d020c3b618843c95fa9d665248a1.stex"
+path.s3tc="res://.import/mk_anxious.png-e130d020c3b618843c95fa9d665248a1.s3tc.stex"
+path.etc2="res://.import/mk_anxious.png-e130d020c3b618843c95fa9d665248a1.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/cutscene/mk_anxious.png"
-dest_files=[ "res://.import/mk_anxious.png-e130d020c3b618843c95fa9d665248a1.stex" ]
+dest_files=[ "res://.import/mk_anxious.png-e130d020c3b618843c95fa9d665248a1.s3tc.stex", "res://.import/mk_anxious.png-e130d020c3b618843c95fa9d665248a1.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

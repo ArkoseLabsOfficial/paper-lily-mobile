@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/jar_paint_blue.png-f51c3900a8a6209854e239f3abe3aac5.stex"
+path.s3tc="res://.import/jar_paint_blue.png-f51c3900a8a6209854e239f3abe3aac5.s3tc.stex"
+path.etc2="res://.import/jar_paint_blue.png-f51c3900a8a6209854e239f3abe3aac5.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/common/item/jar_paint_blue.png"
-dest_files=[ "res://.import/jar_paint_blue.png-f51c3900a8a6209854e239f3abe3aac5.stex" ]
+dest_files=[ "res://.import/jar_paint_blue.png-f51c3900a8a6209854e239f3abe3aac5.s3tc.stex", "res://.import/jar_paint_blue.png-f51c3900a8a6209854e239f3abe3aac5.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

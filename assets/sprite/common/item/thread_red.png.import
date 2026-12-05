@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/thread_red.png-14efce2e3d9687baf7763b09fd1313eb.stex"
+path.s3tc="res://.import/thread_red.png-14efce2e3d9687baf7763b09fd1313eb.s3tc.stex"
+path.etc2="res://.import/thread_red.png-14efce2e3d9687baf7763b09fd1313eb.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/common/item/thread_red.png"
-dest_files=[ "res://.import/thread_red.png-14efce2e3d9687baf7763b09fd1313eb.stex" ]
+dest_files=[ "res://.import/thread_red.png-14efce2e3d9687baf7763b09fd1313eb.s3tc.stex", "res://.import/thread_red.png-14efce2e3d9687baf7763b09fd1313eb.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

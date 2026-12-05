@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/ds4_rs_up.png-37e65777dd5fda2dc21ad6d9807e9f65.stex"
+path.s3tc="res://.import/ds4_rs_up.png-37e65777dd5fda2dc21ad6d9807e9f65.s3tc.stex"
+path.etc2="res://.import/ds4_rs_up.png-37e65777dd5fda2dc21ad6d9807e9f65.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/ui/input/ds4_rs_up.png"
-dest_files=[ "res://.import/ds4_rs_up.png-37e65777dd5fda2dc21ad6d9807e9f65.stex" ]
+dest_files=[ "res://.import/ds4_rs_up.png-37e65777dd5fda2dc21ad6d9807e9f65.s3tc.stex", "res://.import/ds4_rs_up.png-37e65777dd5fda2dc21ad6d9807e9f65.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

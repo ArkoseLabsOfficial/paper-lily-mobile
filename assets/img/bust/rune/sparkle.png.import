@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/sparkle.png-0049eea85fd02a695edb24e18159adfd.stex"
+path.s3tc="res://.import/sparkle.png-0049eea85fd02a695edb24e18159adfd.s3tc.stex"
+path.etc2="res://.import/sparkle.png-0049eea85fd02a695edb24e18159adfd.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/bust/rune/sparkle.png"
-dest_files=[ "res://.import/sparkle.png-0049eea85fd02a695edb24e18159adfd.stex" ]
+dest_files=[ "res://.import/sparkle.png-0049eea85fd02a695edb24e18159adfd.s3tc.stex", "res://.import/sparkle.png-0049eea85fd02a695edb24e18159adfd.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

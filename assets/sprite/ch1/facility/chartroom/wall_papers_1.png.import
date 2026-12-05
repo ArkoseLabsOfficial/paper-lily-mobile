@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/wall_papers_1.png-880c7d8f3c2550c9e9f1bf2c79d74bbc.stex"
+path.s3tc="res://.import/wall_papers_1.png-880c7d8f3c2550c9e9f1bf2c79d74bbc.s3tc.stex"
+path.etc2="res://.import/wall_papers_1.png-880c7d8f3c2550c9e9f1bf2c79d74bbc.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/facility/chartroom/wall_papers_1.png"
-dest_files=[ "res://.import/wall_papers_1.png-880c7d8f3c2550c9e9f1bf2c79d74bbc.stex" ]
+dest_files=[ "res://.import/wall_papers_1.png-880c7d8f3c2550c9e9f1bf2c79d74bbc.s3tc.stex", "res://.import/wall_papers_1.png-880c7d8f3c2550c9e9f1bf2c79d74bbc.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

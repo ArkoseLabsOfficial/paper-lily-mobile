@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/struct_station_shelter_back.png-414d3409d82d5482e43ee52ceb8fae1c.stex"
+path.s3tc="res://.import/struct_station_shelter_back.png-414d3409d82d5482e43ee52ceb8fae1c.s3tc.stex"
+path.etc2="res://.import/struct_station_shelter_back.png-414d3409d82d5482e43ee52ceb8fae1c.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/forest/station_stop/struct_station_shelter_back.png"
-dest_files=[ "res://.import/struct_station_shelter_back.png-414d3409d82d5482e43ee52ceb8fae1c.stex" ]
+dest_files=[ "res://.import/struct_station_shelter_back.png-414d3409d82d5482e43ee52ceb8fae1c.s3tc.stex", "res://.import/struct_station_shelter_back.png-414d3409d82d5482e43ee52ceb8fae1c.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

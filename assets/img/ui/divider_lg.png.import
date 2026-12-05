@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/divider_lg.png-ea937f8a7fca4a4bea6d9060153a4ea7.stex"
+path.s3tc="res://.import/divider_lg.png-ea937f8a7fca4a4bea6d9060153a4ea7.s3tc.stex"
+path.etc2="res://.import/divider_lg.png-ea937f8a7fca4a4bea6d9060153a4ea7.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/ui/divider_lg.png"
-dest_files=[ "res://.import/divider_lg.png-ea937f8a7fca4a4bea6d9060153a4ea7.stex" ]
+dest_files=[ "res://.import/divider_lg.png-ea937f8a7fca4a4bea6d9060153a4ea7.s3tc.stex", "res://.import/divider_lg.png-ea937f8a7fca4a4bea6d9060153a4ea7.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

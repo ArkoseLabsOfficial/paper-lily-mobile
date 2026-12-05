@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/superscared4.png-f91d91db8fac37cfb5cce405731b8ecc.stex"
+path.s3tc="res://.import/superscared4.png-f91d91db8fac37cfb5cce405731b8ecc.s3tc.stex"
+path.etc2="res://.import/superscared4.png-f91d91db8fac37cfb5cce405731b8ecc.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/bust/lacie/superscared4.png"
-dest_files=[ "res://.import/superscared4.png-f91d91db8fac37cfb5cce405731b8ecc.stex" ]
+dest_files=[ "res://.import/superscared4.png-f91d91db8fac37cfb5cce405731b8ecc.s3tc.stex", "res://.import/superscared4.png-f91d91db8fac37cfb5cce405731b8ecc.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

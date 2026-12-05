@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/forest_ticket_3.png-4094c77f9b8a2a90c00ffcc29cece40e.stex"
+path.s3tc="res://.import/forest_ticket_3.png-4094c77f9b8a2a90c00ffcc29cece40e.s3tc.stex"
+path.etc2="res://.import/forest_ticket_3.png-4094c77f9b8a2a90c00ffcc29cece40e.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/cg/ch1/forest_ticket_3.png"
-dest_files=[ "res://.import/forest_ticket_3.png-4094c77f9b8a2a90c00ffcc29cece40e.stex" ]
+dest_files=[ "res://.import/forest_ticket_3.png-4094c77f9b8a2a90c00ffcc29cece40e.s3tc.stex", "res://.import/forest_ticket_3.png-4094c77f9b8a2a90c00ffcc29cece40e.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

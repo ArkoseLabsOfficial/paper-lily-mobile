@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/frustrated.png-3c93e7c2eb23cdb4d6f50b53c468cb6b.stex"
+path.s3tc="res://.import/frustrated.png-3c93e7c2eb23cdb4d6f50b53c468cb6b.s3tc.stex"
+path.etc2="res://.import/frustrated.png-3c93e7c2eb23cdb4d6f50b53c468cb6b.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/bust/lacie/frustrated.png"
-dest_files=[ "res://.import/frustrated.png-3c93e7c2eb23cdb4d6f50b53c468cb6b.stex" ]
+dest_files=[ "res://.import/frustrated.png-3c93e7c2eb23cdb4d6f50b53c468cb6b.s3tc.stex", "res://.import/frustrated.png-3c93e7c2eb23cdb4d6f50b53c468cb6b.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

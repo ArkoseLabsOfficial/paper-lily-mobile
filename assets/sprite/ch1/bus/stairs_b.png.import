@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/stairs_b.png-da125521ac68bab67f46a0316a473bd2.stex"
+path.s3tc="res://.import/stairs_b.png-da125521ac68bab67f46a0316a473bd2.s3tc.stex"
+path.etc2="res://.import/stairs_b.png-da125521ac68bab67f46a0316a473bd2.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/bus/stairs_b.png"
-dest_files=[ "res://.import/stairs_b.png-da125521ac68bab67f46a0316a473bd2.stex" ]
+dest_files=[ "res://.import/stairs_b.png-da125521ac68bab67f46a0316a473bd2.s3tc.stex", "res://.import/stairs_b.png-da125521ac68bab67f46a0316a473bd2.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

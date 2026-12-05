@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/reflective4.png-cc7c813189c6a5957fcf62cf50cb4383.stex"
+path.s3tc="res://.import/reflective4.png-cc7c813189c6a5957fcf62cf50cb4383.s3tc.stex"
+path.etc2="res://.import/reflective4.png-cc7c813189c6a5957fcf62cf50cb4383.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/bust/milion/reflective4.png"
-dest_files=[ "res://.import/reflective4.png-cc7c813189c6a5957fcf62cf50cb4383.stex" ]
+dest_files=[ "res://.import/reflective4.png-cc7c813189c6a5957fcf62cf50cb4383.s3tc.stex", "res://.import/reflective4.png-cc7c813189c6a5957fcf62cf50cb4383.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

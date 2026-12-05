@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/concerned9.png-c060bfd91170cd84db1e87b7f625c04d.stex"
+path.s3tc="res://.import/concerned9.png-c060bfd91170cd84db1e87b7f625c04d.s3tc.stex"
+path.etc2="res://.import/concerned9.png-c060bfd91170cd84db1e87b7f625c04d.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/bust/lacie/concerned9.png"
-dest_files=[ "res://.import/concerned9.png-c060bfd91170cd84db1e87b7f625c04d.stex" ]
+dest_files=[ "res://.import/concerned9.png-c060bfd91170cd84db1e87b7f625c04d.s3tc.stex", "res://.import/concerned9.png-c060bfd91170cd84db1e87b7f625c04d.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

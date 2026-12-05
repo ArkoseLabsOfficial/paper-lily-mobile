@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/cabbage.png-bdfacdfcb197d81dea10cede5eb7b867.stex"
+path.s3tc="res://.import/cabbage.png-bdfacdfcb197d81dea10cede5eb7b867.s3tc.stex"
+path.etc2="res://.import/cabbage.png-bdfacdfcb197d81dea10cede5eb7b867.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/common/item/cabbage.png"
-dest_files=[ "res://.import/cabbage.png-bdfacdfcb197d81dea10cede5eb7b867.stex" ]
+dest_files=[ "res://.import/cabbage.png-bdfacdfcb197d81dea10cede5eb7b867.s3tc.stex", "res://.import/cabbage.png-bdfacdfcb197d81dea10cede5eb7b867.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

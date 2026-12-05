@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/scribble.png-de48f27ecd9eed1bdd237c10b081010c.stex"
+path.s3tc="res://.import/scribble.png-de48f27ecd9eed1bdd237c10b081010c.s3tc.stex"
+path.etc2="res://.import/scribble.png-de48f27ecd9eed1bdd237c10b081010c.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/common/bubble/scribble.png"
-dest_files=[ "res://.import/scribble.png-de48f27ecd9eed1bdd237c10b081010c.stex" ]
+dest_files=[ "res://.import/scribble.png-de48f27ecd9eed1bdd237c10b081010c.s3tc.stex", "res://.import/scribble.png-de48f27ecd9eed1bdd237c10b081010c.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

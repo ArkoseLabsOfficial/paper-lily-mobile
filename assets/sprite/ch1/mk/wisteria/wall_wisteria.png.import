@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/wall_wisteria.png-84f7b8db69429f6b08a1ecbc9c014841.stex"
+path.s3tc="res://.import/wall_wisteria.png-84f7b8db69429f6b08a1ecbc9c014841.s3tc.stex"
+path.etc2="res://.import/wall_wisteria.png-84f7b8db69429f6b08a1ecbc9c014841.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/mk/wisteria/wall_wisteria.png"
-dest_files=[ "res://.import/wall_wisteria.png-84f7b8db69429f6b08a1ecbc9c014841.stex" ]
+dest_files=[ "res://.import/wall_wisteria.png-84f7b8db69429f6b08a1ecbc9c014841.s3tc.stex", "res://.import/wall_wisteria.png-84f7b8db69429f6b08a1ecbc9c014841.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

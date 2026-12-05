@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/doorknob_garden.png-359b76a77ad13b764e1f5c486d78ab1b.stex"
+path.s3tc="res://.import/doorknob_garden.png-359b76a77ad13b764e1f5c486d78ab1b.s3tc.stex"
+path.etc2="res://.import/doorknob_garden.png-359b76a77ad13b764e1f5c486d78ab1b.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/minigame/pointandclick/door/doorknob_garden.png"
-dest_files=[ "res://.import/doorknob_garden.png-359b76a77ad13b764e1f5c486d78ab1b.stex" ]
+dest_files=[ "res://.import/doorknob_garden.png-359b76a77ad13b764e1f5c486d78ab1b.s3tc.stex", "res://.import/doorknob_garden.png-359b76a77ad13b764e1f5c486d78ab1b.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

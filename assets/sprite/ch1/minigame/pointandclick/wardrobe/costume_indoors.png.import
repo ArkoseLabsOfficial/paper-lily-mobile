@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/costume_indoors.png-8cfbc9354c7ba61f4cf61ae2fac2b7dc.stex"
+path.s3tc="res://.import/costume_indoors.png-8cfbc9354c7ba61f4cf61ae2fac2b7dc.s3tc.stex"
+path.etc2="res://.import/costume_indoors.png-8cfbc9354c7ba61f4cf61ae2fac2b7dc.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/minigame/pointandclick/wardrobe/costume_indoors.png"
-dest_files=[ "res://.import/costume_indoors.png-8cfbc9354c7ba61f4cf61ae2fac2b7dc.stex" ]
+dest_files=[ "res://.import/costume_indoors.png-8cfbc9354c7ba61f4cf61ae2fac2b7dc.s3tc.stex", "res://.import/costume_indoors.png-8cfbc9354c7ba61f4cf61ae2fac2b7dc.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/ch1_shoelaces.png-1e9f29fef7e809e63c4a71f71e4f9be6.stex"
+path.s3tc="res://.import/ch1_shoelaces.png-1e9f29fef7e809e63c4a71f71e4f9be6.s3tc.stex"
+path.etc2="res://.import/ch1_shoelaces.png-1e9f29fef7e809e63c4a71f71e4f9be6.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/common/item/ch1_shoelaces.png"
-dest_files=[ "res://.import/ch1_shoelaces.png-1e9f29fef7e809e63c4a71f71e4f9be6.stex" ]
+dest_files=[ "res://.import/ch1_shoelaces.png-1e9f29fef7e809e63c4a71f71e4f9be6.s3tc.stex", "res://.import/ch1_shoelaces.png-1e9f29fef7e809e63c4a71f71e4f9be6.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/walls_station_tiles.png-6a28cc9f85c118937e2da3d1d16783cb.stex"
+path.s3tc="res://.import/walls_station_tiles.png-6a28cc9f85c118937e2da3d1d16783cb.s3tc.stex"
+path.etc2="res://.import/walls_station_tiles.png-6a28cc9f85c118937e2da3d1d16783cb.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/forest/station_stop/tiles/walls_station_tiles.png"
-dest_files=[ "res://.import/walls_station_tiles.png-6a28cc9f85c118937e2da3d1d16783cb.stex" ]
+dest_files=[ "res://.import/walls_station_tiles.png-6a28cc9f85c118937e2da3d1d16783cb.s3tc.stex", "res://.import/walls_station_tiles.png-6a28cc9f85c118937e2da3d1d16783cb.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

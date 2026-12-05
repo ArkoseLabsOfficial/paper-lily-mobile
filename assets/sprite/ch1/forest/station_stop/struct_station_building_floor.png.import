@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/struct_station_building_floor.png-59ab979acb0ef5c3c3670a95736effbd.stex"
+path.s3tc="res://.import/struct_station_building_floor.png-59ab979acb0ef5c3c3670a95736effbd.s3tc.stex"
+path.etc2="res://.import/struct_station_building_floor.png-59ab979acb0ef5c3c3670a95736effbd.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/forest/station_stop/struct_station_building_floor.png"
-dest_files=[ "res://.import/struct_station_building_floor.png-59ab979acb0ef5c3c3670a95736effbd.stex" ]
+dest_files=[ "res://.import/struct_station_building_floor.png-59ab979acb0ef5c3c3670a95736effbd.s3tc.stex", "res://.import/struct_station_building_floor.png-59ab979acb0ef5c3c3670a95736effbd.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

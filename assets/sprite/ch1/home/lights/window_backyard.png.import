@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/window_backyard.png-06413b08d34437474d45e19a9a3ce819.stex"
+path.s3tc="res://.import/window_backyard.png-06413b08d34437474d45e19a9a3ce819.s3tc.stex"
+path.etc2="res://.import/window_backyard.png-06413b08d34437474d45e19a9a3ce819.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/home/lights/window_backyard.png"
-dest_files=[ "res://.import/window_backyard.png-06413b08d34437474d45e19a9a3ce819.stex" ]
+dest_files=[ "res://.import/window_backyard.png-06413b08d34437474d45e19a9a3ce819.s3tc.stex", "res://.import/window_backyard.png-06413b08d34437474d45e19a9a3ce819.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/shocked.png-02ab6b1019632bb339564e56d6604952.stex"
+path.s3tc="res://.import/shocked.png-02ab6b1019632bb339564e56d6604952.s3tc.stex"
+path.etc2="res://.import/shocked.png-02ab6b1019632bb339564e56d6604952.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/bust/alba/shocked.png"
-dest_files=[ "res://.import/shocked.png-02ab6b1019632bb339564e56d6604952.stex" ]
+dest_files=[ "res://.import/shocked.png-02ab6b1019632bb339564e56d6604952.s3tc.stex", "res://.import/shocked.png-02ab6b1019632bb339564e56d6604952.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/misc_vine_16.png-d1131e185db0344652c79a15937c0cac.stex"
+path.s3tc="res://.import/misc_vine_16.png-d1131e185db0344652c79a15937c0cac.s3tc.stex"
+path.etc2="res://.import/misc_vine_16.png-d1131e185db0344652c79a15937c0cac.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/forest/fairyring/bus/misc_vine_16.png"
-dest_files=[ "res://.import/misc_vine_16.png-d1131e185db0344652c79a15937c0cac.stex" ]
+dest_files=[ "res://.import/misc_vine_16.png-d1131e185db0344652c79a15937c0cac.s3tc.stex", "res://.import/misc_vine_16.png-d1131e185db0344652c79a15937c0cac.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

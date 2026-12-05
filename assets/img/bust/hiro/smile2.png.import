@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/smile2.png-f864c9c5190af19849843d93b14a94df.stex"
+path.s3tc="res://.import/smile2.png-f864c9c5190af19849843d93b14a94df.s3tc.stex"
+path.etc2="res://.import/smile2.png-f864c9c5190af19849843d93b14a94df.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/bust/hiro/smile2.png"
-dest_files=[ "res://.import/smile2.png-f864c9c5190af19849843d93b14a94df.stex" ]
+dest_files=[ "res://.import/smile2.png-f864c9c5190af19849843d93b14a94df.s3tc.stex", "res://.import/smile2.png-f864c9c5190af19849843d93b14a94df.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

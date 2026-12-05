@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/scared6.png-a9d99bbc3e614f4801e1503da62dd696.stex"
+path.s3tc="res://.import/scared6.png-a9d99bbc3e614f4801e1503da62dd696.s3tc.stex"
+path.etc2="res://.import/scared6.png-a9d99bbc3e614f4801e1503da62dd696.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/bust/lacie/scared6.png"
-dest_files=[ "res://.import/scared6.png-a9d99bbc3e614f4801e1503da62dd696.stex" ]
+dest_files=[ "res://.import/scared6.png-a9d99bbc3e614f4801e1503da62dd696.s3tc.stex", "res://.import/scared6.png-a9d99bbc3e614f4801e1503da62dd696.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

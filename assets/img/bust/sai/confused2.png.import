@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/confused2.png-5850c38b41c059f27a2c1e6ad051c6bf.stex"
+path.s3tc="res://.import/confused2.png-5850c38b41c059f27a2c1e6ad051c6bf.s3tc.stex"
+path.etc2="res://.import/confused2.png-5850c38b41c059f27a2c1e6ad051c6bf.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/bust/sai/confused2.png"
-dest_files=[ "res://.import/confused2.png-5850c38b41c059f27a2c1e6ad051c6bf.stex" ]
+dest_files=[ "res://.import/confused2.png-5850c38b41c059f27a2c1e6ad051c6bf.s3tc.stex", "res://.import/confused2.png-5850c38b41c059f27a2c1e6ad051c6bf.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

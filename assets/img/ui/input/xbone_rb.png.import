@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/xbone_rb.png-6961fa0302222b9055ee4ea3f5ed8532.stex"
+path.s3tc="res://.import/xbone_rb.png-6961fa0302222b9055ee4ea3f5ed8532.s3tc.stex"
+path.etc2="res://.import/xbone_rb.png-6961fa0302222b9055ee4ea3f5ed8532.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/ui/input/xbone_rb.png"
-dest_files=[ "res://.import/xbone_rb.png-6961fa0302222b9055ee4ea3f5ed8532.stex" ]
+dest_files=[ "res://.import/xbone_rb.png-6961fa0302222b9055ee4ea3f5ed8532.s3tc.stex", "res://.import/xbone_rb.png-6961fa0302222b9055ee4ea3f5ed8532.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/floor_wire4.png-91002afdaabd116c5e9178fcca6e5551.stex"
+path.s3tc="res://.import/floor_wire4.png-91002afdaabd116c5e9178fcca6e5551.s3tc.stex"
+path.etc2="res://.import/floor_wire4.png-91002afdaabd116c5e9178fcca6e5551.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/forest/center/floor_wire4.png"
-dest_files=[ "res://.import/floor_wire4.png-91002afdaabd116c5e9178fcca6e5551.stex" ]
+dest_files=[ "res://.import/floor_wire4.png-91002afdaabd116c5e9178fcca6e5551.s3tc.stex", "res://.import/floor_wire4.png-91002afdaabd116c5e9178fcca6e5551.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

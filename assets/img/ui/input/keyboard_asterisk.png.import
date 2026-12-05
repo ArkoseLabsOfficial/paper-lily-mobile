@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/keyboard_asterisk.png-7fd869dfde212833d2babd6ddde17db2.stex"
+path.s3tc="res://.import/keyboard_asterisk.png-7fd869dfde212833d2babd6ddde17db2.s3tc.stex"
+path.etc2="res://.import/keyboard_asterisk.png-7fd869dfde212833d2babd6ddde17db2.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/ui/input/keyboard_asterisk.png"
-dest_files=[ "res://.import/keyboard_asterisk.png-7fd869dfde212833d2babd6ddde17db2.stex" ]
+dest_files=[ "res://.import/keyboard_asterisk.png-7fd869dfde212833d2babd6ddde17db2.s3tc.stex", "res://.import/keyboard_asterisk.png-7fd869dfde212833d2babd6ddde17db2.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

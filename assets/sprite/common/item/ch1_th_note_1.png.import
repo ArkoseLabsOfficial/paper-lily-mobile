@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/ch1_th_note_1.png-133219c81f282ca9d056e6b03d53033c.stex"
+path.s3tc="res://.import/ch1_th_note_1.png-133219c81f282ca9d056e6b03d53033c.s3tc.stex"
+path.etc2="res://.import/ch1_th_note_1.png-133219c81f282ca9d056e6b03d53033c.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/common/item/ch1_th_note_1.png"
-dest_files=[ "res://.import/ch1_th_note_1.png-133219c81f282ca9d056e6b03d53033c.stex" ]
+dest_files=[ "res://.import/ch1_th_note_1.png-133219c81f282ca9d056e6b03d53033c.s3tc.stex", "res://.import/ch1_th_note_1.png-133219c81f282ca9d056e6b03d53033c.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

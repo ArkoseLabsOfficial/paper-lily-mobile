@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/battle.png-53365185e31923777a11a7a4f3357970.stex"
+path.s3tc="res://.import/battle.png-53365185e31923777a11a7a4f3357970.s3tc.stex"
+path.etc2="res://.import/battle.png-53365185e31923777a11a7a4f3357970.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/tutorial/battle.png"
-dest_files=[ "res://.import/battle.png-53365185e31923777a11a7a4f3357970.stex" ]
+dest_files=[ "res://.import/battle.png-53365185e31923777a11a7a4f3357970.s3tc.stex", "res://.import/battle.png-53365185e31923777a11a7a4f3357970.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

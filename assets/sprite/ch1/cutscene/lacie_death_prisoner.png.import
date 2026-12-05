@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/lacie_death_prisoner.png-c2354bd9f10e492c60a945c4ce69753b.stex"
+path.s3tc="res://.import/lacie_death_prisoner.png-c2354bd9f10e492c60a945c4ce69753b.s3tc.stex"
+path.etc2="res://.import/lacie_death_prisoner.png-c2354bd9f10e492c60a945c4ce69753b.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/cutscene/lacie_death_prisoner.png"
-dest_files=[ "res://.import/lacie_death_prisoner.png-c2354bd9f10e492c60a945c4ce69753b.stex" ]
+dest_files=[ "res://.import/lacie_death_prisoner.png-c2354bd9f10e492c60a945c4ce69753b.s3tc.stex", "res://.import/lacie_death_prisoner.png-c2354bd9f10e492c60a945c4ce69753b.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

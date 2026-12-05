@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/struct_fence.png-daf347108fc8f7eeb13ea963bdd4ea10.stex"
+path.s3tc="res://.import/struct_fence.png-daf347108fc8f7eeb13ea963bdd4ea10.s3tc.stex"
+path.etc2="res://.import/struct_fence.png-daf347108fc8f7eeb13ea963bdd4ea10.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/home/exterior/struct_fence.png"
-dest_files=[ "res://.import/struct_fence.png-daf347108fc8f7eeb13ea963bdd4ea10.stex" ]
+dest_files=[ "res://.import/struct_fence.png-daf347108fc8f7eeb13ea963bdd4ea10.s3tc.stex", "res://.import/struct_fence.png-daf347108fc8f7eeb13ea963bdd4ea10.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

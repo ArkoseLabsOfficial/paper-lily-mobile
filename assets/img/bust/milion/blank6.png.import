@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/blank6.png-fff96e0e676e9cb55015dfce6966c20e.stex"
+path.s3tc="res://.import/blank6.png-fff96e0e676e9cb55015dfce6966c20e.s3tc.stex"
+path.etc2="res://.import/blank6.png-fff96e0e676e9cb55015dfce6966c20e.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/bust/milion/blank6.png"
-dest_files=[ "res://.import/blank6.png-fff96e0e676e9cb55015dfce6966c20e.stex" ]
+dest_files=[ "res://.import/blank6.png-fff96e0e676e9cb55015dfce6966c20e.s3tc.stex", "res://.import/blank6.png-fff96e0e676e9cb55015dfce6966c20e.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

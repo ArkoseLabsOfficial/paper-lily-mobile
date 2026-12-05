@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/floor_rug.png-2d6938e33e1a91c0081a554529e9b7f4.stex"
+path.s3tc="res://.import/floor_rug.png-2d6938e33e1a91c0081a554529e9b7f4.s3tc.stex"
+path.etc2="res://.import/floor_rug.png-2d6938e33e1a91c0081a554529e9b7f4.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/home/bathroom/floor_rug.png"
-dest_files=[ "res://.import/floor_rug.png-2d6938e33e1a91c0081a554529e9b7f4.stex" ]
+dest_files=[ "res://.import/floor_rug.png-2d6938e33e1a91c0081a554529e9b7f4.s3tc.stex", "res://.import/floor_rug.png-2d6938e33e1a91c0081a554529e9b7f4.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

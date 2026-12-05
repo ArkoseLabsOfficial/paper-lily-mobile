@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/misc_paddle_1.png-d124c69a1cbdeeef6835254fa7153abe.stex"
+path.s3tc="res://.import/misc_paddle_1.png-d124c69a1cbdeeef6835254fa7153abe.s3tc.stex"
+path.etc2="res://.import/misc_paddle_1.png-d124c69a1cbdeeef6835254fa7153abe.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/forest/lakeside/misc_paddle_1.png"
-dest_files=[ "res://.import/misc_paddle_1.png-d124c69a1cbdeeef6835254fa7153abe.stex" ]
+dest_files=[ "res://.import/misc_paddle_1.png-d124c69a1cbdeeef6835254fa7153abe.s3tc.stex", "res://.import/misc_paddle_1.png-d124c69a1cbdeeef6835254fa7153abe.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

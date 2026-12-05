@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/floor_hero_tree.png-357c9fd6d407898c685c90a7fad38f0e.stex"
+path.s3tc="res://.import/floor_hero_tree.png-357c9fd6d407898c685c90a7fad38f0e.s3tc.stex"
+path.etc2="res://.import/floor_hero_tree.png-357c9fd6d407898c685c90a7fad38f0e.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/forest/center/floor_hero_tree.png"
-dest_files=[ "res://.import/floor_hero_tree.png-357c9fd6d407898c685c90a7fad38f0e.stex" ]
+dest_files=[ "res://.import/floor_hero_tree.png-357c9fd6d407898c685c90a7fad38f0e.s3tc.stex", "res://.import/floor_hero_tree.png-357c9fd6d407898c685c90a7fad38f0e.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

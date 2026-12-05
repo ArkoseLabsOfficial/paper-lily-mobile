@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/ch1_lakeside_north.png-473456867f904e0a9a4b75a0047a03b8.stex"
+path.s3tc="res://.import/ch1_lakeside_north.png-473456867f904e0a9a4b75a0047a03b8.s3tc.stex"
+path.etc2="res://.import/ch1_lakeside_north.png-473456867f904e0a9a4b75a0047a03b8.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/ui/save/ch1_lakeside_north.png"
-dest_files=[ "res://.import/ch1_lakeside_north.png-473456867f904e0a9a4b75a0047a03b8.stex" ]
+dest_files=[ "res://.import/ch1_lakeside_north.png-473456867f904e0a9a4b75a0047a03b8.s3tc.stex", "res://.import/ch1_lakeside_north.png-473456867f904e0a9a4b75a0047a03b8.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

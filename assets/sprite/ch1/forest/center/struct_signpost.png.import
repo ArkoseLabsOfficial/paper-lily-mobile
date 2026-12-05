@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/struct_signpost.png-ac34b3c60af9a5183b96fda65105960d.stex"
+path.s3tc="res://.import/struct_signpost.png-ac34b3c60af9a5183b96fda65105960d.s3tc.stex"
+path.etc2="res://.import/struct_signpost.png-ac34b3c60af9a5183b96fda65105960d.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/forest/center/struct_signpost.png"
-dest_files=[ "res://.import/struct_signpost.png-ac34b3c60af9a5183b96fda65105960d.stex" ]
+dest_files=[ "res://.import/struct_signpost.png-ac34b3c60af9a5183b96fda65105960d.s3tc.stex", "res://.import/struct_signpost.png-ac34b3c60af9a5183b96fda65105960d.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

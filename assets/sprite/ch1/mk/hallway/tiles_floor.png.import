@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/tiles_floor.png-85f02d592ef2ff692effcb463a58b55a.stex"
+path.s3tc="res://.import/tiles_floor.png-85f02d592ef2ff692effcb463a58b55a.s3tc.stex"
+path.etc2="res://.import/tiles_floor.png-85f02d592ef2ff692effcb463a58b55a.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/mk/hallway/tiles_floor.png"
-dest_files=[ "res://.import/tiles_floor.png-85f02d592ef2ff692effcb463a58b55a.stex" ]
+dest_files=[ "res://.import/tiles_floor.png-85f02d592ef2ff692effcb463a58b55a.s3tc.stex", "res://.import/tiles_floor.png-85f02d592ef2ff692effcb463a58b55a.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

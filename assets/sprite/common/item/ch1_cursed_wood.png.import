@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/ch1_cursed_wood.png-e772aa39ad4e5f4c04e1d1bc392fbdcc.stex"
+path.s3tc="res://.import/ch1_cursed_wood.png-e772aa39ad4e5f4c04e1d1bc392fbdcc.s3tc.stex"
+path.etc2="res://.import/ch1_cursed_wood.png-e772aa39ad4e5f4c04e1d1bc392fbdcc.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/common/item/ch1_cursed_wood.png"
-dest_files=[ "res://.import/ch1_cursed_wood.png-e772aa39ad4e5f4c04e1d1bc392fbdcc.stex" ]
+dest_files=[ "res://.import/ch1_cursed_wood.png-e772aa39ad4e5f4c04e1d1bc392fbdcc.s3tc.stex", "res://.import/ch1_cursed_wood.png-e772aa39ad4e5f4c04e1d1bc392fbdcc.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

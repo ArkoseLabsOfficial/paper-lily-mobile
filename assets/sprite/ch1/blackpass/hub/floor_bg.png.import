@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/floor_bg.png-1ef6c9bfca3352d7c3da8d03f2011ac1.stex"
+path.s3tc="res://.import/floor_bg.png-1ef6c9bfca3352d7c3da8d03f2011ac1.s3tc.stex"
+path.etc2="res://.import/floor_bg.png-1ef6c9bfca3352d7c3da8d03f2011ac1.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/blackpass/hub/floor_bg.png"
-dest_files=[ "res://.import/floor_bg.png-1ef6c9bfca3352d7c3da8d03f2011ac1.stex" ]
+dest_files=[ "res://.import/floor_bg.png-1ef6c9bfca3352d7c3da8d03f2011ac1.s3tc.stex", "res://.import/floor_bg.png-1ef6c9bfca3352d7c3da8d03f2011ac1.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

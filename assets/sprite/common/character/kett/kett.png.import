@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/kett.png-b83235f4ad85ba70ccbb10945f4b56eb.stex"
+path.s3tc="res://.import/kett.png-b83235f4ad85ba70ccbb10945f4b56eb.s3tc.stex"
+path.etc2="res://.import/kett.png-b83235f4ad85ba70ccbb10945f4b56eb.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/common/character/kett/kett.png"
-dest_files=[ "res://.import/kett.png-b83235f4ad85ba70ccbb10945f4b56eb.stex" ]
+dest_files=[ "res://.import/kett.png-b83235f4ad85ba70ccbb10945f4b56eb.s3tc.stex", "res://.import/kett.png-b83235f4ad85ba70ccbb10945f4b56eb.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

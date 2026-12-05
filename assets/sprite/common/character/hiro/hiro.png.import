@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/hiro.png-3714ab75a71a1d9748b80a4ae47b72f5.stex"
+path.s3tc="res://.import/hiro.png-3714ab75a71a1d9748b80a4ae47b72f5.s3tc.stex"
+path.etc2="res://.import/hiro.png-3714ab75a71a1d9748b80a4ae47b72f5.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/common/character/hiro/hiro.png"
-dest_files=[ "res://.import/hiro.png-3714ab75a71a1d9748b80a4ae47b72f5.stex" ]
+dest_files=[ "res://.import/hiro.png-3714ab75a71a1d9748b80a4ae47b72f5.s3tc.stex", "res://.import/hiro.png-3714ab75a71a1d9748b80a4ae47b72f5.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

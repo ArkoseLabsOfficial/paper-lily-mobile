@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/costume_default_shine_1.png-f0dc7cd239a0232e48f77925005dbe6c.stex"
+path.s3tc="res://.import/costume_default_shine_1.png-f0dc7cd239a0232e48f77925005dbe6c.s3tc.stex"
+path.etc2="res://.import/costume_default_shine_1.png-f0dc7cd239a0232e48f77925005dbe6c.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/minigame/pointandclick/wardrobe/costume_default_shine_1.png"
-dest_files=[ "res://.import/costume_default_shine_1.png-f0dc7cd239a0232e48f77925005dbe6c.stex" ]
+dest_files=[ "res://.import/costume_default_shine_1.png-f0dc7cd239a0232e48f77925005dbe6c.s3tc.stex", "res://.import/costume_default_shine_1.png-f0dc7cd239a0232e48f77925005dbe6c.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

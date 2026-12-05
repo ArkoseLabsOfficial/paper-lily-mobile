@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/fg_rocks_3_water.png-ed290afa84395d2d8a7041e9d135f65b.stex"
+path.s3tc="res://.import/fg_rocks_3_water.png-ed290afa84395d2d8a7041e9d135f65b.s3tc.stex"
+path.etc2="res://.import/fg_rocks_3_water.png-ed290afa84395d2d8a7041e9d135f65b.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/forest/lakeside/vista/fg_rocks_3_water.png"
-dest_files=[ "res://.import/fg_rocks_3_water.png-ed290afa84395d2d8a7041e9d135f65b.stex" ]
+dest_files=[ "res://.import/fg_rocks_3_water.png-ed290afa84395d2d8a7041e9d135f65b.s3tc.stex", "res://.import/fg_rocks_3_water.png-ed290afa84395d2d8a7041e9d135f65b.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

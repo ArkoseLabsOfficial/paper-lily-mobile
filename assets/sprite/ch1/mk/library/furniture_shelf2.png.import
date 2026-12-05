@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/furniture_shelf2.png-248c5854ca7b46b6d432676d250e20ba.stex"
+path.s3tc="res://.import/furniture_shelf2.png-248c5854ca7b46b6d432676d250e20ba.s3tc.stex"
+path.etc2="res://.import/furniture_shelf2.png-248c5854ca7b46b6d432676d250e20ba.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/mk/library/furniture_shelf2.png"
-dest_files=[ "res://.import/furniture_shelf2.png-248c5854ca7b46b6d432676d250e20ba.stex" ]
+dest_files=[ "res://.import/furniture_shelf2.png-248c5854ca7b46b6d432676d250e20ba.s3tc.stex", "res://.import/furniture_shelf2.png-248c5854ca7b46b6d432676d250e20ba.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

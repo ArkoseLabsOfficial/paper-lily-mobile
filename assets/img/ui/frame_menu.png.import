@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/frame_menu.png-0206ec14ff9a929e23e43cf11f97ed84.stex"
+path.s3tc="res://.import/frame_menu.png-0206ec14ff9a929e23e43cf11f97ed84.s3tc.stex"
+path.etc2="res://.import/frame_menu.png-0206ec14ff9a929e23e43cf11f97ed84.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/ui/frame_menu.png"
-dest_files=[ "res://.import/frame_menu.png-0206ec14ff9a929e23e43cf11f97ed84.stex" ]
+dest_files=[ "res://.import/frame_menu.png-0206ec14ff9a929e23e43cf11f97ed84.s3tc.stex", "res://.import/frame_menu.png-0206ec14ff9a929e23e43cf11f97ed84.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

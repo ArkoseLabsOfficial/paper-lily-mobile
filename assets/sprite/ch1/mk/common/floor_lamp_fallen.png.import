@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/floor_lamp_fallen.png-339acb409fed659216d07c75fe1ac8fc.stex"
+path.s3tc="res://.import/floor_lamp_fallen.png-339acb409fed659216d07c75fe1ac8fc.s3tc.stex"
+path.etc2="res://.import/floor_lamp_fallen.png-339acb409fed659216d07c75fe1ac8fc.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/mk/common/floor_lamp_fallen.png"
-dest_files=[ "res://.import/floor_lamp_fallen.png-339acb409fed659216d07c75fe1ac8fc.stex" ]
+dest_files=[ "res://.import/floor_lamp_fallen.png-339acb409fed659216d07c75fe1ac8fc.s3tc.stex", "res://.import/floor_lamp_fallen.png-339acb409fed659216d07c75fe1ac8fc.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

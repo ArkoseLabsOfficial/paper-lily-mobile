@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/floor_cracks_2_1.png-45d750afc6cd57834209f8d525e8932c.stex"
+path.s3tc="res://.import/floor_cracks_2_1.png-45d750afc6cd57834209f8d525e8932c.s3tc.stex"
+path.etc2="res://.import/floor_cracks_2_1.png-45d750afc6cd57834209f8d525e8932c.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/mk/breaking/floor_cracks_2_1.png"
-dest_files=[ "res://.import/floor_cracks_2_1.png-45d750afc6cd57834209f8d525e8932c.stex" ]
+dest_files=[ "res://.import/floor_cracks_2_1.png-45d750afc6cd57834209f8d525e8932c.s3tc.stex", "res://.import/floor_cracks_2_1.png-45d750afc6cd57834209f8d525e8932c.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

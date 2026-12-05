@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/ch1_candle_blue.png-4f93d9d89fe4f79fb15f23f2d33d102d.stex"
+path.s3tc="res://.import/ch1_candle_blue.png-4f93d9d89fe4f79fb15f23f2d33d102d.s3tc.stex"
+path.etc2="res://.import/ch1_candle_blue.png-4f93d9d89fe4f79fb15f23f2d33d102d.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/common/item/ch1_candle_blue.png"
-dest_files=[ "res://.import/ch1_candle_blue.png-4f93d9d89fe4f79fb15f23f2d33d102d.stex" ]
+dest_files=[ "res://.import/ch1_candle_blue.png-4f93d9d89fe4f79fb15f23f2d33d102d.s3tc.stex", "res://.import/ch1_candle_blue.png-4f93d9d89fe4f79fb15f23f2d33d102d.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/floor_2.png-de617fa437316742a2fe369ad864268d.stex"
+path.s3tc="res://.import/floor_2.png-de617fa437316742a2fe369ad864268d.s3tc.stex"
+path.etc2="res://.import/floor_2.png-de617fa437316742a2fe369ad864268d.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/mk/blessings/blessing_3/floor_2.png"
-dest_files=[ "res://.import/floor_2.png-de617fa437316742a2fe369ad864268d.stex" ]
+dest_files=[ "res://.import/floor_2.png-de617fa437316742a2fe369ad864268d.s3tc.stex", "res://.import/floor_2.png-de617fa437316742a2fe369ad864268d.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/light_lamppost.png-1b90694ccdeb10a3b0153d5b9e3bccb1.stex"
+path.s3tc="res://.import/light_lamppost.png-1b90694ccdeb10a3b0153d5b9e3bccb1.s3tc.stex"
+path.etc2="res://.import/light_lamppost.png-1b90694ccdeb10a3b0153d5b9e3bccb1.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/forest/common/light_lamppost.png"
-dest_files=[ "res://.import/light_lamppost.png-1b90694ccdeb10a3b0153d5b9e3bccb1.stex" ]
+dest_files=[ "res://.import/light_lamppost.png-1b90694ccdeb10a3b0153d5b9e3bccb1.s3tc.stex", "res://.import/light_lamppost.png-1b90694ccdeb10a3b0153d5b9e3bccb1.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

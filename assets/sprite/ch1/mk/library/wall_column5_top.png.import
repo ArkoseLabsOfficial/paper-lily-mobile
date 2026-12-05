@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/wall_column5_top.png-403fe2b4c0e31c260dcc4432896febd6.stex"
+path.s3tc="res://.import/wall_column5_top.png-403fe2b4c0e31c260dcc4432896febd6.s3tc.stex"
+path.etc2="res://.import/wall_column5_top.png-403fe2b4c0e31c260dcc4432896febd6.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/mk/library/wall_column5_top.png"
-dest_files=[ "res://.import/wall_column5_top.png-403fe2b4c0e31c260dcc4432896febd6.stex" ]
+dest_files=[ "res://.import/wall_column5_top.png-403fe2b4c0e31c260dcc4432896febd6.s3tc.stex", "res://.import/wall_column5_top.png-403fe2b4c0e31c260dcc4432896febd6.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

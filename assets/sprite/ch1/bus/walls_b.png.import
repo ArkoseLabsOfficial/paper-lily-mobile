@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/walls_b.png-f808339b7ac843ccc1cca93efde6ec68.stex"
+path.s3tc="res://.import/walls_b.png-f808339b7ac843ccc1cca93efde6ec68.s3tc.stex"
+path.etc2="res://.import/walls_b.png-f808339b7ac843ccc1cca93efde6ec68.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/bus/walls_b.png"
-dest_files=[ "res://.import/walls_b.png-f808339b7ac843ccc1cca93efde6ec68.stex" ]
+dest_files=[ "res://.import/walls_b.png-f808339b7ac843ccc1cca93efde6ec68.s3tc.stex", "res://.import/walls_b.png-f808339b7ac843ccc1cca93efde6ec68.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

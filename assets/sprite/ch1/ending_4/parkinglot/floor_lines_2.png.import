@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/floor_lines_2.png-309284cd250b28a83ef7bcab8104786f.stex"
+path.s3tc="res://.import/floor_lines_2.png-309284cd250b28a83ef7bcab8104786f.s3tc.stex"
+path.etc2="res://.import/floor_lines_2.png-309284cd250b28a83ef7bcab8104786f.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/ending_4/parkinglot/floor_lines_2.png"
-dest_files=[ "res://.import/floor_lines_2.png-309284cd250b28a83ef7bcab8104786f.stex" ]
+dest_files=[ "res://.import/floor_lines_2.png-309284cd250b28a83ef7bcab8104786f.s3tc.stex", "res://.import/floor_lines_2.png-309284cd250b28a83ef7bcab8104786f.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

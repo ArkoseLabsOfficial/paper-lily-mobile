@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/struct_stairs.png-0c17e8807de63360d132edc6b7d187d9.stex"
+path.s3tc="res://.import/struct_stairs.png-0c17e8807de63360d132edc6b7d187d9.s3tc.stex"
+path.etc2="res://.import/struct_stairs.png-0c17e8807de63360d132edc6b7d187d9.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/forest/station_stop/struct_stairs.png"
-dest_files=[ "res://.import/struct_stairs.png-0c17e8807de63360d132edc6b7d187d9.stex" ]
+dest_files=[ "res://.import/struct_stairs.png-0c17e8807de63360d132edc6b7d187d9.s3tc.stex", "res://.import/struct_stairs.png-0c17e8807de63360d132edc6b7d187d9.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

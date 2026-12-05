@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/tiles_wall.png-316a97950d4bd1acbbcb52d9fa8d592b.stex"
+path.s3tc="res://.import/tiles_wall.png-316a97950d4bd1acbbcb52d9fa8d592b.s3tc.stex"
+path.etc2="res://.import/tiles_wall.png-316a97950d4bd1acbbcb52d9fa8d592b.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch2/cafe/tiles_wall.png"
-dest_files=[ "res://.import/tiles_wall.png-316a97950d4bd1acbbcb52d9fa8d592b.stex" ]
+dest_files=[ "res://.import/tiles_wall.png-316a97950d4bd1acbbcb52d9fa8d592b.s3tc.stex", "res://.import/tiles_wall.png-316a97950d4bd1acbbcb52d9fa8d592b.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/lacie_idle.png-96c6a1ebecc51639d2f1894b966c3f6d.stex"
+path.s3tc="res://.import/lacie_idle.png-96c6a1ebecc51639d2f1894b966c3f6d.s3tc.stex"
+path.etc2="res://.import/lacie_idle.png-96c6a1ebecc51639d2f1894b966c3f6d.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/common/character/lacie/lacie_idle.png"
-dest_files=[ "res://.import/lacie_idle.png-96c6a1ebecc51639d2f1894b966c3f6d.stex" ]
+dest_files=[ "res://.import/lacie_idle.png-96c6a1ebecc51639d2f1894b966c3f6d.s3tc.stex", "res://.import/lacie_idle.png-96c6a1ebecc51639d2f1894b966c3f6d.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

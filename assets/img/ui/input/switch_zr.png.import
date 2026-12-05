@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/switch_zr.png-6a871b962869fd3b57d0df60b9492856.stex"
+path.s3tc="res://.import/switch_zr.png-6a871b962869fd3b57d0df60b9492856.s3tc.stex"
+path.etc2="res://.import/switch_zr.png-6a871b962869fd3b57d0df60b9492856.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/ui/input/switch_zr.png"
-dest_files=[ "res://.import/switch_zr.png-6a871b962869fd3b57d0df60b9492856.stex" ]
+dest_files=[ "res://.import/switch_zr.png-6a871b962869fd3b57d0df60b9492856.s3tc.stex", "res://.import/switch_zr.png-6a871b962869fd3b57d0df60b9492856.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

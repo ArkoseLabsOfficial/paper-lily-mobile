@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/furniture_chest_of_drawers.png-6d1582e186afdda7ade6a6648e2b8e33.stex"
+path.s3tc="res://.import/furniture_chest_of_drawers.png-6d1582e186afdda7ade6a6648e2b8e33.s3tc.stex"
+path.etc2="res://.import/furniture_chest_of_drawers.png-6d1582e186afdda7ade6a6648e2b8e33.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/forest/red/furniture_chest_of_drawers.png"
-dest_files=[ "res://.import/furniture_chest_of_drawers.png-6d1582e186afdda7ade6a6648e2b8e33.stex" ]
+dest_files=[ "res://.import/furniture_chest_of_drawers.png-6d1582e186afdda7ade6a6648e2b8e33.s3tc.stex", "res://.import/furniture_chest_of_drawers.png-6d1582e186afdda7ade6a6648e2b8e33.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

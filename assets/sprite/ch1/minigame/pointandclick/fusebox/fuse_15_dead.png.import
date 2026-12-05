@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/fuse_15_dead.png-ef3b544a554c8805d43bfab6e7a1a6ce.stex"
+path.s3tc="res://.import/fuse_15_dead.png-ef3b544a554c8805d43bfab6e7a1a6ce.s3tc.stex"
+path.etc2="res://.import/fuse_15_dead.png-ef3b544a554c8805d43bfab6e7a1a6ce.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/minigame/pointandclick/fusebox/fuse_15_dead.png"
-dest_files=[ "res://.import/fuse_15_dead.png-ef3b544a554c8805d43bfab6e7a1a6ce.stex" ]
+dest_files=[ "res://.import/fuse_15_dead.png-ef3b544a554c8805d43bfab6e7a1a6ce.s3tc.stex", "res://.import/fuse_15_dead.png-ef3b544a554c8805d43bfab6e7a1a6ce.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/scared6.png-c2c48e2800425e3e22ebda1d54b26204.stex"
+path.s3tc="res://.import/scared6.png-c2c48e2800425e3e22ebda1d54b26204.s3tc.stex"
+path.etc2="res://.import/scared6.png-c2c48e2800425e3e22ebda1d54b26204.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/bust/aoi/scared6.png"
-dest_files=[ "res://.import/scared6.png-c2c48e2800425e3e22ebda1d54b26204.stex" ]
+dest_files=[ "res://.import/scared6.png-c2c48e2800425e3e22ebda1d54b26204.s3tc.stex", "res://.import/scared6.png-c2c48e2800425e3e22ebda1d54b26204.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

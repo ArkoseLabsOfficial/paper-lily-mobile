@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/chr_eyecu_atk.png-132ea6cc44f624af7162be77250b4176.stex"
+path.s3tc="res://.import/chr_eyecu_atk.png-132ea6cc44f624af7162be77250b4176.s3tc.stex"
+path.etc2="res://.import/chr_eyecu_atk.png-132ea6cc44f624af7162be77250b4176.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/forest/station_stop/tracks/chr_eyecu_atk.png"
-dest_files=[ "res://.import/chr_eyecu_atk.png-132ea6cc44f624af7162be77250b4176.stex" ]
+dest_files=[ "res://.import/chr_eyecu_atk.png-132ea6cc44f624af7162be77250b4176.s3tc.stex", "res://.import/chr_eyecu_atk.png-132ea6cc44f624af7162be77250b4176.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

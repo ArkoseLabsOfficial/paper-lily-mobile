@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/icon_lights.png-f3c31ac7dc38120ee3c6c21fde4d2448.stex"
+path.s3tc="res://.import/icon_lights.png-f3c31ac7dc38120ee3c6c21fde4d2448.s3tc.stex"
+path.etc2="res://.import/icon_lights.png-f3c31ac7dc38120ee3c6c21fde4d2448.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/minigame/pointandclick/fusebox/icon_lights.png"
-dest_files=[ "res://.import/icon_lights.png-f3c31ac7dc38120ee3c6c21fde4d2448.stex" ]
+dest_files=[ "res://.import/icon_lights.png-f3c31ac7dc38120ee3c6c21fde4d2448.s3tc.stex", "res://.import/icon_lights.png-f3c31ac7dc38120ee3c6c21fde4d2448.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

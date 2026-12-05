@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/leef_logo.png-bd3904fbb44b00056ee78f8307fa834a.stex"
+path.s3tc="res://.import/leef_logo.png-bd3904fbb44b00056ee78f8307fa834a.s3tc.stex"
+path.etc2="res://.import/leef_logo.png-bd3904fbb44b00056ee78f8307fa834a.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/ui/leef_logo.png"
-dest_files=[ "res://.import/leef_logo.png-bd3904fbb44b00056ee78f8307fa834a.stex" ]
+dest_files=[ "res://.import/leef_logo.png-bd3904fbb44b00056ee78f8307fa834a.s3tc.stex", "res://.import/leef_logo.png-bd3904fbb44b00056ee78f8307fa834a.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

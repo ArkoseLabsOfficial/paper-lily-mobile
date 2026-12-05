@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/side3.png-914e45e1029a6719ac2295703a4c4213.stex"
+path.s3tc="res://.import/side3.png-914e45e1029a6719ac2295703a4c4213.s3tc.stex"
+path.etc2="res://.import/side3.png-914e45e1029a6719ac2295703a4c4213.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/bust/hiro/side3.png"
-dest_files=[ "res://.import/side3.png-914e45e1029a6719ac2295703a4c4213.stex" ]
+dest_files=[ "res://.import/side3.png-914e45e1029a6719ac2295703a4c4213.s3tc.stex", "res://.import/side3.png-914e45e1029a6719ac2295703a4c4213.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

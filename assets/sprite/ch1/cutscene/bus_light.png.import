@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/bus_light.png-b5ce3a85c00fe82a86dcd1cb214722f6.stex"
+path.s3tc="res://.import/bus_light.png-b5ce3a85c00fe82a86dcd1cb214722f6.s3tc.stex"
+path.etc2="res://.import/bus_light.png-b5ce3a85c00fe82a86dcd1cb214722f6.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/cutscene/bus_light.png"
-dest_files=[ "res://.import/bus_light.png-b5ce3a85c00fe82a86dcd1cb214722f6.stex" ]
+dest_files=[ "res://.import/bus_light.png-b5ce3a85c00fe82a86dcd1cb214722f6.s3tc.stex", "res://.import/bus_light.png-b5ce3a85c00fe82a86dcd1cb214722f6.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

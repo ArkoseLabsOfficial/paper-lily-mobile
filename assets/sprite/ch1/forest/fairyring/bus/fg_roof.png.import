@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/fg_roof.png-f0d43b32cd233af7e0ed97278a64e10a.stex"
+path.s3tc="res://.import/fg_roof.png-f0d43b32cd233af7e0ed97278a64e10a.s3tc.stex"
+path.etc2="res://.import/fg_roof.png-f0d43b32cd233af7e0ed97278a64e10a.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/forest/fairyring/bus/fg_roof.png"
-dest_files=[ "res://.import/fg_roof.png-f0d43b32cd233af7e0ed97278a64e10a.stex" ]
+dest_files=[ "res://.import/fg_roof.png-f0d43b32cd233af7e0ed97278a64e10a.s3tc.stex", "res://.import/fg_roof.png-f0d43b32cd233af7e0ed97278a64e10a.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

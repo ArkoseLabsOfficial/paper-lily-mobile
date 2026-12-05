@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/lacie_battle_move.png-0862cdc99517948dd2d8af0db1be5dbe.stex"
+path.s3tc="res://.import/lacie_battle_move.png-0862cdc99517948dd2d8af0db1be5dbe.s3tc.stex"
+path.etc2="res://.import/lacie_battle_move.png-0862cdc99517948dd2d8af0db1be5dbe.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/common/character/lacie/lacie_battle_move.png"
-dest_files=[ "res://.import/lacie_battle_move.png-0862cdc99517948dd2d8af0db1be5dbe.stex" ]
+dest_files=[ "res://.import/lacie_battle_move.png-0862cdc99517948dd2d8af0db1be5dbe.s3tc.stex", "res://.import/lacie_battle_move.png-0862cdc99517948dd2d8af0db1be5dbe.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

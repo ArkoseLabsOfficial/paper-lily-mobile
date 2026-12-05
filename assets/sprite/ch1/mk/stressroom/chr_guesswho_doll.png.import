@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/chr_guesswho_doll.png-101139bc924315b0022d4447c22f0c00.stex"
+path.s3tc="res://.import/chr_guesswho_doll.png-101139bc924315b0022d4447c22f0c00.s3tc.stex"
+path.etc2="res://.import/chr_guesswho_doll.png-101139bc924315b0022d4447c22f0c00.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/mk/stressroom/chr_guesswho_doll.png"
-dest_files=[ "res://.import/chr_guesswho_doll.png-101139bc924315b0022d4447c22f0c00.stex" ]
+dest_files=[ "res://.import/chr_guesswho_doll.png-101139bc924315b0022d4447c22f0c00.s3tc.stex", "res://.import/chr_guesswho_doll.png-101139bc924315b0022d4447c22f0c00.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

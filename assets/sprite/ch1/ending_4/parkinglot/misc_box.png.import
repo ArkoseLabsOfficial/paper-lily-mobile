@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/misc_box.png-df397a3facc7b8ca0f4a3497a75dcda8.stex"
+path.s3tc="res://.import/misc_box.png-df397a3facc7b8ca0f4a3497a75dcda8.s3tc.stex"
+path.etc2="res://.import/misc_box.png-df397a3facc7b8ca0f4a3497a75dcda8.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/ending_4/parkinglot/misc_box.png"
-dest_files=[ "res://.import/misc_box.png-df397a3facc7b8ca0f4a3497a75dcda8.stex" ]
+dest_files=[ "res://.import/misc_box.png-df397a3facc7b8ca0f4a3497a75dcda8.s3tc.stex", "res://.import/misc_box.png-df397a3facc7b8ca0f4a3497a75dcda8.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

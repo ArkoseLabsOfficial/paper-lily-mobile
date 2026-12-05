@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/menu_bg_decor.png-bd6ea38f54b63accbc1cd80aa4824f4e.stex"
+path.s3tc="res://.import/menu_bg_decor.png-bd6ea38f54b63accbc1cd80aa4824f4e.s3tc.stex"
+path.etc2="res://.import/menu_bg_decor.png-bd6ea38f54b63accbc1cd80aa4824f4e.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/ui/menu_bg_decor.png"
-dest_files=[ "res://.import/menu_bg_decor.png-bd6ea38f54b63accbc1cd80aa4824f4e.stex" ]
+dest_files=[ "res://.import/menu_bg_decor.png-bd6ea38f54b63accbc1cd80aa4824f4e.s3tc.stex", "res://.import/menu_bg_decor.png-bd6ea38f54b63accbc1cd80aa4824f4e.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

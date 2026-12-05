@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/misc_hour.png-dd2224f9030425457078f482afd18c4e.stex"
+path.s3tc="res://.import/misc_hour.png-dd2224f9030425457078f482afd18c4e.s3tc.stex"
+path.etc2="res://.import/misc_hour.png-dd2224f9030425457078f482afd18c4e.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/facility/room_c/misc_hour.png"
-dest_files=[ "res://.import/misc_hour.png-dd2224f9030425457078f482afd18c4e.stex" ]
+dest_files=[ "res://.import/misc_hour.png-dd2224f9030425457078f482afd18c4e.s3tc.stex", "res://.import/misc_hour.png-dd2224f9030425457078f482afd18c4e.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

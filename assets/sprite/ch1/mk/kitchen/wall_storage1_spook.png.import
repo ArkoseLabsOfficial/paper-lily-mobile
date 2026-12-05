@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/wall_storage1_spook.png-bcdf7e450c541e8b62ab5aab4b31211f.stex"
+path.s3tc="res://.import/wall_storage1_spook.png-bcdf7e450c541e8b62ab5aab4b31211f.s3tc.stex"
+path.etc2="res://.import/wall_storage1_spook.png-bcdf7e450c541e8b62ab5aab4b31211f.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/mk/kitchen/wall_storage1_spook.png"
-dest_files=[ "res://.import/wall_storage1_spook.png-bcdf7e450c541e8b62ab5aab4b31211f.stex" ]
+dest_files=[ "res://.import/wall_storage1_spook.png-bcdf7e450c541e8b62ab5aab4b31211f.s3tc.stex", "res://.import/wall_storage1_spook.png-bcdf7e450c541e8b62ab5aab4b31211f.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

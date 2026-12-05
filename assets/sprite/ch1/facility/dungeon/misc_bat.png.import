@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/misc_bat.png-5a9ac5959b3f43411da4a777c00e6504.stex"
+path.s3tc="res://.import/misc_bat.png-5a9ac5959b3f43411da4a777c00e6504.s3tc.stex"
+path.etc2="res://.import/misc_bat.png-5a9ac5959b3f43411da4a777c00e6504.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/facility/dungeon/misc_bat.png"
-dest_files=[ "res://.import/misc_bat.png-5a9ac5959b3f43411da4a777c00e6504.stex" ]
+dest_files=[ "res://.import/misc_bat.png-5a9ac5959b3f43411da4a777c00e6504.s3tc.stex", "res://.import/misc_bat.png-5a9ac5959b3f43411da4a777c00e6504.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

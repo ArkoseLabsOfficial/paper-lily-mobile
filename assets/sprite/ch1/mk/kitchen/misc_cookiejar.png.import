@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/misc_cookiejar.png-d14a408051458e04be12f7f05e085742.stex"
+path.s3tc="res://.import/misc_cookiejar.png-d14a408051458e04be12f7f05e085742.s3tc.stex"
+path.etc2="res://.import/misc_cookiejar.png-d14a408051458e04be12f7f05e085742.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/mk/kitchen/misc_cookiejar.png"
-dest_files=[ "res://.import/misc_cookiejar.png-d14a408051458e04be12f7f05e085742.stex" ]
+dest_files=[ "res://.import/misc_cookiejar.png-d14a408051458e04be12f7f05e085742.s3tc.stex", "res://.import/misc_cookiejar.png-d14a408051458e04be12f7f05e085742.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

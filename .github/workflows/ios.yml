@@ -1,0 +1,234 @@
+name: iOS
+
+# Builds the Paper Lily mobile port for iOS with Godot 3.5.3 (Mono).
+#
+# This workflow needs NO Apple Developer account and NO Apple ID. It exports the
+# Xcode project and compiles an *unsigned* .ipa. That .ipa can later be signed
+# on any Mac/PC with AltStore, Sideloadly, etc. (those tools use the end user's
+# own Apple ID, not CI). No signing or App Store upload happens here.
+#
+# ---------------------------------------------------------------------------
+# Why macOS, and why the runner must be able to run x86_64 binaries
+# ---------------------------------------------------------------------------
+# Godot 3.5.3's Mono iOS exporter AOT-compiles the C# assemblies as part of the
+# *export* (modules/mono/.../AotBuilder.cs), using the cross-compiler shipped in
+# GodotSharp/Tools/aot-compilers/iphone-arm64. That tool is a macOS x86_64
+# Mach-O binary that targets arm64-ios, so:
+#   * the job must run on macOS (it fails on Linux/Windows), and
+#   * on an Apple Silicon runner it needs Rosetta 2 (installed below).
+#
+# ---------------------------------------------------------------------------
+# AOT / threading notes (do not "fix" these)
+# ---------------------------------------------------------------------------
+# * The exporter always AOT-compiles iOS assemblies with `--aot=interp,...`
+#   (UseInterpreter defaults to true). That is Mono's interpreter + full AOT:
+#   no LLVM, no JIT, App Store safe. Do not switch to llvmonly or disable it.
+# * Godot 3.5.3 itself forces `MONO_THREADS_SUSPEND=preemptive` before Mono
+#   starts (gd_mono.cpp, workaround for godotengine/godot#29812). Overriding it
+#   with `coop`/`hybrid` can deadlock native thread attach on Apple platforms,
+#   so this workflow deliberately leaves that variable unset and lets the engine
+#   apply its own workaround.
+# * Only the device (arm64/iphoneos) slice is built; the simulator slice is not
+#   needed for an installable IPA.
+#
+# Optional repository secrets (only needed for a personalised build):
+#   IOS_BUNDLE_ID  bundle identifier (defaults to com.arkoselabs.lacieengine)
+#   IOS_TEAM_ID    10-char Team ID placeholder written into the Xcode project
+#                  (defaults to ABCDE12345; unsigned builds never use it)
+#
+# The resulting IPA is unsigned and therefore not directly installable without
+# re-signing; see the "Package unsigned IPA" step.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main, master ]
+    tags: [ "v*" ]
+  pull_request:
+
+env:
+  GODOT_VERSION: "3.5.3"
+  GODOT_CHANNEL: "stable"
+  EXPORT_PRESET: "iOS"
+  DEFAULT_BUNDLE_ID: "com.arkoselabs.lacieengine"
+  DEFAULT_TEAM_ID: "ABCDE12345"
+
+jobs:
+  build:
+    # macos-15 is the current Apple Silicon (arm64) image. If GitHub ever drops
+    # it, macos-15-intel runs Godot's x86_64 AOT compiler natively.
+    runs-on: macos-15
+    timeout-minutes: 240
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          # The art/audio assets are large; keep them in Git LFS if possible.
+          lfs: true
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          # The project is verified against the .NET 10 SDK (netstandard2.1
+          # target, Godot.NET.Sdk 3.3.0); 8.x/6.x work too but 10.x is current.
+          dotnet-version: "10.0.x"
+
+      - name: Ensure Rosetta 2 (x86_64 AOT compiler on Apple Silicon)
+        run: |
+          set -e
+          if [ "$(uname -m)" = "arm64" ]; then
+            # Godot's AOT cross-compiler is an x86_64 Mach-O binary.
+            sudo softwareupdate --install-rosetta --agree-to-license || true
+          fi
+          # Fail here with a clear message instead of a cryptic AOT error later.
+          /usr/bin/arch -x86_64 /usr/bin/true
+
+      - name: Install Godot 3.5.3 Mono (macOS)
+        run: |
+          set -e
+          BASE="https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}-${GODOT_CHANNEL}"
+          ZIP="Godot_v${GODOT_VERSION}-${GODOT_CHANNEL}_mono_osx.universal.zip"
+          curl -sSL -o "$ZIP" "$BASE/$ZIP"
+          unzip -q "$ZIP"
+          # The Mono macOS build ships as Godot_mono.app (the non-Mono one is Godot.app).
+          test -x "Godot_mono.app/Contents/MacOS/Godot"
+          test -d "Godot_mono.app/Contents/Resources/GodotSharp"
+          echo "GODOT=$PWD/Godot_mono.app/Contents/MacOS/Godot" >> "$GITHUB_ENV"
+          echo "GSHARP=$PWD/Godot_mono.app/Contents/Resources/GodotSharp" >> "$GITHUB_ENV"
+          rm -f "$ZIP"
+
+      - name: Install Godot export templates
+        run: |
+          set -e
+          BASE="https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}-${GODOT_CHANNEL}"
+          TPZ="Godot_v${GODOT_VERSION}-${GODOT_CHANNEL}_mono_export_templates.tpz"
+          curl -sSL -o "$TPZ" "$BASE/$TPZ"
+          TPL="$HOME/Library/Application Support/Godot/templates"
+          mkdir -p "$TPL"
+          rm -rf "$TPL/templates" "$TPL/${GODOT_VERSION}.${GODOT_CHANNEL}.mono"
+          unzip -q "$TPZ" -d "$TPL"
+          mv "$TPL/templates" "$TPL/${GODOT_VERSION}.${GODOT_CHANNEL}.mono"
+          # The iOS exporter needs the engine template, the Mono libs and the
+          # iOS BCL. Fail early (and clearly) if any of them is missing.
+          test -f "$TPL/${GODOT_VERSION}.${GODOT_CHANNEL}.mono/iphone.zip"
+          test -d "$TPL/${GODOT_VERSION}.${GODOT_CHANNEL}.mono/iphone-mono-libs"
+          test -f "$TPL/${GODOT_VERSION}.${GODOT_CHANNEL}.mono/bcl/monotouch/mscorlib.dll"
+          rm -f "$TPZ"
+
+      - name: Import project (generates .import/.mono data)
+        run: '"$GODOT" --path . --audio-driver Dummy --editor --quit'
+
+      - name: Build C# solution (ExportDebug, matching the export config)
+        run: dotnet build "Lacie Engine.sln" -c ExportDebug
+
+      - name: Configure iOS preset (works without an Apple ID)
+        env:
+          IOS_BUNDLE_ID: ${{ secrets.IOS_BUNDLE_ID }}
+          IOS_TEAM_ID: ${{ secrets.IOS_TEAM_ID }}
+        run: |
+          set -e
+          BUNDLE_ID="${IOS_BUNDLE_ID:-$DEFAULT_BUNDLE_ID}"
+          TEAM_ID="${IOS_TEAM_ID:-$DEFAULT_TEAM_ID}"
+          sed -i '' "s#^application/identifier=.*#application/identifier=\"$BUNDLE_ID\"#" export_presets.cfg
+          sed -i '' "s#^application/app_store_team_id=.*#application/app_store_team_id=\"$TEAM_ID\"#" export_presets.cfg
+          grep -E '^application/(identifier|app_store_team_id)=' export_presets.cfg
+
+      - name: Export iOS Xcode project (runs the Mono AOT step)
+        run: |
+          set -e
+          rm -rf build/ios
+          mkdir -p build/ios
+          "$GODOT" --path . --audio-driver Dummy --export-debug "$EXPORT_PRESET" "build/ios/PaperLily"
+
+          # Godot writes the Xcode project, engine xcframework, PCK and the
+          # AOT-compiled C# static library next to the export path.
+          test -d "build/ios/PaperLily.xcodeproj"
+          test -d "build/ios/PaperLily.xcframework"
+          test -f "build/ios/PaperLily.pck"
+          AOT_LIB="$(find build/ios -maxdepth 1 -type d -name 'lib-aot-*.xcframework' | head -1)"
+          test -n "$AOT_LIB"
+          echo "AOT library: $AOT_LIB"
+          # If AOT silently failed, dummy.cpp would not contain the driver code,
+          # and the app would try to JIT (not allowed on iOS).
+          grep -q "gd_mono_setup_aot" "build/ios/PaperLily/dummy.cpp"
+
+      - name: Allow both landscape orientations
+        # Godot 3.5.3's iOS exporter maps the integer project setting
+        # display/window/handheld/orientation through a string-only lookup, so
+        # "sensor landscape" (4) falls back to landscape-left. Patch the plist so
+        # the game can rotate to either landscape side, matching Android.
+        run: |
+          set -e
+          python3 - <<'PY'
+          import plistlib
+          path = "build/ios/PaperLily/PaperLily-Info.plist"
+          with open(path, "rb") as fh:
+              info = plistlib.load(fh)
+          orientations = [
+              "UIInterfaceOrientationLandscapeLeft",
+              "UIInterfaceOrientationLandscapeRight",
+          ]
+          info["UISupportedInterfaceOrientations"] = orientations
+          info["UISupportedInterfaceOrientations~ipad"] = orientations
+          with open(path, "wb") as fh:
+              plistlib.dump(info, fh)
+          print(info["UISupportedInterfaceOrientations"])
+          PY
+          plutil -lint "build/ios/PaperLily/PaperLily-Info.plist"
+
+      - name: Build unsigned app (no Apple ID required)
+        run: |
+          set -e
+          xcodebuild \
+            -project "build/ios/PaperLily.xcodeproj" \
+            -scheme PaperLily \
+            -configuration Debug \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build/ios/DerivedData \
+            ARCHS=arm64 \
+            ONLY_ACTIVE_ARCH=NO \
+            IPHONEOS_DEPLOYMENT_TARGET=12.0 \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_STYLE=Manual \
+            CODE_SIGN_IDENTITY= \
+            CODE_SIGN_ENTITLEMENTS= \
+            DEVELOPMENT_TEAM= \
+            PROVISIONING_PROFILE_SPECIFIER= \
+            build
+
+      - name: Package unsigned IPA
+        run: |
+          set -e
+          APP="$(find build/ios/DerivedData/Build/Products/Debug-iphoneos -maxdepth 1 -name '*.app' -type d | head -1)"
+          test -n "$APP"
+          echo "App bundle: $APP"
+          rm -rf build/ios/ipa
+          mkdir -p build/ios/ipa/Payload
+          cp -R "$APP" build/ios/ipa/Payload/
+          (cd build/ios/ipa && zip -qry ../PaperLily-unsigned.ipa Payload)
+          rm -rf build/ios/ipa
+          ls -la build/ios/PaperLily-unsigned.ipa
+
+          # GitHub artifacts have a per-file limit. The game data is ~1.8 GB, so
+          # split the IPA if it gets close to 2 GB. To reassemble:
+          #   cat PaperLily-unsigned.ipa.part-* > PaperLily-unsigned.ipa
+          IPA="build/ios/PaperLily-unsigned.ipa"
+          if [ "$(stat -f%z "$IPA")" -gt 1950000000 ]; then
+            rm -rf build/ios/ipa-parts
+            mkdir -p build/ios/ipa-parts
+            split -b 1800m "$IPA" build/ios/ipa-parts/PaperLily-unsigned.ipa.part-
+            rm "$IPA"
+            echo "IPA split into parts (see build/ios/ipa-parts)."
+          fi
+
+      - name: Upload unsigned IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: paper-lily-ios-unsigned
+          path: |
+            build/ios/PaperLily-unsigned.ipa
+            build/ios/ipa-parts/*
+          if-no-files-found: error

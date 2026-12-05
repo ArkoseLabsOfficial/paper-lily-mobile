@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/timingbar.png-c0fcfcd17e6d9fe8e25557aaf71eefc0.stex"
+path.s3tc="res://.import/timingbar.png-c0fcfcd17e6d9fe8e25557aaf71eefc0.s3tc.stex"
+path.etc2="res://.import/timingbar.png-c0fcfcd17e6d9fe8e25557aaf71eefc0.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/tutorial/timingbar.png"
-dest_files=[ "res://.import/timingbar.png-c0fcfcd17e6d9fe8e25557aaf71eefc0.stex" ]
+dest_files=[ "res://.import/timingbar.png-c0fcfcd17e6d9fe8e25557aaf71eefc0.s3tc.stex", "res://.import/timingbar.png-c0fcfcd17e6d9fe8e25557aaf71eefc0.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

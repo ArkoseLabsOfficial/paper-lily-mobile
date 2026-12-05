@@ -1,0 +1,16 @@
+{
+  "dpads": [
+    {
+      "name": "dpad1",
+      "id": ["up", "down", "left", "right"],
+      "texture": "dpad",
+      "spritesheet": "style-c-large",
+      "offset": [[0, -125], [0, 125], [-125, 0], [125, 0]],
+      "hitbox": [[150, 150], [150, 150], [150, 150], [150, 150]],
+      "showbounds": false,
+      "position": [0, 700],
+      "scale": 1.5,
+      "color": null
+    }
+  ]
+}

@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/ch1_npc_b.png-d863cf30c5b0c9d750dc6a2f37db81ae.stex"
+path.s3tc="res://.import/ch1_npc_b.png-d863cf30c5b0c9d750dc6a2f37db81ae.s3tc.stex"
+path.etc2="res://.import/ch1_npc_b.png-d863cf30c5b0c9d750dc6a2f37db81ae.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/common/character/ch1_npc_b/ch1_npc_b.png"
-dest_files=[ "res://.import/ch1_npc_b.png-d863cf30c5b0c9d750dc6a2f37db81ae.stex" ]
+dest_files=[ "res://.import/ch1_npc_b.png-d863cf30c5b0c9d750dc6a2f37db81ae.s3tc.stex", "res://.import/ch1_npc_b.png-d863cf30c5b0c9d750dc6a2f37db81ae.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

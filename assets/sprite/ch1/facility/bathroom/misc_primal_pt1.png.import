@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/misc_primal_pt1.png-b490e78784f00356aff280efc737a078.stex"
+path.s3tc="res://.import/misc_primal_pt1.png-b490e78784f00356aff280efc737a078.s3tc.stex"
+path.etc2="res://.import/misc_primal_pt1.png-b490e78784f00356aff280efc737a078.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/facility/bathroom/misc_primal_pt1.png"
-dest_files=[ "res://.import/misc_primal_pt1.png-b490e78784f00356aff280efc737a078.stex" ]
+dest_files=[ "res://.import/misc_primal_pt1.png-b490e78784f00356aff280efc737a078.s3tc.stex", "res://.import/misc_primal_pt1.png-b490e78784f00356aff280efc737a078.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

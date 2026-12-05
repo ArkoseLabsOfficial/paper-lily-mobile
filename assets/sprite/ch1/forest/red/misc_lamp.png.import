@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/misc_lamp.png-d2505d03c85097d3950e7face1fdd259.stex"
+path.s3tc="res://.import/misc_lamp.png-d2505d03c85097d3950e7face1fdd259.s3tc.stex"
+path.etc2="res://.import/misc_lamp.png-d2505d03c85097d3950e7face1fdd259.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/forest/red/misc_lamp.png"
-dest_files=[ "res://.import/misc_lamp.png-d2505d03c85097d3950e7face1fdd259.stex" ]
+dest_files=[ "res://.import/misc_lamp.png-d2505d03c85097d3950e7face1fdd259.s3tc.stex", "res://.import/misc_lamp.png-d2505d03c85097d3950e7face1fdd259.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

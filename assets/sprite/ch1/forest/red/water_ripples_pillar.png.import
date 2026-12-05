@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/water_ripples_pillar.png-420704cdcf2bac8c6429b53a01f1d58d.stex"
+path.s3tc="res://.import/water_ripples_pillar.png-420704cdcf2bac8c6429b53a01f1d58d.s3tc.stex"
+path.etc2="res://.import/water_ripples_pillar.png-420704cdcf2bac8c6429b53a01f1d58d.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/forest/red/water_ripples_pillar.png"
-dest_files=[ "res://.import/water_ripples_pillar.png-420704cdcf2bac8c6429b53a01f1d58d.stex" ]
+dest_files=[ "res://.import/water_ripples_pillar.png-420704cdcf2bac8c6429b53a01f1d58d.s3tc.stex", "res://.import/water_ripples_pillar.png-420704cdcf2bac8c6429b53a01f1d58d.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

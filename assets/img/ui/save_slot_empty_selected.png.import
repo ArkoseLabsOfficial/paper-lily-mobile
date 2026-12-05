@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/save_slot_empty_selected.png-c0484068bd1945625014c7228b15db10.stex"
+path.s3tc="res://.import/save_slot_empty_selected.png-c0484068bd1945625014c7228b15db10.s3tc.stex"
+path.etc2="res://.import/save_slot_empty_selected.png-c0484068bd1945625014c7228b15db10.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/ui/save_slot_empty_selected.png"
-dest_files=[ "res://.import/save_slot_empty_selected.png-c0484068bd1945625014c7228b15db10.stex" ]
+dest_files=[ "res://.import/save_slot_empty_selected.png-c0484068bd1945625014c7228b15db10.s3tc.stex", "res://.import/save_slot_empty_selected.png-c0484068bd1945625014c7228b15db10.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

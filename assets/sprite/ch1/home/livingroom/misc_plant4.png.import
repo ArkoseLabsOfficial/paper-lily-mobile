@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/misc_plant4.png-a92b2bdc50c12c53ac049c2a13fb3dde.stex"
+path.s3tc="res://.import/misc_plant4.png-a92b2bdc50c12c53ac049c2a13fb3dde.s3tc.stex"
+path.etc2="res://.import/misc_plant4.png-a92b2bdc50c12c53ac049c2a13fb3dde.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/home/livingroom/misc_plant4.png"
-dest_files=[ "res://.import/misc_plant4.png-a92b2bdc50c12c53ac049c2a13fb3dde.stex" ]
+dest_files=[ "res://.import/misc_plant4.png-a92b2bdc50c12c53ac049c2a13fb3dde.s3tc.stex", "res://.import/misc_plant4.png-a92b2bdc50c12c53ac049c2a13fb3dde.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

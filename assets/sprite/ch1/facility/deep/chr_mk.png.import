@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/chr_mk.png-f7a28a393d9c7c1f7ccc29246436b374.stex"
+path.s3tc="res://.import/chr_mk.png-f7a28a393d9c7c1f7ccc29246436b374.s3tc.stex"
+path.etc2="res://.import/chr_mk.png-f7a28a393d9c7c1f7ccc29246436b374.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/facility/deep/chr_mk.png"
-dest_files=[ "res://.import/chr_mk.png-f7a28a393d9c7c1f7ccc29246436b374.stex" ]
+dest_files=[ "res://.import/chr_mk.png-f7a28a393d9c7c1f7ccc29246436b374.s3tc.stex", "res://.import/chr_mk.png-f7a28a393d9c7c1f7ccc29246436b374.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/shadow4.png-e3bbc32c739682fd1d7f3f2225cf0bbd.stex"
+path.s3tc="res://.import/shadow4.png-e3bbc32c739682fd1d7f3f2225cf0bbd.s3tc.stex"
+path.etc2="res://.import/shadow4.png-e3bbc32c739682fd1d7f3f2225cf0bbd.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/bust/lacie/shadow4.png"
-dest_files=[ "res://.import/shadow4.png-e3bbc32c739682fd1d7f3f2225cf0bbd.stex" ]
+dest_files=[ "res://.import/shadow4.png-e3bbc32c739682fd1d7f3f2225cf0bbd.s3tc.stex", "res://.import/shadow4.png-e3bbc32c739682fd1d7f3f2225cf0bbd.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

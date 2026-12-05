@@ -1,0 +1,27 @@
+{
+  "buttons": [
+    {
+      "name": "action",
+      "id": "action",
+      "texture": "button_circle",
+      "position": [588, 309],
+      "scale": 0.36,
+      "color": "FF2C2C",
+      "subgraphic": {
+        "texture": "icon_button_a"
+      }
+    },
+    {
+      "name": "cancel",
+      "id": "cancel",
+      "texture": "button_circle",
+      "position": [537, 309],
+      "scale": 0.36,
+      "color": null,
+      "subgraphic": {
+        "texture": "icon_button_b",
+        "color": "FF2C2C"
+      }
+    }
+  ]
+}

@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/scissors_green.png-4d74d234d88d0cd330e5663de42398cc.stex"
+path.s3tc="res://.import/scissors_green.png-4d74d234d88d0cd330e5663de42398cc.s3tc.stex"
+path.etc2="res://.import/scissors_green.png-4d74d234d88d0cd330e5663de42398cc.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/common/item/scissors_green.png"
-dest_files=[ "res://.import/scissors_green.png-4d74d234d88d0cd330e5663de42398cc.stex" ]
+dest_files=[ "res://.import/scissors_green.png-4d74d234d88d0cd330e5663de42398cc.s3tc.stex", "res://.import/scissors_green.png-4d74d234d88d0cd330e5663de42398cc.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/hud_hp_full.png-b03e87a16c25f6077a8bcb6bc521b5ac.stex"
+path.s3tc="res://.import/hud_hp_full.png-b03e87a16c25f6077a8bcb6bc521b5ac.s3tc.stex"
+path.etc2="res://.import/hud_hp_full.png-b03e87a16c25f6077a8bcb6bc521b5ac.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/common/minigame/battle/hud_hp_full.png"
-dest_files=[ "res://.import/hud_hp_full.png-b03e87a16c25f6077a8bcb6bc521b5ac.stex" ]
+dest_files=[ "res://.import/hud_hp_full.png-b03e87a16c25f6077a8bcb6bc521b5ac.s3tc.stex", "res://.import/hud_hp_full.png-b03e87a16c25f6077a8bcb6bc521b5ac.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

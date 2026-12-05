@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/chr_booking_clerk.png-ad1b0c8da073ec3202740d3a0e1adf5f.stex"
+path.s3tc="res://.import/chr_booking_clerk.png-ad1b0c8da073ec3202740d3a0e1adf5f.s3tc.stex"
+path.etc2="res://.import/chr_booking_clerk.png-ad1b0c8da073ec3202740d3a0e1adf5f.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/forest/station_stop/chr_booking_clerk.png"
-dest_files=[ "res://.import/chr_booking_clerk.png-ad1b0c8da073ec3202740d3a0e1adf5f.stex" ]
+dest_files=[ "res://.import/chr_booking_clerk.png-ad1b0c8da073ec3202740d3a0e1adf5f.s3tc.stex", "res://.import/chr_booking_clerk.png-ad1b0c8da073ec3202740d3a0e1adf5f.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

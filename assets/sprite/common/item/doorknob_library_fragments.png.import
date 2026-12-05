@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/doorknob_library_fragments.png-136bda7f8b065a9d87e5c91e91a5d719.stex"
+path.s3tc="res://.import/doorknob_library_fragments.png-136bda7f8b065a9d87e5c91e91a5d719.s3tc.stex"
+path.etc2="res://.import/doorknob_library_fragments.png-136bda7f8b065a9d87e5c91e91a5d719.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/common/item/doorknob_library_fragments.png"
-dest_files=[ "res://.import/doorknob_library_fragments.png-136bda7f8b065a9d87e5c91e91a5d719.stex" ]
+dest_files=[ "res://.import/doorknob_library_fragments.png-136bda7f8b065a9d87e5c91e91a5d719.s3tc.stex", "res://.import/doorknob_library_fragments.png-136bda7f8b065a9d87e5c91e91a5d719.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

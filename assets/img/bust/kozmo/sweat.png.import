@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/sweat.png-7216f4b74b287955ad8ab4de821e34cf.stex"
+path.s3tc="res://.import/sweat.png-7216f4b74b287955ad8ab4de821e34cf.s3tc.stex"
+path.etc2="res://.import/sweat.png-7216f4b74b287955ad8ab4de821e34cf.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/bust/kozmo/sweat.png"
-dest_files=[ "res://.import/sweat.png-7216f4b74b287955ad8ab4de821e34cf.stex" ]
+dest_files=[ "res://.import/sweat.png-7216f4b74b287955ad8ab4de821e34cf.s3tc.stex", "res://.import/sweat.png-7216f4b74b287955ad8ab4de821e34cf.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

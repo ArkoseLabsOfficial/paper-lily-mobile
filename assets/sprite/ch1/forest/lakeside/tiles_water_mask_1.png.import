@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/tiles_water_mask_1.png-a6e40a2e7e91f460b3b94dad483e2fbf.stex"
+path.s3tc="res://.import/tiles_water_mask_1.png-a6e40a2e7e91f460b3b94dad483e2fbf.s3tc.stex"
+path.etc2="res://.import/tiles_water_mask_1.png-a6e40a2e7e91f460b3b94dad483e2fbf.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/forest/lakeside/tiles_water_mask_1.png"
-dest_files=[ "res://.import/tiles_water_mask_1.png-a6e40a2e7e91f460b3b94dad483e2fbf.stex" ]
+dest_files=[ "res://.import/tiles_water_mask_1.png-a6e40a2e7e91f460b3b94dad483e2fbf.s3tc.stex", "res://.import/tiles_water_mask_1.png-a6e40a2e7e91f460b3b94dad483e2fbf.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

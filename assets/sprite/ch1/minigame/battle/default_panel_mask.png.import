@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/default_panel_mask.png-780fbde5ec574fe269ec987f85919dcd.stex"
+path.s3tc="res://.import/default_panel_mask.png-780fbde5ec574fe269ec987f85919dcd.s3tc.stex"
+path.etc2="res://.import/default_panel_mask.png-780fbde5ec574fe269ec987f85919dcd.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/minigame/battle/default_panel_mask.png"
-dest_files=[ "res://.import/default_panel_mask.png-780fbde5ec574fe269ec987f85919dcd.stex" ]
+dest_files=[ "res://.import/default_panel_mask.png-780fbde5ec574fe269ec987f85919dcd.s3tc.stex", "res://.import/default_panel_mask.png-780fbde5ec574fe269ec987f85919dcd.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

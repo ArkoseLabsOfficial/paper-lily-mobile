@@ -1,0 +1,52 @@
+{
+  "buttons": [
+    {
+      "name": "action",
+      "id": "action",
+      "texture": "button_bg",
+      "position": [575, 295],
+      "scale": 0.12,
+      "color": null,
+      "subgraphic": {
+        "texture": "icon_a",
+        "scale": 4
+      }
+    },
+    {
+      "name": "cancel",
+      "id": "cancel",
+      "texture": "button_bg",
+      "position": [510, 295],
+      "scale": 0.12,
+      "color": null,
+      "subgraphic": {
+        "texture": "icon_b",
+        "scale": 4
+      }
+    },
+    {
+      "name": "run",
+      "id": "run",
+      "texture": "button_bg",
+      "position": [445, 295],
+      "scale": 0.12,
+      "color": null,
+      "subgraphic": {
+        "texture": "icon_sprint",
+        "scale": 4
+      }
+    },
+    {
+      "name": "menu",
+      "id": "menu",
+      "texture": "button_bg",
+      "position": [380, 295],
+      "scale": 0.12,
+      "color": null,
+      "subgraphic": {
+        "texture": "icon_menu",
+        "scale": 4
+      }
+    }
+  ]
+}

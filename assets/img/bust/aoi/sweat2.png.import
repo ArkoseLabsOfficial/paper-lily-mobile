@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/sweat2.png-87480f452233e810840c8eb0cb2e5036.stex"
+path.s3tc="res://.import/sweat2.png-87480f452233e810840c8eb0cb2e5036.s3tc.stex"
+path.etc2="res://.import/sweat2.png-87480f452233e810840c8eb0cb2e5036.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/img/bust/aoi/sweat2.png"
-dest_files=[ "res://.import/sweat2.png-87480f452233e810840c8eb0cb2e5036.stex" ]
+dest_files=[ "res://.import/sweat2.png-87480f452233e810840c8eb0cb2e5036.s3tc.stex", "res://.import/sweat2.png-87480f452233e810840c8eb0cb2e5036.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

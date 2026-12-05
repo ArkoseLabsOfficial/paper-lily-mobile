@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/furniture_table.png-4f86bd2e8dfab6251ff1a820241021ac.stex"
+path.s3tc="res://.import/furniture_table.png-4f86bd2e8dfab6251ff1a820241021ac.s3tc.stex"
+path.etc2="res://.import/furniture_table.png-4f86bd2e8dfab6251ff1a820241021ac.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/facility/chartroom/furniture_table.png"
-dest_files=[ "res://.import/furniture_table.png-4f86bd2e8dfab6251ff1a820241021ac.stex" ]
+dest_files=[ "res://.import/furniture_table.png-4f86bd2e8dfab6251ff1a820241021ac.s3tc.stex", "res://.import/furniture_table.png-4f86bd2e8dfab6251ff1a820241021ac.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0

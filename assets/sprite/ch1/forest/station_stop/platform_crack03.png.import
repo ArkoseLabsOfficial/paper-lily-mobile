@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/platform_crack03.png-b1d8ebfc05289bdc79745caacea313ce.stex"
+path.s3tc="res://.import/platform_crack03.png-b1d8ebfc05289bdc79745caacea313ce.s3tc.stex"
+path.etc2="res://.import/platform_crack03.png-b1d8ebfc05289bdc79745caacea313ce.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprite/ch1/forest/station_stop/platform_crack03.png"
-dest_files=[ "res://.import/platform_crack03.png-b1d8ebfc05289bdc79745caacea313ce.stex" ]
+dest_files=[ "res://.import/platform_crack03.png-b1d8ebfc05289bdc79745caacea313ce.s3tc.stex", "res://.import/platform_crack03.png-b1d8ebfc05289bdc79745caacea313ce.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0
