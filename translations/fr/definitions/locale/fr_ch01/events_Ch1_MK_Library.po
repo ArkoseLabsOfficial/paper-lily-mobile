@@ -1,0 +1,153 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "The key fits!"
+msgstr "La clé rentre!"
+
+msgid "You don't know how to use it..."
+msgstr "Tu ne sais pas comment l'utiliser..."
+
+msgid "A pile of books."
+msgstr "Une pile de livres."
+
+msgid "A pile of books, taller than you."
+msgstr "Une pile de livres, plus grande que toi."
+
+msgid "A massive pile of books. If they fell on you, it would hurt."
+msgstr "Une énorme pile de livres. Si elle tombe sur toi, ça pourrait faire très mal."
+
+msgid "A pile of books, shorter than you."
+msgstr "Une pile de livres, plus petite que toi."
+
+msgid "A bookshelf housing hundreds of books."
+msgstr "Une étagère remplie de centaines de livres."
+
+msgid "One of them stands out."
+msgstr "L’un d’eux attire l'attention."
+
+msgid "Read a passage?"
+msgstr "Lire quelques pages?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "I don't think you should be testing on her anymore."
+msgstr "Je ne pense pas que tu devrais continuer à tester ça sur elle."
+
+msgid "Her powers hold potential, I wish to entertain this idea a little longer."
+msgstr "Ses pouvoirs ont du potentiel. Je voudrais explorer cette idée un peu plus longtemps."
+
+msgid "She's incapable of any sort of coherent thought."
+msgstr "Elle est incapable de toute forme de pensée cohérente."
+
+msgid "We're just wasting souls on her."
+msgstr "Nous gaspillons juste des âmes sur elle."
+
+msgid "..."
+msgstr "..."
+
+msgid "I don't know why I've decided to talk to you."
+msgstr "Je ne sais pas pourquoi j’ai décidé de te parler."
+
+msgid "Maybe it's because you look really pitiful."
+msgstr "C'est peut-être parce que tu fais vraiment pitié."
+
+msgid "You're so worthless that no matter what tests they put you through, you fail them all."
+msgstr "T’es tellement nul qu’ils peuvent te tester autant qu’ils veulent, tu rates à chaque fois."
+
+msgid "If I had just left you alone that day. You wouldn't be wasting all of our time."
+msgstr "Si je t’avais simplement laissé seul ce jour-là, tu ne serais pas en train de nous faire perdre notre temps."
+
+msgid "You wouldn't be wasting your own time here."
+msgstr "Tu ne serais pas en train de perdre ton propre temps ici."
+
+msgid "Tomorrow, Glen will discontinue your tests."
+msgstr "Demain, Glen arrêtera tes tests."
+
+msgid "You better thank me. I'm the one who told him to."
+msgstr "Tu ferais mieux de me remercier. C’est moi qui lui ai dit de le faire."
+
+msgid "I'm just sick of seeing you."
+msgstr "J’en ai juste marre de te voir."
+
+msgid "The 36th experiment has failed as well."
+msgstr "La 36eme expérience n'a pas fonctionné aussi."
+
+msgid "I'm TELLING YOU, she's practically just a used tissue."
+msgstr "Je TE DIS, qu’elle est comme un déchet."
+
+msgid "Useless, USELESS demon. WE'RE WASTING OUR TIME!"
+msgstr "C'est un démon inutile, INUTILE. ON PERD NOTRE TEMPS!"
+
+msgid "Calm down. I can't work when you're so noisy."
+msgstr "Calme-toi. Je ne peux pas travailler quand tu fais autant de bruit."
+
+msgid "Go play with your other dolls."
+msgstr "Va jouer avec tes autres poupées."
+
+msgid "Maybe I WILL."
+msgstr "Peut-être bien que JE VAIS LE FAIRE."
+
+msgid "Are you upset?"
+msgstr "Tu m'en veux?"
+
+msgid "No, of course not."
+msgstr "Non, bien sûr que non."
+
+msgid "You look like you're deep in thought."
+msgstr "On dirait que tu es dans tes pensées."
+
+msgid "You are the one who did this to her, after all."
+msgstr "C’est toi qui lui as fait ça, en plus."
+
+msgid "Glen, back off."
+msgstr "Glen, recule."
+
+msgid "Heh."
+msgstr "Eh."
+
+msgid "If I'm correct, you're getting yourself into a messy situation."
+msgstr "Je crois que, tu es en train de te mettre dans une situation compliquée."
+
+msgid "I'll be fine."
+msgstr "Ça ira."
+
+msgid "A large couch."
+msgstr "Un grand canapé."
+
+msgid "Maybe we should take a rest."
+msgstr "On devrait peut-être se reposer."
+
+msgid "You just rested."
+msgstr "Tu viens de te reposer."
+
+msgid "In the cage."
+msgstr "Dans une cage."
+
+msgid "That wasn't rest, it was uncomfortable!"
+msgstr "Ce n’était pas du repos, c’était horrible!"
+
+msgid "There's something inside the lamp."
+msgstr "Il y a quelque chose dans la lampe."
+
+msgid "Reach for it?"
+msgstr "Essayer de l'attraper?"
+
+msgid "There's a eyeball inside the lamp, but you no longer need it."
+msgstr "Il y a un globe oculaire dans la lampe, mais tu n’en as plus besoin."
+
+msgid "A reading table."
+msgstr "Une table de lecture."

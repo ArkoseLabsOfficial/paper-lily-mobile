@@ -1,0 +1,216 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "Didn't catch your name earlier."
+msgstr "Je n’ai pas entendu ton nom tout à l’heure."
+
+msgid "..."
+msgstr "..."
+
+msgid "Yeah... I see."
+msgstr "Ouais… je vois."
+
+msgid "What's up?"
+msgstr "Quoi de neuf?"
+
+msgid "What... what was that thing?"
+msgstr "Qu’est-ce que… c’était quoi ce truc?"
+
+msgid "Huh, you can talk."
+msgstr "Oh, tu peux parler."
+
+msgid "I dunno. They call it a primal demon."
+msgstr "J’en sais rien. Ils appellent ça un démon primordial"
+
+msgid "Primal?"
+msgstr "Primordial?"
+
+msgid "Well, if you consider all these lively fellows you encountered \"demons\"..."
+msgstr "Eh bien, si tu considères tous ces petits êtres que tu as croisés comme des \"démons\"…"
+
+msgid "...then that would make those shadowy ones \"primal demons\"."
+msgstr "…alors ces créatures ténébreuses seraient des \"démons primordiaux\"."
+
+msgid "(Hm...)"
+msgstr "(Mh…)"
+
+msgid "What else do you know?"
+msgstr "Qu’est-ce que tu sais d’autre?"
+
+msgid "I know lots of stuff."
+msgstr "Plein de choses."
+
+msgid "About primal demons?"
+msgstr "Sur les démons primordiaux?"
+
+msgid "Ahh, about that..."
+msgstr "Ahh, par rapport à ça…"
+
+msgid "Not much."
+msgstr "Pas grand chose."
+
+msgid "I know they'll kill whatever crosses their path."
+msgstr "Je sais qu’ils tuent tous ceux qui croisent leur chemin."
+
+msgid "Contrary to other demons, which will mostly only kill you if you're human."
+msgstr "Contrairement aux autres démons, qui ne tue principalement que les humains."
+
+msgid "Hm..."
+msgstr "Mh..."
+
+msgid "Let's wait here a bit longer."
+msgstr "Attendons encore un peu ici."
+
+msgid "It might be gone."
+msgstr "Il est peut-être parti."
+
+msgid "It's up to you when you wanna go back out."
+msgstr "C’est toi qui décide de si tu veux sortir ou non."
+
+msgid "Are you going outside?"
+msgstr "Tu veux sortir?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "I guess the coast is clear."
+msgstr "On dirait que la voie est libre."
+
+msgid "(Will I find any clues in a place like this...?)"
+msgstr "(Je vais vraiment trouver des indices sur ma \"malédiction\" dans un endroit comme ça...?)"
+
+msgid "(Maybe I should focus on getting out of here.)"
+msgstr "(Bon, dans tout les cas, je pense que je dois juste me concentrer sur comment sortir d’ici.)"
+
+msgid "(Alright.)"
+msgstr "(Ok.)"
+
+msgid "You still use a flip phone?!"
+msgstr "Tu utilises encore un téléphone de ce genre?!"
+
+msgid "Why??"
+msgstr "Pourquoi??"
+
+msgid "(It's just fun to flip it open...)"
+msgstr "(C’est juste marrant de l’ouvrir, ça fait un petit \"clic\"...)"
+
+msgid "Cool, you've got one of those doorknobs."
+msgstr "Cool, t’as chopé une de ces poignées."
+
+msgid "It's pretty fun to see where they take you."
+msgstr "C’est plutôt fun de voir où elles te mènent."
+
+msgid "Ooh, it's one of those cool rocks."
+msgstr "Ohh, c’est un de ces cailloux trop stylés, ça."
+
+msgid "Did you know they glow in the dark?"
+msgstr "Tu savais qu’ils brillent dans le noir?"
+
+msgid "Really?"
+msgstr "Sérieux?"
+
+msgid "No."
+msgstr "Non."
+
+msgid "But you totally fell for that!"
+msgstr "Mais tu t’es bien fait avoir!"
+
+msgid "A bloody bag. It smells putrid."
+msgstr "Un sac plein de sang. L'odeur est atroce."
+
+msgid "An operating table. It has faint blood stains."
+msgstr "Une table d’opération. Il y a de légères taches de sang."
+
+msgid "An operating table."
+msgstr "Une table d’opération."
+
+msgid "(What's with the strange shape of this bed...?)"
+msgstr "(C’est quoi cette forme de lit bizarre...?)"
+
+msgid "Looks like human bones."
+msgstr "On dirait des os humains."
+
+msgid "A fallen book."
+msgstr "Un livre tombé."
+
+msgid "Read a passage?"
+msgstr "Lire un passage?"
+
+msgid "\"The soul does not reside in a specific physical location."
+msgstr "\"L’âme ne réside pas dans un endroit physique précis."
+
+msgid "The torso must be dissected in its entirety in order for extraction to be successful.\""
+msgstr "Le torse doit être entièrement disséqué pour que l’extraction réussisse”"
+
+msgid "A broken container. Whatever was inside is long gone."
+msgstr "Un conteneur brisé. Ce qu’il y avait dedans a disparu depuis longtemps."
+
+msgid "A cage filled with bones."
+msgstr "Une cage remplie d’os."
+
+msgid "Medication bottles and small bones fill the countertop."
+msgstr "Des médicaments et de petits os remplissent le comptoir."
+
+msgid "There's something in the drawer."
+msgstr "Il y a quelque chose dans le tiroir."
+
+msgid "There's nothing else of use."
+msgstr "Il n’y a rien d’autre d’utile."
+
+msgid "There's a gate here, but it's locked."
+msgstr "Il y a une porte ici, mais elle est verrouillée."
+
+msgid "Strange goop surrounds the well. It looks like it could come alive."
+msgstr "Une substance étrange entoure le puits. On dirait qu’elle pourrait prendre vie."
+
+msgid "...Indeed, the expected outcome of a light switch."
+msgstr "…En effet, le résultat attendu d’un interrupteur."
+
+msgid "The lights aren't working right now."
+msgstr "Les lumières ne fonctionnent pas en ce moment."
+
+msgid "Let's not do that."
+msgstr "J'n'ai pas envie de refaire ça."
+
+msgid "A closet for medical supplies."
+msgstr "Une armoire à pharmacie."
+
+msgid "It's empty, save for some dirty rags."
+msgstr "Elle est vide, Il n'y a que quelques chiffons sales."
+
+msgid "(It smells...really bad.)"
+msgstr "(Ça sent… vraiment mauvais.)"
+
+msgid "An incubator of some sort. It's warm to the touch."
+msgstr "Un incubateur, je crois... Il est chaud."
+
+msgid "An incubator of some sort. It's broken and nothing's left inside."
+msgstr "Un incubateur cassé, il n’y a plus rien à l’intérieur."
+
+msgid "A well."
+msgstr "Un puits."
+
+msgid "There's probably nothing else of use in there."
+msgstr "Il n’y a probablement rien d’autre d’utile là-dedans."
+
+msgid "Rotate the lever?"
+msgstr "Tourner le levier?"
+
+msgid "A whiteboard that has been mostly erased. Only a few sticky notes with strange symbols remain."
+msgstr "Un tableau blanc qui a été effacé à moitié. Il reste des post-it avec des symboles étranges."
+
+msgid "Don't go out, it's still there."
+msgstr "Ne sors pas, il est toujours là."

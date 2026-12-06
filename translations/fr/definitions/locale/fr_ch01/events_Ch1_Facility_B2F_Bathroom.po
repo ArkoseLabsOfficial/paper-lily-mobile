@@ -1,0 +1,378 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "(Huh... A bathroom?)"
+msgstr "(Hein... Des toilettes?)"
+
+msgid "Um... excuse me."
+msgstr "Mhh... excuse moi."
+
+msgid "Could you wait outside?"
+msgstr "Tu pourrais attendre dehors?"
+
+msgid "Wha-? Oh. Of course."
+msgstr "Qu-? Ah. Oui, bien sûr."
+
+msgid "I- ...I guess I'll stay out there."
+msgstr "Je- ...vais rester ici."
+
+msgid "Scream if you need me."
+msgstr "Crie si tu as besoin de moi."
+
+msgid "...I won't."
+msgstr "...Pas la peine."
+
+msgid "(Now I get to have some time away from that guy.)"
+msgstr "(Maintenant, j'ai un peu de temps loin de ce gars.)"
+
+msgid "(Is it really safe to have him around?)"
+msgstr "(C'est vraiment sûr d'être avec lui?)"
+
+msgid "(A bathroom?)"
+msgstr "(Des toilettes?)"
+
+msgid "(I hope that guy won't find me here.)"
+msgstr "(J'espère que ce gars ne me trouvera pas ici.)"
+
+msgid "(I don't really trust him... Hopefully he's not searching for me...)"
+msgstr "(Je ne lui fais vraiment pas confiance… J'espère qu'il ne me cherche pas...)"
+
+msgid "(Hiro would tell me to have a bit of faith in others, but...)"
+msgstr "(Hiro m'a dit d'avoir un peu plus au confiance aux autres mais...)"
+
+msgid "..."
+msgstr "..."
+
+msgid "(I wonder if I could ask Hiro.)"
+msgstr "(Je me demande si je peux parler à Hiro.)"
+
+msgid "(Is it even possible to call from here?)"
+msgstr "(Il y a du réseau ici?)"
+
+msgid "(I still have no signal... but... that didn't matter last time.)"
+msgstr "(Il n'y en a pas... mais… la dernière fois c'était inutile.)"
+
+msgid "Oh... I'm out of battery."
+msgstr "Oh... J'ai presque plus de batterie."
+
+msgid "That's not good... I suppose using it as a flashlight killed it."
+msgstr "Plus de batterie...Tout ça parce que je l'ai utilisé comme lampe torche."
+
+msgid "...Oh well."
+msgstr "...Bon."
+
+msgid "I'll give it a try."
+msgstr "Je vais essayer quand même."
+
+msgid "Lace!"
+msgstr "Lace!"
+
+msgid "Oh good..."
+msgstr "Oh..."
+
+msgid "Thank goodness I can reach you, Hiro..."
+msgstr "Mon dieu merci j'arrive à te joindre, Hiro..."
+
+msgid "Are you alright!?"
+msgstr "Ça va!?"
+
+msgid "What happened!?"
+msgstr "Il s'est passé quoi?"
+
+msgid "Are you safe!?"
+msgstr "Tu vas bien!?"
+
+msgid "Yes, I'm okay."
+msgstr "Oui, ça va."
+
+msgid "(Though I did fall down the stairs and wake up in some sort of dungeon...)"
+msgstr "(Sauf que je suis tombée d'un escalier et que j'ai atterri dans une sorte de prison...)"
+
+msgid "(and there's a strange guy following me everywhere...)"
+msgstr "(et qu'un gars bizarre me suit partout...)"
+
+msgid "(...and there was a strange guy following me everywhere...)"
+msgstr "(...et qu'un gars bizarre me suivait partout...)"
+
+msgid "(...and Rune said there's no way out.)"
+msgstr "(...et Rune m'a dit que je ne pourrais pas sortir d'ici.)"
+
+msgid "Everything is okay, don't worry."
+msgstr "Tout va bien, t'inquiète."
+
+msgid "Thank god."
+msgstr "Dieu merci."
+
+msgid "Is everything alright? Why are you whispering?"
+msgstr "Et ça va là où tu es? Pourquoi tu chuchotes?"
+
+msgid "Because there's someone right outside, and..."
+msgstr "Parce qu’il y a quelqu’un juste derrière la porte, et..."
+
+msgid "Because someone might be looking for me."
+msgstr "Parce que je pense que quelqu'un me cherche."
+
+msgid "An enemy!?"
+msgstr "Un ennemi!?"
+
+msgid "No, well... he says he's not."
+msgstr "Non, bah... il me dit que non."
+
+msgid "And now he's following me around."
+msgstr "Et maintenant il me suit partout."
+
+msgid "You made a friend!?"
+msgstr "Tu t'es fait un ami!?"
+
+msgid "No."
+msgstr "Non."
+
+msgid "I don't really trust him."
+msgstr "Je ne lui fais pas confiance."
+
+msgid "But maybe it's better to have company! He might be willing to tag along and help!"
+msgstr "Mais avoir un peu de compagnie, ce n'est peut-être pas une si mauvaise chose! Il pourrait t'accompagner et t'aider!"
+
+msgid "But... that's why it's strange."
+msgstr "Mais… c'est pour ça que c'est bizarre."
+
+msgid "Why is he willing to tag along?"
+msgstr "Pourquoi il voudrait m'accompagner?"
+
+msgid "...You know how people act around me, Hiro..."
+msgstr "...Tu sais comment sont les gens avec moi, Hiro..."
+
+msgid "And he's just acting...like nothing is wrong with me."
+msgstr "Et il agit comme si... il n'y avait aucun problème avec moi."
+
+msgid "Hmmm..."
+msgstr "Hmmm..."
+
+msgid "You sound conflicted."
+msgstr "Tu n'as pas l'air sûre de toi."
+
+msgid "Well... I don't really care, I just..."
+msgstr "Moi... je m'en fiche, c'est juste..."
+
+msgid "He's just shady."
+msgstr "Bah qu'il est… un peu bizarre?..."
+
+msgid "Well, tell you what. It's your choice."
+msgstr "Écoute, tu fais ce que tu veux."
+
+msgid "You can have him tag along and see how it plays out..."
+msgstr "Tu peux le faire venir avec toi et voir ce que ça donne..."
+
+msgid "...or you can ditch him."
+msgstr "... ou tu peux t'en débarasser."
+
+msgid "No, well... he said he's not."
+msgstr "Non, enfin... il a dit qu’il ne l’était pas."
+
+msgid "But... it doesn't matter. I already got rid of him."
+msgstr "Dans tout les cas... Je me suis déjà débarassée de lui."
+
+msgid "Well, I can't condone murder but..."
+msgstr "J'accepte pas le meurtre, hein! Mais…"
+
+msgid "No! Not like that! Hiro!"
+msgstr "Non! Pas comme ça! Hiro!"
+
+msgid "He's still somewhere around... I just slipped away for a bit."
+msgstr "Il est toujours dans les parages… Je me suis juste éclipsée un moment."
+
+msgid "Well, tell you what."
+msgstr "Bon, tu sais quoi."
+
+msgid "Next time he finds you, you could try locking him up somewhere."
+msgstr "La prochaine fois qu'il te trouve, tu peux essayer de l’enfermer quelque part."
+
+msgid "Huh... it's not like you to suggest something like that."
+msgstr "Euh... je pensais pas que tu allais me dire quelque chose comme ça."
+
+msgid "Well, I personally think you should have a bit of faith in him! But it's up to you."
+msgstr "Bah, perso je pense que tu devrais essayer d'avoir un peu confiance en lui! Mais c'est toi qui décide."
+
+msgid "Well, I personally think you could go back and apologize."
+msgstr "Je pense même que tu devrais y retourner et t'excuser."
+
+msgid "Nothing wrong with making a friend, right? Still, it's up to you."
+msgstr "Se faire des amis c'est normal, non? Mais c'est toujours toi qui décide."
+
+msgid "(Yeah... that's more like it.)"
+msgstr "(Ouais... je pensais bien qu'il dirait ça.)"
+
+msgid "I should go."
+msgstr "Je pense que je devrais partir."
+
+msgid "Be careful, Lace."
+msgstr "Fais attention, Lace."
+
+msgid "Get back home safely."
+msgstr "Rentre à la maison sans égratignures."
+
+msgid "Yeah."
+msgstr "Ouip."
+
+msgid "I can't believe I'm entertaining this idea."
+msgstr "J'arrive même pas à croire que j'accepte cette idée."
+
+msgid "This is the stupidest thing I've ever done."
+msgstr "C'est la chose la plus stupide que je n'ai jamais faite."
+
+msgid "Just a few more trips!"
+msgstr "Encore quelques allers-retours!"
+
+msgid "This'll work, you'll see."
+msgstr "Ça va fonctionner, tu verras."
+
+msgid "There's no way."
+msgstr "Pas moyen."
+
+msgid "At least this is a good workout."
+msgstr "Au moins, ça te fait faire du sport."
+
+msgid "(I'm not fit enough for this...)"
+msgstr "(Je ne suis pas assez en forme pour ça...)"
+
+msgid "Sigh... What makes you think the drain isn't connected to the water we're removing..."
+msgstr "Pff… Tu ne crois pas que la canalisation est reliée à l’eau qu’on enlève..."
+
+msgid "Hm... I don't know."
+msgstr "Mh.. je sais pas."
+
+msgid "Well, too late to consider that now."
+msgstr "C'est trop tard pour y penser maintenant."
+
+msgid "(What possessed me to agree to this?)"
+msgstr "(Comment j'ai pu accepter si facilement?)"
+
+msgid "We're really bonding over this, don't you think?"
+msgstr "Tu trouves pas qu’on se rapproche, là?"
+
+msgid "....."
+msgstr "....."
+
+msgid "One Eternity Later..."
+msgstr "Une Éternité Plus Tard..."
+
+msgid "You actually did it."
+msgstr "Tu l'as fais!..."
+
+msgid "Congratulations!"
+msgstr "Trop forte!"
+
+msgid "This is nothing. Just wait until you hear my other ideas."
+msgstr "C’est rien, attends de voir mes autres idées."
+
+msgid "I very much look forward to it!"
+msgstr "J’ai vraiment hâte d’entendre ça!"
+
+msgid "Will she be okay?"
+msgstr "Tu crois qu’elle va bien?"
+
+msgid "She'll be fine."
+msgstr "Mais oui."
+
+msgid "See? She's still breathing."
+msgstr "Regarde? Elle respire toujours."
+
+msgid "Um... will you be okay?"
+msgstr "Mh… tu vas t’en sortir?"
+
+msgid "Nice! You're sturdy, aren't you?"
+msgstr "Cool! T’es solide, pas vrai ?"
+
+msgid "You ready to go?"
+msgstr "T'es prête à partir?"
+
+msgid "A mop. It looks like it's never been used."
+msgstr "Une serpillère. On dirait qu’elle n’a jamais été utilisé."
+
+msgid "Everything here has been gathering dust for a really long time."
+msgstr "Tout ici semble couvert de poussière depuis très longtemps."
+
+msgid "There's something on this shelf."
+msgstr "Il y a quelque chose sur cette étagère."
+
+msgid "There's nothing else of use."
+msgstr "Rien d’autre d’utile."
+
+msgid "A rusted sink."
+msgstr "Un évier rouillé."
+
+msgid "A bathroom stall. It's occupied."
+msgstr "Des toilettes. Elles sont occupées."
+
+msgid "Try to open it anyways?"
+msgstr "Essayer de l'ouvrir quand même?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "Something shiny can be seen at the bottom of the toilet bowl."
+msgstr "Il y a un objet brillant au fond de la cuvette."
+
+msgid "Fish it out?"
+msgstr "Le prendre?"
+
+msgid "A small hand towel."
+msgstr "Une petite serviette."
+
+msgid "That took a million years."
+msgstr "Ça a pris un temps fou."
+
+msgid "Were you talking to someone in there?"
+msgstr "Tu parlais à quelqu'un?"
+
+msgid "(Did he overhear anything...?)"
+msgstr "(Il a entendu quelque chose...?)"
+
+msgid "It kinda sounded like it."
+msgstr "Ah, pourtant je croyais que c'était le cas."
+
+msgid "I wasn't."
+msgstr "Non."
+
+msgid "Oh."
+msgstr "Oh."
+
+msgid "It's cool, I talk to myself sometimes too."
+msgstr "C'est cool, Moi aussi je me parle tout seul parfois."
+
+msgid "Like having a little narrator, right?"
+msgstr "Comme si j'étais le narrateur de ma propre histoire, tu vois?"
+
+msgid "Find anything cool?"
+msgstr "Tu as trouvé quelque chose?"
+
+msgid "Nope."
+msgstr "Nan."
+
+msgid "...Where did you get that?"
+msgstr "...Comment tu as réussi à avoir ça?"
+
+msgid "The lollipop? I had 'em with me."
+msgstr "Cette sucette? Je l'avais déjà avec moi."
+
+msgid "Want some?"
+msgstr "Tu en veux?"
+
+msgid "I don't accept candy from strangers."
+msgstr "J'accepte pas les bonbons des inconnus."
+
+msgid "(Sai joined your party.)"
+msgstr "(Sai a rejoint l'équipe.)"

@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "Um... okay..."
+msgstr "Mhh... ok..."
+
+msgid "A realistic sculpture of a man with a candle for a head."
+msgstr "Une sculpture réaliste d’un homme avec une tête de bougie."
+
+msgid "(What should I do?)"
+msgstr "(Que devrais-je faire?)"
+
+msgid "Touch it"
+msgstr "La toucher"
+
+msgid "Take the candle"
+msgstr "Prendre la bougie"
+
+msgid "Blow out the candle"
+msgstr "Souffler dessus"
+
+msgid "Do nothing"
+msgstr "Ne rien faire"
+
+msgid "The statue feels like stone, just as you would expect."
+msgstr "La statue donne vraiment l’impression d’être en pierre."
+
+msgid "Are you sure?"
+msgstr "Tu es sûre?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "Leftovers of what was once a sculpture."
+msgstr "Les restes de ce qui fut une sculpture."
+
+msgid "The candle man is gone."
+msgstr "L’homme-bougie n’est plus là."
+
+msgid "It's hard to tell what it says from this side."
+msgstr "C'est difficile de lire ce qui est écrit de ce côté."
+
+msgid "It reads: \"Exhibit closed indefinitely. If you have complaints, please direct them back to where they came from.\""
+msgstr "Il est écrit : « Exposition fermée jusqu'à nouvel ordre. Si vous avez des plaintes, veuillez les retourner d’où elles viennent. »"
+
+msgid "The sculpture is either broken or unfinished. You can't really tell."
+msgstr "La sculpture est peut-être cassée ou inachevée? Difficile à dire."
+
+msgid "A tall vase."
+msgstr "Un grand vase."
+
+msgid "Reach inside?"
+msgstr "Y plonger ta main?"
+
+msgid "..."
+msgstr "..."
+
+msgid "...tired..."
+msgstr "...fatigué..."
+
+msgid "...so....tired...."
+msgstr "...si fatigué...."

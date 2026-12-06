@@ -1,0 +1,336 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "Hm...? Not working...?"
+msgstr "Mh...? Ça ne fonctionne pas...?"
+
+msgid "Those two thingies look burnt."
+msgstr "Ces deux machins ont l’air cramés."
+
+msgid "Ah, there's two blown fuses. No wonder."
+msgstr "Ah, deux fusibles grillés. Pas étonnant."
+
+msgid "Let's throw this damaged fuse away."
+msgstr "Jetons ce fusible, non?..."
+
+msgid "Why? Just use it as a zero or something."
+msgstr "Pourquoi? Utilise le comme un zéro ou je sais pas."
+
+msgid "No... that's really not how fuses work."
+msgstr "Non... ça ne marche pas comme ça les fusibles."
+
+msgid "A broken fuse won't complete the circuit."
+msgstr "Un fusible cassé ne va pas finir le circuit."
+
+msgid "I see... so it's zero if you remove it?"
+msgstr "Mhh... donc c’est un zéro si tu l’enlèves?"
+
+msgid "No... that's just... it also won't complete the circuit. You can't make a zero."
+msgstr "Non... c’est juste que... ça ne va pas fonctionner non plus. Tu ne peux pas faire un zéro."
+
+msgid "Just... leave this to me, okay?"
+msgstr "Laisse moi essayer, okay?"
+
+msgid "Roger!"
+msgstr "Compris!"
+
+msgid "You hear something unlocking in the distance."
+msgstr "Tu entends quelque chose au loin."
+
+msgid "What? I didn't hear anything."
+msgstr "Quoi? Je n'ai rien entendu."
+
+msgid "...You're breaking my immersion."
+msgstr "...Tu brises mon immersion."
+
+msgid "What in the world was that?"
+msgstr "C’était quoi ce truc?"
+
+msgid "Can't say I didn't warn you."
+msgstr "Tu ne peux pas dire que je ne t’avais pas prévenu."
+
+msgid "Wait."
+msgstr "Attends."
+
+msgid "...?"
+msgstr "...?"
+
+msgid "Taking that one out might be a really bad idea."
+msgstr "Je pense que le retirer n'est vraiment pas une bonne idée."
+
+msgid "I saw some doors like that before. I don't think we wanna open them."
+msgstr "J’ai déjà vu des portes comme ça. Je ne pense pas qu'il faudrait les ouvrir."
+
+msgid "I see..."
+msgstr "Je vois..."
+
+msgid "(Maybe there's a better way?)"
+msgstr "(Il y a peut-être un autre moyen?)"
+
+msgid "Do you think the elevator works now?"
+msgstr "Tu crois que l’ascenseur fonctionne maintenant?"
+
+msgid "Ah, that's satisfying."
+msgstr "C'est satisfaisant..."
+
+msgid "Good job!"
+msgstr "Bien joué!"
+
+msgid "That sounded pretty big."
+msgstr "Ça avait l’air plutôt facile."
+
+msgid "Let's check the water level."
+msgstr "Voyons le niveau de l’eau."
+
+msgid "There's already a handle there."
+msgstr "Il y a déjà une poignée ici."
+
+msgid "You try to fit the handle in the slot..."
+msgstr "Tu essaies d’insérer la poignée…"
+
+msgid "But it doesn't fit."
+msgstr "Mais elle ne rentre pas."
+
+msgid "The lights... ah... not nice."
+msgstr "Les lumières… ah… pas terrible."
+
+msgid "Why doesn't this work?"
+msgstr "Pourquoi ça ne marche pas?"
+
+msgid "We probably need to fill all four slots."
+msgstr "On doit sûrement remplir les quatre emplacements."
+
+msgid "Otherwise the thing inside won't make contact."
+msgstr "Sinon, le mécanisme fonctionnerait pas avec le mauvais contact."
+
+msgid "Right, contact."
+msgstr "D'accord, un mauvais contact."
+
+msgid "You place the handle in the slot."
+msgstr "Tu places la poignée dans l’emplacement."
+
+msgid "The handle fits!"
+msgstr "La poignée rentre!"
+
+msgid "Of course, a diamond is just a rotated square."
+msgstr "Bah oui, un losange c'est juste un carré tourné."
+
+msgid "Yep."
+msgstr "Yep."
+
+msgid "What are you doing? Those shapes don't match."
+msgstr "Qu’est-ce que tu fais? Ça va pas fonctionner."
+
+msgid "...Huh."
+msgstr "…Euh."
+
+msgid "Are you switching them around...?"
+msgstr "Tu es en train de les changer…?"
+
+msgid "I'm just trying things."
+msgstr "J’essaie juste des trucs."
+
+msgid "A heavy barrel. It can't be moved."
+msgstr "Un tonneau lourd. Impossible de le déplacer."
+
+msgid "There's a valve handle and a key on the barrel."
+msgstr "Il y a une poignée de vanne et une clé sur le tonneau."
+
+msgid "Take ${item:ch1.facility_handle_square} and ${item:ch1.facility_key_archives}?"
+msgstr "Prendre ${item:ch1.facility_handle_square} et ${item:ch1.facility_key_archives}?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "Some sort of machine."
+msgstr "Une sorte de machine."
+
+msgid "It's whirring loudly."
+msgstr "Ça fait un de ces bourdonnements!..."
+
+msgid "Some large lockers. You could probably fit inside."
+msgstr "De grands casiers. Tu pourrais même te mettre dedans."
+
+msgid "There's something in here..."
+msgstr "Il y a quelque chose ici..."
+
+msgid "There's nothing else of use."
+msgstr "Rien d’autre d’utile."
+
+msgid "A large machine attached to some pipes."
+msgstr "Une grande machine reliée à des tuyaux."
+
+msgid "There's a note here:"
+msgstr "Il y a une note:"
+
+msgid "\"In Case of Emergency - Drain and Flood System"
+msgstr "\"En Cas d’Urgence – Système de Vidange et d’Inondation"
+
+msgid "In order for the draining system to work, the correct fuse must first be in place."
+msgstr "Pour que le système de vidange fonctionne, le bon fusible doit d’abord être en place."
+
+msgid "Rotate all 4 valve handles, this will activate the flood."
+msgstr "Tournez les 4 poignées de vanne, ça lancera l’inondation."
+
+msgid "It is irreversible, so don't do this without notifying the-\""
+msgstr "C’est irréversible, donc ne faites pas ça sans en informer le–\""
+
+msgid "...The rest of the note is torn off."
+msgstr "...Le reste de la note est déchiré."
+
+msgid "Looks like an electrical panel."
+msgstr "On dirait un panneau électrique."
+
+msgid "Take a closer look?"
+msgstr "Regarder de plus près?"
+
+msgid "A slot to place a valve wheel. The indentation has a square shape."
+msgstr "Une fente pour poignée en carré."
+
+msgid "Turn it?"
+msgstr "La tourner?"
+
+msgid "Turn the wheel"
+msgstr "Tourner la poignée"
+
+msgid "Remove the wheel"
+msgstr "Retirer la poignée"
+
+msgid "Do nothing"
+msgstr "Ne rien faire"
+
+msgid "The wheel won't turn."
+msgstr "La poignée ne tourne pas."
+
+msgid "It won't turn anymore."
+msgstr "Elle ne tourne plus."
+
+msgid "A slot to place a valve wheel. The indentation has a pentagon shape."
+msgstr "Une fente pour poignée en pentagone."
+
+msgid "A slot to place a valve wheel. The indentation has a star shape."
+msgstr "Une fente pour poignée en étoile."
+
+msgid "A slot to place a valve wheel. The indentation has a diamond shape."
+msgstr "Une fente pour poignée en diamant."
+
+msgid "Looks like the large gate we saw earlier..."
+msgstr "On dirait la grande porte qu’on a vue tout à l’heure…"
+
+msgid "Doors?"
+msgstr "Des portes?"
+
+msgid "This is probably an elevator."
+msgstr "C’est sûrement un ascenseur."
+
+msgid "Lights."
+msgstr "Des lumières."
+
+msgid "Water?"
+msgstr "De l’eau?"
+
+msgid "An empty slot where a fuse may fit."
+msgstr "Un emplacement vide, on peut y mettre un fusible."
+
+msgid "(Looks like I have to rearrange the fuses to match the display.)"
+msgstr "(On dirait que je dois réorganiser les fusibles pour que ça corresponde à ce qui est affiché.)"
+
+msgid "An empty fuse slot."
+msgstr "Un emplacement vide pour un fusible."
+
+msgid "Place a fuse?"
+msgstr "Mettre un fusible?"
+
+msgid "Place fuse no.5"
+msgstr "Placer le fusible n°5"
+
+msgid "Place fuse no.10"
+msgstr "Placer le fusible n°10"
+
+msgid "Place fuse no.15"
+msgstr "Placer le fusible n°15"
+
+msgid "Place fuse no.20"
+msgstr "Placer le fusible n°20"
+
+msgid "Place fuse no.25"
+msgstr "Placer le fusible n°25"
+
+msgid "Place fuse no.40"
+msgstr "Placer le fusible n°40"
+
+msgid "Do not"
+msgstr "Ne rien faire"
+
+msgid "It's a spider!"
+msgstr "Il y a une araignée!"
+
+msgid "I see that."
+msgstr "Oui j'ai vu."
+
+msgid "Are you scared of spiders?"
+msgstr "Tu as peur des araignées?"
+
+msgid "Not really."
+msgstr "Pas vraiment."
+
+msgid "So, what, if you see a spider in your house you just LEAVE it there?!"
+msgstr "Donc si tu vois une araignée chez toi, tu la LAISSES tranquille?!"
+
+msgid "That's crazy."
+msgstr "C'est fou."
+
+msgid "What else should I be doing?"
+msgstr "Je dois faire quelque chose en particulier?"
+
+msgid "I don't know, most people kill it with a shoe or something."
+msgstr "Bah j'sais pas, la plupart des gens l’écrasent avec une chaussure ou un truc du genre."
+
+msgid "Why?"
+msgstr "Pourquoi?"
+
+msgid "I dunno, they crawl and stuff. They're creepy."
+msgstr "Je sais pas, elles rampent partout tout. C’est flippant."
+
+msgid "Why should it die for something that isn't its fault?"
+msgstr "Pourquoi elle devrait mourir alors qu'elle n'a rien fait?"
+
+msgid "..."
+msgstr "..."
+
+msgid "That's fair."
+msgstr "C’est pas faux."
+
+msgid "Just so you know, I don't kill spiders."
+msgstr "Si tu veux savoir, moi, je tue pas les araignées."
+
+msgid "I see."
+msgstr "D'accord."
+
+msgid "I used to, but now I just put them outside."
+msgstr "Avant oui, mais maintenant je les mets dehors."
+
+msgid "Great."
+msgstr "Tant mieux."
+
+msgid "A spider hangs from here."
+msgstr "Une araignée pendouille ici."
+
+msgid "A spider sits here."
+msgstr "Une araignée posée."
+
+msgid "Take out the fuse?"
+msgstr "Retirer le fusible?"

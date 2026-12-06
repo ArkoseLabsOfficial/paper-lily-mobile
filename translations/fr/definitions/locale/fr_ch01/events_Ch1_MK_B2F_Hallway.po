@@ -1,0 +1,108 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "The key fits!"
+msgstr "La clé rentre!"
+
+msgid "You don't know how to use it..."
+msgstr "Tu ne sais pas comment l'utiliser..."
+
+msgid "A portrait of a person with a brain for a head."
+msgstr "Un portrait d’une personne avec un cerveau à la place de sa tête."
+
+msgid "A portrait of a scary-looking person."
+msgstr "Un portrait d’une personne effrayante."
+
+msgid "..."
+msgstr "..."
+
+msgid "A portrait of a person with a gaping mouth."
+msgstr "Un portrait d’une personne avec une bouche béante."
+
+msgid "...I don't like this one."
+msgstr "...Je n'aime pas celui-là."
+
+msgid "His head looks like a spoon."
+msgstr "Sa tête ressemble à une cuillère."
+
+msgid "A portrait of a pretty-looking lady."
+msgstr "Un portrait d’une jolie dame."
+
+msgid "She looks like she's made of porcelain."
+msgstr "On dirait qu’elle est faite en porcelaine."
+
+msgid "A portrait of a person with an animal skull for a head."
+msgstr "Un portrait d’une personne avec un crâne d’animal à la place de sa tête."
+
+msgid "A portrait of a person with many eyes."
+msgstr "Un portrait d’une personne ayant beaucoup de yeux."
+
+msgid "Various strange portraits adorn the walls."
+msgstr "Divers portraits étranges décorent les murs."
+
+msgid "A portrait of a girl with horns growing out of her face."
+msgstr "Un portrait d’une fille avec des cornes qui lui poussent du visage."
+
+msgid "A portrait of a grandma."
+msgstr "Un portrait d’une grand-mère."
+
+msgid "She looks nice... Maybe."
+msgstr "Elle a l'air gentille… Enfin, je crois."
+
+msgid "A portrait of a person with knifes floating above their head."
+msgstr "Un portrait d’une personne avec des couteaux qui flottent au-dessus de sa tête."
+
+msgid "A portrait of a person with a heart for a head."
+msgstr "Un portrait d’une personne avec un cœur à la place de sa tête."
+
+msgid "A portrait of a person with a crow for a head."
+msgstr "Un portrait d’une personne avec une tête de corbeau."
+
+msgid "It looks nothing like those cute crows I've been seeing around."
+msgstr "Ça ne ressemble pas du tout aux petits corbeaux mignons que j’ai vu."
+
+msgid "A portrait of a happy-looking girl."
+msgstr "Un portrait d'une fille qui a l'air heureuse."
+
+msgid "A portrait of a person with a goat for a head."
+msgstr "Un portrait d’une personne avec une tête de chèvre."
+
+msgid "Creepy portraits adorn the walls."
+msgstr "Des portraits flippants décorent les murs."
+
+msgid "A painting that's mostly just red."
+msgstr "Une peinture peinte entièrement en rouge."
+
+msgid "Touch it?"
+msgstr "La toucher?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "A bunch of red powder sticks to your finger."
+msgstr "Un tas de poudre rouge est collé à ton doigt."
+
+msgid "It should be easy to scrap off and collect more, as long as you have something to carry it with."
+msgstr "Ça devrait être facile à gratter pour en récupérer plus, si tu aurais quelque chose pour le transporter.."
+
+msgid "(You wipe it off.)"
+msgstr "(Tu l’essuies.)"
+
+msgid "A painting that's mostly just yellow."
+msgstr "Une peinture peinte entièrement jaune."
+
+msgid "A bunch of yellow powder sticks to your finger."
+msgstr "Un tas de poudre jaune est collé à ton doigt."

@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "Try Again?"
+msgstr "Réessayer?"
+
+msgid "Retry"
+msgstr "Recommencer"
+
+msgid "Skip"
+msgstr "Passer"
+
+msgid "Give Up"
+msgstr "Abandonner"
+
+msgid "The way back has turned into a wall."
+msgstr "Le chemin du retour s’est transformé en mur."
+
+msgid "*huff* *puff*"
+msgstr "*pfff* *pfff*"
+
+msgid "We barely got away..."
+msgstr "On l’a échappé belle…"
+
+msgid "Remind me not to mess with creepy paintings in the future."
+msgstr "Rappelle-moi de ne plus m’approcher de tableaux de ce genre à l’avenir."
+
+msgid "I barely got away..."
+msgstr "Je l'ai échappé belle..."
+
+msgid "I need to be more careful with the things I touch..."
+msgstr "Je dois faire attention à ce que je touche."

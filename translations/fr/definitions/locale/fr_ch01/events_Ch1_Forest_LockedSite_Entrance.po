@@ -1,0 +1,93 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "There's no reason to do that."
+msgstr "Il n’y a aucune raison de faire ça."
+
+msgid "(Why damage the fence when I can just cut the chain that locks the gate...?)"
+msgstr "(Pourquoi casser la clôture alors que je peux simplement couper la chaîne qui verrouille le portail...?)"
+
+msgid "It's a little too late for that."
+msgstr "C’est un peu tard pour ça."
+
+msgid "I don't have all 3 keys yet..."
+msgstr "Je n’ai pas encore les 3 clés…"
+
+msgid "A gate locked with 3 padlocks."
+msgstr "Une grille verrouillée avec trois cadenas."
+
+msgid "The warning sign reads:"
+msgstr "Le panneau d’avertissement indique:"
+
+msgid "\"NO TRESPASSING. RISK OF SERIOUS INJURY OR DEATH\"."
+msgstr "\"INTERDIT D’ENTRER. RISQUE DE BLESSURE GRAVE OU DE MORT\"."
+
+msgid "A fence blocks your path."
+msgstr "Une clôture bloque ton chemin."
+
+msgid "I could've probably climbed over it... if not for those spikes."
+msgstr "J’aurais peut-être pu l’escalader… s’il n’y avait pas ces pointes."
+
+msgid "A lamppost."
+msgstr "Un lampadaire."
+
+msgid "I'm not confident in my ability to climb this and jump to the other side."
+msgstr "Je ne suis pas sûre de pouvoir grimper là-dessus et sauter de l’autre côté."
+
+msgid "The note reads:"
+msgstr "La note dit:"
+
+msgid "\"Due to the recent primal incident, we ask residents stupid enough to go inside to close the gate behind you.\""
+msgstr "\"En raison de l’incident récent, nous demandons aux résidents assez stupides qui rentrent dans la zone verrouillée de refermer le portail derrière eux.\""
+
+msgid "As expected, the back of the note is blank."
+msgstr "Comme prévu, l’arrière de la note est vide."
+
+msgid "A statue that looks out of place."
+msgstr "Une statue qui semble déplacée."
+
+msgid "A torn piece of paper seems to be stuck underneath. Take it?"
+msgstr "Un bout de papier déchiré semble coincé dessous. Le prendre?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "This path looks really dark and dangerous..."
+msgstr "Ce chemin a l’air vraiment sombre et dangereux…"
+
+msgid "I went through the trouble of opening that gate but..."
+msgstr "J’ai fait tout ce chemin pour ouvrir ce portail mais…"
+
+msgid "I don't think there's a reason to go in there."
+msgstr "Je ne pense pas avoir de raison d’y aller."
+
+msgid "I don't have any other sources of light..."
+msgstr "Je n’ai aucune autre source de lumière…"
+
+msgid "Should I just use my phone's flashlight? It may be too bright..."
+msgstr "Est-ce que je devrais simplement utiliser la lampe torche de mon téléphone? C’est peut-être trop lumineux…"
+
+msgid "I might not be able to come back after I go through here..."
+msgstr "Je pourrais ne plus pouvoir revenir ici, si je passe le portail..."
+
+msgid "Continue down this path?"
+msgstr "Continuer sur ce chemin?"
+
+msgid "I don't think I can help Kozmo by going this way..."
+msgstr "Je ne pense pas pouvoir aider Kozmo en passant par là..."
+
+msgid "Go in anyway?"
+msgstr "Y aller quand même?"

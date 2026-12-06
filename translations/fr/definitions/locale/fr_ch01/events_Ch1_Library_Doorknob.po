@@ -1,0 +1,66 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "Dozens of books are neatly organized on the shelves."
+msgstr "Des dizaines de livres sont soigneusement rangés sur les étagères."
+
+msgid "An untitled book stands out. Read a passage?"
+msgstr "Un livre sans titre important. Lire quelques pages?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "Variations of rituals ______carefully documented ______ recipient."
+msgstr "Des variantes de rituels ______soigneusement documentées ______ destinataire."
+
+msgid "Any human that enters ______ by way of a ritual is carefully tracked."
+msgstr "Tout humain qui entre ______ par le biais d’un rituel est soigneusement suivi."
+
+msgid "No accounts of humans infiltrating by their own means exist, _________ easily detected."
+msgstr "Aucun témoignage d’humains s’infiltrant par leurs propres moyens n’existe, _____ facilement détectable."
+
+msgid "Average recorded survival time of humans following ritual rules: 15 minutes."
+msgstr "Temps moyen de survie enregistré des humains suivant les règles du rituel: 15 minutes."
+
+msgid "Average survival time ________ breaching ritual rules: 140 minutes."
+msgstr "Temps moyen de survie ________ en enfreignant les règles du rituel: 140 minutes."
+
+msgid "Average rate of adherence to the ritual rules: 98.31%"
+msgstr "Taux moyen de respect des règles du rituel: 98,31 %"
+
+msgid "Demons can pick up on a human's soul from at least five meters away."
+msgstr "Les démons peuvent détecter l’âme d’un humain à au moins cinq mètres."
+
+msgid "Exceptions exist ___________ as well as the elderly or the sick; they are less perceivable and less satiating."
+msgstr "Des exceptions existent ___________ainsi que les personnes âgées ou malades sont moins perceptibles et moins rassasiantes."
+
+msgid "Due to these factors, their value is considered to be negligible."
+msgstr "En raison de ces facteurs, leur valeur est considérée comme négligeable."
+
+msgid "Demons won't hesitate to kill and consume ______"
+msgstr "Les démons n’hésiteront pas à tuer et consommer ______"
+
+msgid "_____'s regulations don't allow free consumption of souls ________ must be reported."
+msgstr "Les règlements de _____ n’autorisent pas la consommation libre d'âmes ________ doivent être signalés."
+
+msgid "Any demand ________ through the appropriate channels."
+msgstr "Toute demande ________ par les canaux appropriés."
+
+msgid "White grass is growing on the floor. It's soft to the touch."
+msgstr "De l’herbe blanche pousse sur le sol. Elle est douce au toucher."
+
+msgid "You can spot some faint shapes in the window."
+msgstr "On peut distinguer quelques formes floues à la fenêtre."

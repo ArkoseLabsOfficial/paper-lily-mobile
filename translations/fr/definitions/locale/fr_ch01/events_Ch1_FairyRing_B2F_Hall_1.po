@@ -1,0 +1,111 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "Hm? What's that?"
+msgstr "Mhh? C’est quoi, ça?"
+
+msgid "Oh that? It's a fairy head."
+msgstr "Oh ça? C’est une tête de fée."
+
+msgid "A... head? Is the rest of the fairy just buried?"
+msgstr "Une... tête? Le reste est enterré?"
+
+msgid "No, it's probably roaming around somewhere."
+msgstr "Non, mais il doit être autre part."
+
+msgid "But the heads are dangerous too, be careful."
+msgstr "Les têtes sont dangereuses quand même, alors fais attention."
+
+msgid "There's another one..."
+msgstr "Il y en a une autre..."
+
+msgid "But... this one definitely has eyes, doesn't it?"
+msgstr "Mais... celle-là a bien des yeux, non?"
+
+msgid "Maybe they're nostrils."
+msgstr "C’est peut-être des narines."
+
+msgid "Wha- nostrils?"
+msgstr "Euh- des narines?"
+
+msgid "Could that be?"
+msgstr "Qu'est-ce que c'est?"
+
+msgid "They're eyes"
+msgstr "C'est des yeux"
+
+msgid "They're nostrils"
+msgstr "C'est des narines"
+
+msgid "(That's ridiculous.)"
+msgstr "(C'est stupide.)"
+
+msgid "I suppose I hadn't thought of it that way..."
+msgstr "Je suppose que je n'avais jamais vu ça comme ça..."
+
+msgid "(Anyways... how will we pass without it seeing us?)"
+msgstr "(Enfin bref… comment on fait pour passer sans qu’elle nous voie?)"
+
+msgid "Now there's a bunch of them..."
+msgstr "Il y en a beaucoup là..."
+
+msgid "This is going to be a thing, isn't it."
+msgstr "Ça va devenir un vrai problème… Non?.."
+
+msgid "Wanna turn back?"
+msgstr "Tu veux faire demi-tour?"
+
+msgid "Wait, I can try to visualize a solution..."
+msgstr "Attends, je peux essayer d'imaginer une solution..."
+
+msgid "Visualize solution?"
+msgstr "Imaginer une solution?"
+
+msgid "Yes, please"
+msgstr "Oui, je veux bien"
+
+msgid "I don't need it"
+msgstr "Non, Je n'en ai pas besoin"
+
+msgid "It's probably something like that."
+msgstr "C’est probablement un truc du genre."
+
+msgid "Wow! Amazing!"
+msgstr "Wow! Incroyable!"
+
+msgid "Okay..."
+msgstr "Okay."
+
+msgid "A fairy head. It only has a mouth."
+msgstr "Une tête de fée. Elle n’a qu’une bouche."
+
+msgid "It only has a mouth... is that why it can't see me even though I'm this close?"
+msgstr "Elle n’a qu’une bouche… c’est pour ça qu’elle ne me voit pas même si je suis à côté d'elle?"
+
+msgid "A fairy head. It only has nostrils."
+msgstr "Une tête de fée. Elle n’a que des narines."
+
+msgid "A fairy head. It only has eyes."
+msgstr "Une tête de fée. Elle n’a que des yeux."
+
+msgid "It seems like this one can only see to the sides..."
+msgstr "On dirait que celle-là ne voit que sur les côtés…"
+
+msgid "A small plant. It seems to block the fairy's view."
+msgstr "Une petite plante. Elle doit sûrement bloquer la vision de la fée."
+
+msgid "This thing... does it block the head's view?"
+msgstr "Ce truc… il bloque la vision de la tête?"
+
+msgid "As long as these black plant things are there, it should be possible to go around."
+msgstr "Tant que ces machins noirs sont là, on devrait pouvoir les contourner."

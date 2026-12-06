@@ -1,0 +1,132 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "A storage compartment filled with various types of food."
+msgstr "Un compartiment de rangement rempli de différents types de nourriture."
+
+msgid "There's a key in there as well."
+msgstr "Il y a aussi une clé à l’intérieur."
+
+msgid "A large cauldron."
+msgstr "Un gros chaudron."
+
+msgid "Is this where she cooks children?"
+msgstr "C’est ici qu’elle cuisine des enfants?"
+
+msgid "It wouldn't surprise me, after the day I've had."
+msgstr "Ça ne m’étonnerait pas, après la journée que je viens de passer."
+
+msgid "It looks like some sort of stew."
+msgstr "On dirait une sorte de ragoût."
+
+msgid "It's cold and it doesn't seem to have been looked after in a long time."
+msgstr "Il est froid et abandonné ici depuis longtemps."
+
+msgid "There's a black thing sticking out from the stew."
+msgstr "Il y a une chose noire qui dépasse du ragoût."
+
+msgid "Take it with you?"
+msgstr "Le prendre avec toi?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "...It seems to be part of something bigger."
+msgstr "…Cela semble faire partie de quelque chose de plus grand."
+
+msgid "You can't take all of it."
+msgstr "Tu ne peux pas tout prendre."
+
+msgid "There's nothing else of interest."
+msgstr "Il n’y a rien d’autre d’intéressant."
+
+msgid "Stir it up?"
+msgstr "Le remuer?"
+
+msgid "A kitchen counter."
+msgstr "Un plan de travail."
+
+msgid "A cutting board."
+msgstr "Une planche à découper."
+
+msgid "Nothing on the shelves above looks useful."
+msgstr "Rien sur les étagères du dessus ne semble utile."
+
+msgid "A cookie jar."
+msgstr "Une boîte à cookies."
+
+msgid "There's something inside that doesn't belong."
+msgstr "Il y a quelque chose à l’intérieur qui n’a rien à y faire."
+
+msgid "Take it?"
+msgstr "Le prendre?"
+
+msgid "Maybe I could feed this to the plant..."
+msgstr "Peut-être que je pourrais donner ça à la plante…"
+
+msgid "Bring the cookies to the plant?"
+msgstr "Ramener des cookies pour la plante?"
+
+msgid "The plant rejects the cookies..."
+msgstr "La plante ne veut pas des cookies..."
+
+msgid "Whoa neat! Can I have one?"
+msgstr "Trop cool! Je peux en avoir un?"
+
+msgid "There was an eyeball in there."
+msgstr "Il y avait un œil là-dedans."
+
+msgid "Ah. So, no cookie?"
+msgstr "Ah. Donc, pas de cookie?"
+
+msgid "There's an eyeball in there."
+msgstr "Il y a un œil là-dedans."
+
+msgid "Well, not the eyeball, I meant the cookie."
+msgstr "Bah, je ne veux pas de l'œil, je parle des cookies moi."
+
+msgid "..."
+msgstr "..."
+
+msgid "I don't think you should eat that."
+msgstr "Je ne pense pas que tu devrais manger ça."
+
+msgid "Bummer."
+msgstr "Trop nul."
+
+msgid "A green frog."
+msgstr "Une grenouille toute verte."
+
+msgid "Is that a frog?"
+msgstr "C'est une grenouille?"
+
+msgid "Is it alive?"
+msgstr "Elle est en vie?"
+
+msgid "Yes."
+msgstr "Oui."
+
+msgid "Maybe the knives lady will cook it."
+msgstr "Peut-être que la dame aux couteaux le cuisinera."
+
+msgid "An empty, frog-less spot on the shelf."
+msgstr "Un endroit vide, sans grenouille, sur l’étagère."
+
+msgid "Bring the frog to the plant?"
+msgstr "Apporter la grenouille à la plante?"
+
+msgid "\"Thank you.\""
+msgstr "\"Merci.\""

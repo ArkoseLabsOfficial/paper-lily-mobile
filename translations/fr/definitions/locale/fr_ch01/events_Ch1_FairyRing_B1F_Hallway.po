@@ -1,0 +1,348 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "(Oh... I know where this is)."
+msgstr "(Oh... je sais où on est)."
+
+msgid "This must be under that weird fella's house."
+msgstr "Ça doit être le dessous de la maison de ce type bizarre."
+
+msgid "You know, the sculptor?"
+msgstr "Tu sais, le sculpteur?"
+
+msgid "Yeah."
+msgstr "Ouais."
+
+msgid "I think artists are really impressive!"
+msgstr "Je pense que les artistes sont vraiment incroyables!"
+
+msgid "(What's this..?)"
+msgstr "(Qu’est-ce que c’est..?)"
+
+msgid "..."
+msgstr "..."
+
+msgid "Not really."
+msgstr "Pas vraiment."
+
+msgid "Oh, it's a cranky old artist."
+msgstr "Oh, c’est un vieil artiste grincheux."
+
+msgid "I've never spoken to him because he's in a bad mood when he's tired."
+msgstr "Je ne lui ai jamais parlé car il est un peu aigri quand il est fatigué."
+
+msgid "...And he's almost always tired."
+msgstr "...Et il est tout le temps fatigué."
+
+msgid "But I think artists are really impressive!"
+msgstr "Mais je pense quand même que les artistes sont impressionnants!"
+
+msgid "Sculpting is really hard..."
+msgstr "Sculpter c'est super dur..."
+
+msgid "Especially hands..."
+msgstr "Surtout les mains..."
+
+msgid "I can't seem to get my hands right..."
+msgstr "Je n’arrive pas à bien sculpter les miennes..."
+
+msgid "(Oh, that explains...)"
+msgstr "(Oh, je comprends mieux...)"
+
+msgid "(Huh... the path is open now.)"
+msgstr "(Hein... le chemin est ouvert maintenant.)"
+
+msgid "We need to walk slowly... and uh... keep an eye out."
+msgstr "On devrait marcher doucement… et euh… rester à l'affût."
+
+msgid "Keep an eye out for what?"
+msgstr "Rester à l'affût de quoi?"
+
+msgid "For... fairies."
+msgstr "Des fées."
+
+msgid "Don't you know what this place is!?"
+msgstr "Tu ne sais pas ce qu'est cet endroit?"
+
+msgid "Lacie, don't you know what this place is!?"
+msgstr "Lacie, tu ne sais vraiment pas ce qu'est cet endroit!?"
+
+msgid "...No, not really."
+msgstr "...Non, pas vraiment."
+
+msgid "...!"
+msgstr "...!"
+
+msgid "This is the inside of a fairy ring!"
+msgstr "On est à l'intérieur d'un cercle de fées!"
+
+msgid "Lacie, this is the inside of a fairy ring!"
+msgstr "Lacie, nous sommes dans un cercle de fées!"
+
+msgid "Um..."
+msgstr "Hum..."
+
+msgid "...The mushroom circle from outside?"
+msgstr "…Le cercle de champignons dehors?"
+
+msgid "Yep. That's a fairy ring."
+msgstr "Ouip. C'est un cercle de fées."
+
+msgid "So this place is..."
+msgstr "Donc ici on est..."
+
+msgid "Underneath that circle?"
+msgstr "Sous ce cercle?"
+
+msgid "Oh."
+msgstr "Oh."
+
+msgid "Can you tell me more?"
+msgstr "Tu peux m'en dire plus?"
+
+msgid "Let's see... I only know the things everyone talks about."
+msgstr "Je vais essayer… Je ne m'y connais pas vraiment."
+
+msgid "For one, fairies live in fairy rings, and they're really nasty."
+msgstr "Déjà, les fées vivent dans les cercles de fées, et elles sont vraiment méchantes."
+
+msgid "(Fairies...)"
+msgstr "(Les fées...)"
+
+msgid "They look nasty too, they have this egg-shaped head that's separated from their body, and they're white, and they have big teeth! And some don't have eyes!"
+msgstr "Elles ont une sale tête aussi, une tête en forme d’œuf, séparée du corps, toute blanche, avec de grandes dents! Et certaines n’ont même pas d’yeux!"
+
+msgid "But even without the fairies, winding up inside of a fairy ring is..."
+msgstr "Mais même sans les fées, se retrouver dans un cercle de fées, c’est..."
+
+msgid "Well, they say you get stuck here for 7 years."
+msgstr "Bah, on dit qu'on peut rester coincé ici pendant 7 ans."
+
+msgid "But nobody has ever escaped because they usually just die before that."
+msgstr "Mais personne n’a réussi à rester aussi longtemps, vu qu’ils mouraient avant."
+
+msgid "Oh god this is horrible, we're not gonna escape!"
+msgstr "Oh mon dieu c'est horrible, on va pas pouvoir s'en sortir!"
+
+msgid "Even if we somehow make it 7 years, that's only a myth!"
+msgstr "Même si on arrive à survivre 7 ans, ce n’est qu’une légende!"
+
+msgid "Maybe it's meant to instill hope in the poor souls that end up here!"
+msgstr "C’est peut-être juste pour donner un peu d’espoir aux pauvres âmes piégées ici!"
+
+msgid "LIKE US! THIS IS A DEAD END!!!"
+msgstr "COMME NOUS! C'EST LA FIN!!!"
+
+msgid "Aoi."
+msgstr "Aoi."
+
+msgid "...?"
+msgstr "...?"
+
+msgid "Cut it off."
+msgstr "Coupe-la."
+
+msgid "Sorry."
+msgstr "Désolé.e."
+
+msgid "Are the fairies dangerous?"
+msgstr "Les fées sont dangereuses?"
+
+msgid "Yeah..."
+msgstr "Ouais..."
+
+msgid "...But everything is dangerous."
+msgstr "...Mais tout est dangereux."
+
+msgid "The floor here is also slowly digesting us."
+msgstr "Le sol est déjà entrain de nous digérer."
+
+msgid "I guess you don't feel it because you have shoes, hehe..."
+msgstr "Je pense que tu ne le sens pas encore à cause de tes chaussures, hehe..."
+
+msgid "I only have socks, so it's already eating away at them..."
+msgstr "J'ai seulement des chaussettes donc je sens nettement la différence..."
+
+msgid "(Should I offer Aoi my shoes?)"
+msgstr "(Je devrais donner mes chaussures à Aoi?)"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "Would you like my shoes?"
+msgstr "Tu voudrais mes chaussures?"
+
+msgid "Whaaat? You're offering me your own shoes?!?"
+msgstr "Quoooi? Tu me donnes tes chaussures?!?"
+
+msgid "That's so nice of you!"
+msgstr "C'est super gentil!"
+
+msgid "That's so nice, Lacie!"
+msgstr "C'est super gentil, Lacie!"
+
+msgid "But no, I'll be alright. I'll just remake my feet if they start being unusable."
+msgstr "Mais non, ça ira. Si mes pieds se font digérés, je les remplacerai."
+
+msgid "It just burns but that's okay, I'm used to burns."
+msgstr "Ça brûle, mais ça va. J’ai l’habitude des brûlures."
+
+msgid "...I'm used to burns..."
+msgstr "…J’ai l’habitude des brûlures…"
+
+msgid "Um... okay."
+msgstr "Hum, okay."
+
+msgid "(Best not...)"
+msgstr "(Je ne préfère pas…)"
+
+msgid "(Who knows what this floor will do to my feet...)"
+msgstr "(Qui sait ce que le sol va faire à mes pieds...)"
+
+msgid "(This person is not human, so they will probably be fine.)"
+msgstr "(Cette personne n'est pas humaine, donc je pense que ça ira.)"
+
+msgid "A large skeleton of an unknown creature."
+msgstr "Un grand squelette d'une créature inconnue."
+
+msgid "Hm...?"
+msgstr "Hm?"
+
+msgid "What died here...?"
+msgstr "C'est quoi ce truc mort…?"
+
+msgid "Something big!"
+msgstr "Quelque chose d'immense!"
+
+msgid "Oh!"
+msgstr "Oh!"
+
+msgid "A dragon!"
+msgstr "Un dragon!"
+
+msgid "(A dragon...!?)"
+msgstr "(Un dragon…!?)"
+
+msgid "Was I right?!"
+msgstr "J’ai raison?!"
+
+msgid "Huh? How should I know?"
+msgstr "Hein? Comment je pourrais le savoir?"
+
+msgid "Aw..."
+msgstr "Aw..."
+
+msgid "A large skeleton of a dragon."
+msgstr "Un grand squelette de dragon."
+
+msgid "(Do dragons really exist in this place...?)"
+msgstr "(Est-ce que les dragons existent vraiment ici...?)"
+
+msgid "Isn't it so cool that humans have dragons in their world?"
+msgstr "C’est trop cool que les humains aient des dragons dans leur monde, non?"
+
+msgid "I'd like dragons here too."
+msgstr "Moi aussi, j’aimerais qu’il y ait des dragons ici."
+
+msgid "(Never mind.)"
+msgstr "(Laisse tomber.)"
+
+msgid "A large skeleton of something other than a dragon."
+msgstr "Un grand squelette d’autre chose qu’un dragon."
+
+msgid "We sure are walking a lot."
+msgstr "On marche vraiment beaucoup."
+
+msgid "My feet don't hurt, or anything. Don't worry!"
+msgstr "J’ai pas mal aux pieds par contre. T'en fais pas!"
+
+msgid "I bet there's no way out..."
+msgstr "Je pense pas qu'on va réussir à sortir..."
+
+msgid "Hmm..."
+msgstr "Hmm..."
+
+msgid "There's always a way."
+msgstr "Il y a toujours un moyen."
+
+msgid "(Right...?)"
+msgstr "(Non...?)"
+
+msgid "Whoa."
+msgstr "Woah."
+
+msgid "I like that!"
+msgstr "J’aime bien ta détermination!"
+
+msgid "The path ends here."
+msgstr "Le chemin s’arrête ici."
+
+msgid "Huh...? Is there really nowhere to go from here...?"
+msgstr "Hein...? Il n’y a vraiment plus aucun passage…?"
+
+msgid "A large bone."
+msgstr "Un gros os."
+
+msgid "A broken street lamp."
+msgstr "Un lampadaire cassé."
+
+msgid "Blue mushrooms are lining the floor."
+msgstr "Des champignons bleus sur le sol."
+
+msgid "A bunch of rubble."
+msgstr "Un tas de gravats."
+
+msgid "A piece of a sculpture."
+msgstr "Un morceau de sculpture."
+
+msgid "A strangely-shaped pot."
+msgstr "Un pot avec une forme étrange."
+
+msgid "There's a large hole on the floor."
+msgstr "Il y a un grand trou dans le sol."
+
+msgid "(It's deep... and dark.)"
+msgstr "(Il est profond… et sombre.)"
+
+msgid "It doesn't seem very smart to try going down there."
+msgstr "Ce n'est pas très malin de descendre là-dedans."
+
+msgid "I feel like there has to be a better option than going down this hole..."
+msgstr "Il doit bien y avoir une meilleure option que ce trou..."
+
+msgid "(We checked everywhere else but...)"
+msgstr "(On a vérifié partout mais...)"
+
+msgid "(If I go down there... it will be impossible to come back up...)"
+msgstr "(Si je descends là-dedans…On pourra plus remonter...)"
+
+msgid "Go down the hole?"
+msgstr "Descendre dans le trou?"
+
+msgid "...Sigh, here we go."
+msgstr "..Ahhh, c’est parti."
+
+msgid "Wanna turn back?"
+msgstr "Tu veux faire demi-tour?"
+
+msgid "There's nowhere else to go, so we might as well explore whatever's down there."
+msgstr "On n’a nulle part où aller, alors autant explorer ce qu’il y a là-dessous."
+
+msgid "Okay."
+msgstr "Okay."
+
+msgid "Going deeper down to find an exit... this isn't very smart, is it?"
+msgstr "Descendre encore plus bas pour trouver une sortie… c’est un peu bête, hein?"

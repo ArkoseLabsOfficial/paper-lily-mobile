@@ -1,0 +1,66 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "It seems to like the white tree."
+msgstr "Il a l'air de bien aimer cet arbre blanc."
+
+msgid "Take ${item:ch1.doorknob_grave}?"
+msgstr "Prendre la ${item:ch1.doorknob_grave}?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "Fallen white leaves surround the tree."
+msgstr "Des feuilles blanches entourent l'arbre."
+
+msgid "Take some ${item:ch1.lakeside_petals_white}?"
+msgstr "Prendre quelques ${item:ch1.lakeside_petals_white}?"
+
+msgid "A wooden log."
+msgstr "Un tronc d'arbre."
+
+msgid "It's too short to use as a bridge."
+msgstr "C'est trop petit pour que je l'utilise comme un pont."
+
+msgid "I could use this to cross the river..."
+msgstr "Je pourrais utiliser ça pour traverser la rivière..."
+
+msgid "Push it into the water?"
+msgstr "Le pousser dans l'eau?"
+
+msgid "Something's weird about this spot, but you don't know what it is."
+msgstr "Il y a quelque chose de bizarre dans cet endroit, mais tu ne serais pas dire ce que c'est."
+
+msgid "It's just trees... right?"
+msgstr "C'est juste des arbres… non?"
+
+msgid "The passage is camouflaged."
+msgstr "Le passage est camouflé."
+
+msgid "There's no way to open it from this side."
+msgstr "Impossible de l’ouvrir de ce côté."
+
+msgid "A beautiful tree with white leaves."
+msgstr "Un arbre magnifique avec des feuilles blanches."
+
+msgid "It's too far to jump."
+msgstr "C'est trop loin pour que j'y arrive en sautant."
+
+msgid "The river fades into obscurity."
+msgstr "La rivière disparaît dans l'obscurité."
+
+msgid "White leaves cover the ground."
+msgstr "Des feuilles blanches recouvrent le sol."

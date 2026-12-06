@@ -1,0 +1,214 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid ""
+"This is a demo.\n"
+"It might not properly represent the quality of the final product."
+msgstr ""
+"Il s'agit d'une démo.\n"
+"Elle peut ne pas représenter correctement la qualité du produit final."
+
+msgid ""
+"This game may contain flashing lights and effects,\n"
+"as well as depictions of violence and strong language."
+msgstr ""
+"Ce jeu peut contenir des effets lumineux clignotants,\n"
+"ainsi que des scènes de violence et un langage grossier."
+
+msgid "Video Creators and Streamers"
+msgstr "Créateurs de contenu et Streamers"
+
+msgid "Commenters and Reviewers"
+msgstr "Commentateurs et Testeurs"
+
+msgid "Our Families and Friends"
+msgstr "Nos Familles et nos Amis"
+
+msgid "Additional Thanks"
+msgstr "Remerciements Spéciaux"
+
+msgid "To our fans for waiting patiently"
+msgstr "À nos fans pour leur patience"
+
+msgid "To Kaiyo's mom and dad for their unwavering support"
+msgstr "À la maman et au papa de Kaiyo pour leur grand soutien"
+
+msgid "To those who sent an encouraging email"
+msgstr "À ceux qui nous ont envoyé des messages d'encouragement"
+
+msgid "And to You!"
+msgstr "Et à Toi!"
+
+msgid "Unofficial Mobile Version"
+msgstr "Version Mobile Non Officielle"
+
+msgid "Thank you for playing..."
+msgstr "Merci d'avoir joué..."
+
+msgid "See you in Chapter 2!"
+msgstr "À bientôt pour le Chapitre 2!"
+
+msgid "Miss Knives Original Design"
+msgstr "Design original de Miss Knives"
+
+msgid "Miss Knives Contest Winners"
+msgstr "Gagnants du concours Miss Knives"
+
+msgid "Cabbage Masters"
+msgstr "Cabbage Masters"
+
+msgid ""
+"Note from the devs:\n"
+"Congratulations for getting this far in the Paper Lily story!\n"
+"Thank you so much for your support and enthusiasm for this little world we created. Please don't hesitate to leave a review if you have the time, it helps immensely.\n"
+"\n"
+"We're still only two idiots making this game, so if you want to support future development please consider purchasing the supporter pack!"
+msgstr ""
+"Note des développeurs :\n"
+"Félicitations d’être arrivé.e jusqu’ici dans l’histoire de Paper Lily!\n"
+"Un grand merci pour votre soutien et votre enthousiasme envers ce petit univers que nous avons créé.\n"
+"N’hésitez pas à laisser un avis si vous en avez le temps, ça nous aide énormément.\n"
+"\n"
+"On n’est encore que deux petits fous à bosser sur ce jeu, alors si vous voulez soutenir le développement futur, pensez à prendre le pack de soutien!"
+
+msgid "True End 1-1 - Against All Odds"
+msgstr "Vrai Fin 1-1 – Contre Toute Attente"
+
+msgid "Change into uniform"
+msgstr "Mettre ton uniforme"
+
+msgid "Change into indoor clothes"
+msgstr "Mettre ta tenue détente"
+
+msgid "Don't change"
+msgstr "Ne pas se changer"
+
+msgid "Things to do"
+msgstr "To-do list"
+
+msgid "(before I die)"
+msgstr "(avant de mourir)"
+
+msgid "- Go out"
+msgstr "- Sortir"
+
+msgid "- Eat the meal mom left me"
+msgstr "- Manger le plat de maman"
+
+msgid "- Fill up the bird feeder"
+msgstr "- Nourrir les oiseaux"
+
+msgid "- Feed my Tamaghost"
+msgstr "- Nourrir mon Tamaghost"
+
+msgid "- Say goodbye to Hiro"
+msgstr "- Dire au revoir a Hiro"
+
+msgid "A coffee and a flan"
+msgstr "Un café et du flan"
+
+msgid "A coffee and macarons"
+msgstr "Un café et des macarons"
+
+msgid "A coffee and an eclair"
+msgstr "Un café et un éclair"
+
+msgid "A tea and a flan"
+msgstr "Un thé et du flan"
+
+msgid "A tea and macarons"
+msgstr "Un thé et des macarons"
+
+msgid "A tea and an eclair"
+msgstr "Un thé et un éclair"
+
+msgid "A milkshake and a flan"
+msgstr "Un milkshake et du flan"
+
+msgid "A milkshake and macarons"
+msgstr "Un milkshake et des macarons"
+
+msgid "A milkshake and an eclair"
+msgstr "Un milkshake et un éclair"
+
+msgid "???"
+msgstr "???"
+
+msgid "Girl A"
+msgstr "Fille A"
+
+msgid "Girl B"
+msgstr "Fille B"
+
+msgid "Man"
+msgstr "Homme"
+
+msgid "Lady"
+msgstr "Femme"
+
+msgid "Child"
+msgstr "Enfant"
+
+msgid "Mother"
+msgstr "Mère"
+
+msgid "Student"
+msgstr "Étudiant"
+
+msgid "Bully"
+msgstr "Harceleur"
+
+msgid "Everyone"
+msgstr "Tout le monde"
+
+msgid "Father"
+msgstr "Père"
+
+msgid "Neighbor"
+msgstr "Voisin"
+
+msgid "Long-Faced Monster"
+msgstr "Monstre au long visage"
+
+msgid "One-Eyed Monster"
+msgstr "Monstre étrange"
+
+msgid "Doctor?"
+msgstr "Docteur?"
+
+msgid "Voice 1"
+msgstr "Voix 1"
+
+msgid "Voice 2"
+msgstr "Voix 2"
+
+msgid "Voice 3"
+msgstr "Voix 3"
+
+msgid "Prisoner"
+msgstr "Prisonnier"
+
+msgid "Miss Knives (Young)"
+msgstr "Miss Knives (Jeune)"
+
+msgid "Iris"
+msgstr "Iris"
+
+msgid "Boy 1"
+msgstr "Garçon 1"
+
+msgid "Boy 2"
+msgstr "Garçon 2"
+
+msgid "Boy 3"
+msgstr "Garçon 3"

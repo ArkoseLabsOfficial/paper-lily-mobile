@@ -1,0 +1,96 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "The little girl is swaying slowly."
+msgstr "Cette petite fille se balance lentement."
+
+msgid "Hello."
+msgstr "Bonjour."
+
+msgid "..."
+msgstr "..."
+
+msgid "Um.... What do you do here?"
+msgstr "Euh… Qu’est-ce que tu fais ici?"
+
+msgid "...!"
+msgstr "...!"
+
+msgid "Is she... giving me something?"
+msgstr "Elle me…donne quelque chose?"
+
+msgid "Oh... Thank you."
+msgstr "Oh… merci."
+
+msgid "I guess."
+msgstr "Je crois."
+
+msgid "(The shadow girl happily takes the bunny off your hands.)"
+msgstr "(La fille de l’ombre prend le lapin avec joie.)"
+
+msgid "(The shadow girl lovingly takes the caterpillar from you.)"
+msgstr "(La fille de l’ombre prend la chenille avec tendresse.)"
+
+msgid "(The shadow girl happily accepts the fireflies.)"
+msgstr "(La fille de l’ombre accepte les lucioles avec joie.)"
+
+msgid "(The shadow girl takes the fragment and looks up at you.)"
+msgstr "(La fille de l’ombre prend le fragment et te regarde.)"
+
+msgid "...? ...?"
+msgstr "...? ...?"
+
+msgid "Oh... I don't have any more pieces than that one..."
+msgstr "Oh… Je n’en ai pas d'autres..."
+
+msgid "... ..."
+msgstr "... ..."
+
+msgid "(The shadow girl returns the fragment to you with a sad expression.)"
+msgstr "(La fille de l’ombre te rend le fragment tristement.)"
+
+msgid "(The shadow girl takes the fragments from you.)"
+msgstr "(La fille de l’ombre prend les fragments que tu lui montre.)"
+
+msgid "(After a few seconds, she returns them to you.)"
+msgstr "(Après quelques secondes, elle te les rend.)"
+
+msgid "Oh... I'm still missing a piece, am I not...?"
+msgstr "Oh… Il me manque encore un morceau, c'est ça… ?"
+
+msgid "Sorry for bothering you."
+msgstr "Désolé de t’avoir dérangée."
+
+msgid "(With some effort, she fits them together and returns them to you.)"
+msgstr "(Avec un peu d’effort, elle les assemble et te les rend.)"
+
+msgid "Thank you, I appreciate it."
+msgstr "Merci, c’est gentil."
+
+msgid "Various colorful liquids and drinks are stored on the shelf."
+msgstr "Des liquides colorés et des boissons sont rangés sur l’étagère."
+
+msgid "Some papers with opening hours and upcoming shop discounts."
+msgstr "Des papiers affichent les horaires d’ouverture et les prochaines promos."
+
+msgid "There's a... shadow of a girl sitting on the other side of the desk."
+msgstr "Il y a… l’ombre d’une fille assise de l’autre côté du bureau."
+
+msgid "She doesn't seem much for conversation."
+msgstr "Elle n’a pas l’air très bavarde."
+
+msgid "\"CLOSED. DO NOT ENTER\" is marked on the sign."
+msgstr "Un panneau indique \"FERMÉ. NE PAS ENTRER\"."
+
+msgid "The door is locked."
+msgstr "La porte est bloquée."

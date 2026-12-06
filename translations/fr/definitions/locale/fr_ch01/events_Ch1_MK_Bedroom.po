@@ -1,0 +1,103 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "The box remains locked..."
+msgstr "La boîte reste verrouillée..."
+
+msgid "The box opens!"
+msgstr "La boîte s'ouvre!"
+
+msgid "There's a key inside."
+msgstr "Il y a une clé à l'intérieur."
+
+msgid "There's some kind of black rag here."
+msgstr "Il y a une sorte de chiffon noir ici."
+
+#, fuzzy
+msgid "Take ${item:ch1.mk_compress}?"
+msgstr "Prendre la ${item:ch1.mk_compress}?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "A large basket filled with toys."
+msgstr "Un grand panier rempli de jouets."
+
+msgid "What is all of this..?"
+msgstr "Qu’est-ce que c'est que tout ça..?"
+
+msgid "Any remote-controlled cars or stuff in there?"
+msgstr "Il y a des voitures télécommandées là-dedans?"
+
+msgid "Mmm... no."
+msgstr "Mmh… non."
+
+msgid "That's oddly specific."
+msgstr "C’est un peu trop précis."
+
+msgid "They're fun."
+msgstr "C’est marrant."
+
+msgid "An oversized bed."
+msgstr "Un énorme lit."
+
+msgid "(This bed is too large, even for that demon.)"
+msgstr "(Ce lit est trop grand, même pour ce démon.)"
+
+msgid "Wow, what a luxury."
+msgstr "Waw, le luxe."
+
+msgid "There's nothing else in the box."
+msgstr "Il n'y a rien d'autre dans cette boîte."
+
+msgid "There's a box on top of the vanity table. It uses a combination lock."
+msgstr "Il y a une boîte sur la coiffeuse. Elle est verrouillée par une combinaison."
+
+msgid "(There's a drawing of a key on the box...)"
+msgstr "(Il y a un dessin d’une clé sur la boîte...)"
+
+msgid "Try to unlock the box?"
+msgstr "Essayer d’ouvrir la boîte?"
+
+msgid "A simple coat hanger."
+msgstr "C'est un simple porte-manteau."
+
+msgid "A small bedside table."
+msgstr "Une petite table de chevet."
+
+msgid "(It's clearly too small, especially for this bed.)"
+msgstr "(Elle est vraiment petite, surtout par rapport à ce lit.)"
+
+msgid "A vanity table. The drawers are filled with several cosmetics."
+msgstr "Une coiffeuse. Les tiroirs sont remplis de produits de beauté."
+
+msgid "Why bother with makeup if you look like a monster?"
+msgstr "À quoi bon se maquiller quand on ressemble à un monstre?"
+
+msgid "That's not nice."
+msgstr "C'est pas sympa de dire ça."
+
+msgid "She locked me in a cage."
+msgstr "Elle m'a enfermé dans une cage."
+
+msgid "I'd say she's not nice."
+msgstr "J'ai déjà dit qu'elle n'était pas sympa."
+
+msgid "A painting of a window."
+msgstr "Une peinture d'une fenêtre."
+
+msgid "Must be stuffy in here without any actual windows."
+msgstr "Ça doit être étouffant de pas avoir de vraies fenêtres."

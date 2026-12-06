@@ -1,0 +1,33 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "Assorted bathroom supplies."
+msgstr "Des trucs de salle de bain."
+
+msgid "Various toiletries are stored here."
+msgstr "Des affaires de toilettes sont rangées ici."
+
+msgid "Your reflection stares back at you."
+msgstr "Ton reflet te fixe."
+
+msgid "Properly stocked toilet paper."
+msgstr "Beaucoup de papier toilette."
+
+msgid "Toilet paper."
+msgstr "Du papier toilette."
+
+msgid "A trash can."
+msgstr "Une poubelle."
+
+msgid "Empty, as it should be."
+msgstr "Vide, comme il se doit."

@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "Dead End 1-3 - A Walk in the Dark"
+msgstr "Fin sans Issue 1-3 - Un Chemin dans le Noir"
+
+msgid "Huh... these stairs weren't here before."
+msgstr "Hein… Ces escaliers n’étaient pas là avant."
+
+msgid "But I don't think there's anywhere to go out there."
+msgstr "Mais je ne crois pas que la sortie est par là."
+
+msgid "It's all blackness as far as I can see."
+msgstr "L’obscurité s’étend sans fin."
+
+msgid "Huh...? Red... stairs?"
+msgstr "Hein…? Des escaliers rouges?"
+
+msgid "I don't have time for this anyways."
+msgstr "De toute façon, je n’ai pas le temps pour ça."
+
+msgid "I need to wake up or the bus will take me away!"
+msgstr "Je dois me réveiller ou le bus va partir sans moi!"
+
+msgid "A bed. It's similar to mine, but it's always cold."
+msgstr "Un lit. Il ressemble au mien, mais il est toujours froid."
+
+msgid "Well, here we go."
+msgstr "Bon, c’est parti."
+
+msgid "Once I cross this area, this dream will be over."
+msgstr "Une fois que je serais passée, ce rêve sera terminé."
+
+msgid "A second door?"
+msgstr "Une deuxième porte?"
+
+msgid "This door doesn't open."
+msgstr "Cette porte ne s’ouvre pas."
+
+msgid "There's nothing special behind it."
+msgstr "Il n’y a rien de spécial derrière."

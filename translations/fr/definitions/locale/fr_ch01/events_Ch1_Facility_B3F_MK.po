@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "A house?"
+msgstr "Une maison?"
+
+msgid "Why's there a house so deep underground?"
+msgstr "Qui aurait construit une maison aussi loin sous la surface?"
+
+msgid "..."
+msgstr "..."
+
+msgid "Oh!"
+msgstr "Oh!"
+
+msgid "Maybe someone lives here."
+msgstr "Peut-être que quelqu'un vit ici."
+
+msgid "But if there's an entrance to a house down here, maybe there's also an exit on the other side."
+msgstr "S’il y a une entrée à cette maison souterraine, il y a sûrement une issue de l’autre côté."
+
+msgid "Don't you think?"
+msgstr "Tu ne crois pas?"
+
+msgid "Well, no way to go but forward."
+msgstr "Bon… pas d’autre choix que d'entrer de toute façon."
+
+msgid "A mailbox. It's empty."
+msgstr "Une boîte aux lettres vide."
+
+msgid "You can't see anything through the window."
+msgstr "Tu ne peux rien voir à travers la fenêtre."
+
+msgid "A solid wall has appeared where the hallway was."
+msgstr "Le couloir est caché par un mur solide apparu de nulle part."
+
+msgid "Huh...? What?"
+msgstr "Euh...? Quoi?"
+
+msgid "We're getting trapped deeper and deeper... I really hope we find that door soon."
+msgstr "On s’enfonce de plus en plus… J’espère vraiment qu’on va trouver une sortie, et vite."

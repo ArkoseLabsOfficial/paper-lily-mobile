@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "Hiro's room."
+msgstr "La chambre de Hiro."
+
+msgid "..."
+msgstr "..."
+
+msgid "I'd rather not go in without permission..."
+msgstr "Je préfère ne pas y entrer sans sa permission…"
+
+msgid "You shouldn't go in."
+msgstr "Tu ne devrais pas y aller."
+
+msgid "You won't go in."
+msgstr "Tu n'y rentreras pas."
+
+msgid "Some books and magazines."
+msgstr "Quelques livres et magazines."
+
+msgid "No reading space would be complete without decorative books."
+msgstr "Aucun coin lecture n’est complet sans livres décoratifs."
+
+msgid "It's a decoration of some sorts. You don't really know."
+msgstr "C’est une sorte de décoration. Tu ne sais pas trop."
+
+msgid "It's a painting, similar to the one downstairs."
+msgstr "C’est une peinture, semblable à celle du bas."
+
+msgid "A painting."
+msgstr "Une peinture."
+
+msgid "It's a painting, identical to the one on the left."
+msgstr "C’est une peinture, identique à celle de gauche."
+
+msgid "It's a painting, identical to the one on the right."
+msgstr "C’est une peinture, identique à celle de droite."
+
+msgid "Winter vacation photos. You're not in any of them."
+msgstr "Des photos des vacances d’hiver. Tu n’es sur aucune des photos."
+
+msgid "A pretty plant. The buds are non-edible."
+msgstr "Une jolie plante. Les bourgeons ne se mangent pas."
+
+msgid "A plant."
+msgstr "Une plante."
+
+msgid "Some old family pictures."
+msgstr "De vieilles photos de famille."
+
+msgid "The backyard can be seen from here."
+msgstr "On peut voir l’arrière-cour depuis ici."
+
+msgid "Something is written on the door:"
+msgstr "Quelque chose est écrit sur la porte:"
+
+msgid "\"What is this room? You spent a lot of time in there."
+msgstr "\"C’est quoi, cette pièce? Tu passais beaucoup de temps dedans."
+
+msgid "Always finding new places to hide away from the world."
+msgstr "Toujours à chercher de nouveaux endroits pour te cacher du monde."
+
+msgid "Did you ever stop hiding?\""
+msgstr "N'as-tu jamais arrêté de te cacher?\""

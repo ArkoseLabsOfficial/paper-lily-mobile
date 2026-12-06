@@ -1,0 +1,72 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "Empty the ${item:ch1.bucket_full}?"
+msgstr "Vider le ${item:ch1.bucket_full}?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "Empty the ${item:ch1.bucket_full_holy}?"
+msgstr "Vider le ${item:ch1.bucket_full_holy}?"
+
+msgid "The faucet isn't working."
+msgstr "Le robinet ne fonctionne pas."
+
+msgid "Fill up the ${item:ch1.bucket}?"
+msgstr "Remplir le${item:ch1.bucket}?"
+
+msgid "There's a boat paddle here."
+msgstr "Il y a une pagaie ici."
+
+msgid "Take ${item:ch1.forest_paddles}?"
+msgstr "Prendre la ${item:ch1.forest_paddles}?"
+
+msgid "I don't think this is where I'm supposed to put them..."
+msgstr "Je ne pense pas que c'est là que je dois les mettre..."
+
+msgid "The note said something about a \"little keeper\"...?"
+msgstr "La note disait quelque chose à propos d’un \"petit gardien\"...?"
+
+msgid "There's a faucet coming out of the water."
+msgstr "Il y a un robinet qui sort de l’eau."
+
+msgid "Turn it on?"
+msgstr "L'ouvrir?"
+
+msgid "Nothing is coming out of the faucet."
+msgstr "Rien ne sort du robinet."
+
+msgid "The water flows freely from the faucet."
+msgstr "L’eau coule librement du robinet."
+
+msgid "Something's floating near the stream..."
+msgstr "Quelque chose flotte près du ruisseau…"
+
+msgid "Take ${item:ch1.doorknob_library_fragment}?"
+msgstr "Prendre le ${item:ch1.doorknob_library_fragment}?"
+
+msgid "Pink water lilies can be seen."
+msgstr "On peut voir des nénuphars roses."
+
+msgid "Take some ${item:ch1.lakeside_petals_pink}?"
+msgstr "Prendre quelques ${item:ch1.lakeside_petals_pink}?"
+
+msgid "A structure housing a lamp."
+msgstr "Une structure abritant une lampe."
+
+msgid "The water is calm."
+msgstr "L'eau est calme."

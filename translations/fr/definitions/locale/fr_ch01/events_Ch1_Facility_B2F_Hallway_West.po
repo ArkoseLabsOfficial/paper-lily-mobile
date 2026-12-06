@@ -1,0 +1,81 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "I don't have the brain power for this right now."
+msgstr "Je n'ai pas le mental pour ça, là."
+
+msgid "You know... I could just jump over those boxes and get you the thingy."
+msgstr "Tu sais… Je pourrais juste sauter par-dessus ces caisses et te récupérer ce truc."
+
+msgid "Still not interested?"
+msgstr "Tu veux toujours pas?"
+
+msgid "Ask Sai to get the shiny?"
+msgstr "Demander à Sai de récupérer le truc brillant?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "Alright... knock yourself out."
+msgstr "Très bien… fais-toi plaisir."
+
+msgid "Be right back!"
+msgstr "Je reviens tout de suite!"
+
+msgid "Moments later..."
+msgstr "Quelques instants plus tard…"
+
+msgid "Easy peasy."
+msgstr "Trop facile."
+
+msgid "Still not interested."
+msgstr "Toujours pas intéressée."
+
+msgid "No, I want to do it myself."
+msgstr "Non, je veux le faire moi-même."
+
+msgid "The key fits!"
+msgstr "La clé fonctionne!"
+
+msgid "Nothing happens."
+msgstr "Rien ne se passe."
+
+msgid "An elevator door."
+msgstr "Une porte d'ascenseur."
+
+msgid "There's a massive gap on the floor. You can't reach the door."
+msgstr "Il y a un énorme trou dans le sol. Tu ne peux pas atteindre la porte."
+
+msgid "The plank allows you to cross freely."
+msgstr "La planche te permet de traverser tranquillement."
+
+msgid "I've seen another hole that could use a plank like this..."
+msgstr "J’ai vu un autre trou où on pourrait mettre une planche comme celle-là…"
+
+msgid "Move the plank to the other hole?"
+msgstr "Déplacer la planche vers l’autre trou?"
+
+msgid "Uugh... This is really heavy..."
+msgstr "Oof… C’est vraiment lourd…"
+
+msgid "Hey, let me carry that."
+msgstr "Hé, laisse moi porter ça."
+
+msgid "Since you removed the plank, you can't cross anymore."
+msgstr "Tu as enlevé la planche, tu ne peux plus traverser."
+
+msgid "It's locked."
+msgstr "C'est bloqué."

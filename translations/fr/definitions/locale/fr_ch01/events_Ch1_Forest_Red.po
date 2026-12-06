@@ -1,0 +1,711 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "You made it!"
+msgstr "Tu as réussi!"
+
+msgid "You must be really good at dodging spikes."
+msgstr "Tu dois être très douée pour éviter les pics."
+
+msgid "Thank you."
+msgstr "Merci."
+
+msgid "(He seems friendly...)"
+msgstr "(Il a l'air sympa...)"
+
+msgid "I'm surprised you're talking to me... this much."
+msgstr "Je ne pensais pas que tu me parlerais... autant."
+
+msgid "Talking is an important means of communication, no?"
+msgstr "Parler, ce n’est pas l’un des meilleurs moyens de communiquer?"
+
+msgid "Well yes... but-"
+msgstr "Bah oui… mais-"
+
+msgid "You talk as well!"
+msgstr "Tu parles aussi!"
+
+msgid "I do."
+msgstr "C'est vrai."
+
+msgid "But you're... What exactly are you?"
+msgstr "Mais tu es… Qu'est-ce que tu es exactement?"
+
+msgid "My name is Rune and I like runes!"
+msgstr "Je m’appelle Rune et j’aime les runes!"
+
+msgid "Do you have any runes?"
+msgstr "Tu as des runes sur toi?"
+
+msgid "(Do I have any runes?)"
+msgstr "(Est-ce que j'ai des runes?)"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "Yes, I do."
+msgstr "Oui, j'en ai."
+
+msgid "Amazing! Please give them to me!"
+msgstr "Génial!"
+
+msgid "I don't."
+msgstr "Non je n'en ai pas."
+
+msgid "Is that so."
+msgstr "Vraiment?..."
+
+msgid "Are you lying?"
+msgstr "Tu es en train de me mentir?"
+
+msgid "N-no... I don't have any runes."
+msgstr "N-non… Je n'ai pas de runes."
+
+msgid "Interesting."
+msgstr "Intéressant."
+
+msgid "Humans are quite peculiar."
+msgstr "Les humains sont vraiment particuliers."
+
+msgid "..."
+msgstr "..."
+
+msgid "Well...!"
+msgstr "Eh bien…!"
+
+msgid "That's terrible!"
+msgstr "C'est horrible!"
+
+msgid "In the future, if you have any runes, please bring them to me!"
+msgstr "Plus tard, si tu trouves des runes, rapporte-les-moi!"
+
+msgid "I will give you trinkets in exchange!"
+msgstr "Je te donnerai des babioles en échange!"
+
+msgid "Okay."
+msgstr "D'accord."
+
+msgid "So... are you some kind of spirit?"
+msgstr "Alors… Tu es une sorte d'esprit?"
+
+msgid "Not exactly!"
+msgstr "Pas totalement!"
+
+msgid "We've gone by many names in the past."
+msgstr "On nous a appelés par beaucoup de noms dans le passé."
+
+msgid "But humans often refer to us as \"demons\"."
+msgstr "Mais les humains nous considèrent souvent comme des \"démons\"."
+
+msgid "What is your name?"
+msgstr "Quel est ton nom?"
+
+msgid "Lacie."
+msgstr "Lacie."
+
+msgid "Miss Lacie!"
+msgstr "Mademoiselle Lacie!"
+
+msgid "Rare to see a human around here! How exciting!"
+msgstr "C'est rare de voir un humain ici! Comme c’est excitant!"
+
+msgid "You ARE human, aren't you?"
+msgstr "Tu ES humaine, n’est-ce pas?"
+
+msgid "Yes. You can tell?"
+msgstr "Oui. Tu arrives à le voir?"
+
+msgid "A little bit."
+msgstr "Un petit peu."
+
+msgid "A little bit?"
+msgstr "Un petit peu?"
+
+msgid "Some of us may have the appearance of a human, but it's easy to tell the difference with a real one!"
+msgstr "Certains d’entre nous peuvent avoir une apparence humaine, mais c’est facile de faire la différence avec un vrai humain!"
+
+msgid "You however..."
+msgstr "Toi, par contre…"
+
+msgid "...What about me?"
+msgstr "...Moi, quoi?"
+
+msgid "Even though you're a human, you smell a bit like..."
+msgstr "Même si tu es humaine, tu sens un peu comme…"
+
+msgid "I can't speak of them, but... it's someone veeeery bad."
+msgstr "Je ne vais pas en parler mais… c’est quelqu’un de trèèès mauvais."
+
+msgid "Who is it?"
+msgstr "Qui c'est?"
+
+msgid "It's 1000 years of bad luck to talk about it."
+msgstr "Si j'en parle, je risque 1000 ans de malchance."
+
+msgid "Please, I really need help."
+msgstr "S’il te plaît, j’ai vraiment besoin d’aide."
+
+msgid "Um..."
+msgstr "Mh..."
+
+msgid "I know... that there's something off about me."
+msgstr "Je sais… qu’il y a quelque chose qui ne va pas avec moi."
+
+msgid "I did this ritual to find out what it is... and how to fix it."
+msgstr "J'ai fait ce rituel pour savoir ce que c'était… et comment l'enlever."
+
+msgid "I see."
+msgstr "Ah… je vois."
+
+msgid "For a moment I thought I might be possessed but..."
+msgstr "À un moment je pensais être possédée mais..."
+
+msgid "Ooh."
+msgstr "Ooh."
+
+msgid "Nonsense, possessions are an outdated concept."
+msgstr "Impossible, les possessions c'est vraiment dépassées."
+
+msgid "Then do you know what it could be?"
+msgstr "Alors tu sais ce que ça peut être?"
+
+msgid "A curse!"
+msgstr "Une malédiction!"
+
+msgid "What?"
+msgstr "Quoi?"
+
+msgid "99 percent of illnesses here are curses!"
+msgstr "99 % des maladies ici sont des malédictions!"
+
+msgid "What's the other 1 percent?"
+msgstr "Et le reste des 1%, c'est quoi?"
+
+msgid "What a silly question, there is no 1 percent!"
+msgstr "Quelle question bête, il n'y a pas de 1%!"
+
+msgid "...Oh..."
+msgstr "...Oh..."
+
+msgid "(So it's just 100 percent...?)"
+msgstr "(Donc c'est juste 100%...?)"
+
+msgid "Do you know how I can lift this curse?"
+msgstr "Tu sais comment je peux enlever cette malédiction?"
+
+msgid "You should seek Red! Red lifts curses!"
+msgstr "Tu devrais trouver Red! Il peut guérir toutes les malédictions!"
+
+msgid "How can I find Red?"
+msgstr "Et où je peux le trouver?"
+
+msgid "Incidentally, this is Red's treehouse."
+msgstr "Dans la Cabane dans les arbres de Red, bien sûr."
+
+msgid "This? But there's nobody in there."
+msgstr "Cette maison? Mais il n'y a personne là-dedans."
+
+msgid "Indeed, Red hasn't been in there for a long time."
+msgstr "En effet, Red n'est pas venu ici depuis un moment."
+
+msgid "I see..."
+msgstr "Je vois..."
+
+msgid "Yeah, I saw the sign earlier."
+msgstr "Ouais, j'ai vu les panneaux tout à l'heure."
+
+msgid "I guess I should check it out."
+msgstr "J'imagine que je devrais aller voir."
+
+msgid "Thank you, Rune."
+msgstr "Merci Rune."
+
+msgid "You're welcome, Miss Lacie!"
+msgstr "Je t'en prie, Mademoiselle Lacie!"
+
+msgid "Good luck, Miss Lacie!"
+msgstr "Bonne chance, Mademoiselle Lacie!"
+
+msgid "Hello again Miss Lacie!"
+msgstr "Rebonjour Mademoiselle Lacie!"
+
+msgid "Red wasn't there."
+msgstr "Red n'était pas là."
+
+msgid "Why didn't you tell me?"
+msgstr "Pourquoi tu ne me l'as pas dit?"
+
+msgid "You didn't ask."
+msgstr "Tu ne me l'as pas demandé."
+
+msgid "That's true, I suppose."
+msgstr "C'est vrai, mais bon."
+
+msgid "Do you know of another way I could find Red?"
+msgstr "Tu connais un autre moyen de trouver Red?"
+
+msgid "...?"
+msgstr "...?"
+
+msgid "Would you like to share it with me?"
+msgstr "Tu voudrais bien me le dire?"
+
+msgid "Sure!"
+msgstr "Bien sûr!"
+
+msgid "There's a lighthouse to the north of the big tree. Red goes there a lot!"
+msgstr "Il y a un phare au nord du grand arbre. Red y va très souvent!"
+
+msgid "Have you seen the big tree? It's very large, you can't miss it."
+msgstr "Tu l'as vu le grand arbre, hein? Il est gigantesque, tu ne peux pas le rater."
+
+msgid "Yes, I have."
+msgstr "Oui, je l'ai vu."
+
+msgid "Well, you have to head north to reach the lighthouse, but it's quite a long walk."
+msgstr "Eh bien, tu dois aller vers le nord pour arriver au phare, mais c’est très long à pied."
+
+msgid "It's right past the lake."
+msgstr "C’est juste après le lac."
+
+msgid "But... the only way to go north from here is to go through the locked site."
+msgstr "Mais... le seul moyen d’aller vers le nord, c’est de passer par la zone verrouillée."
+
+msgid "Locked site?"
+msgstr "La zone verrouillée?"
+
+msgid "Near the big tree there's a locked gate. If you go through there you'll be at the lake in no time."
+msgstr "Près du grand arbre il y a un portail fermé. Si tu arrives à le traverser tu seras au lac en très peu de temps."
+
+msgid "But it's quite dangerous in there."
+msgstr "Mais c'est dangereux là bas."
+
+msgid "And you'll need a light. Since it's also very dark."
+msgstr "Et aussi tu auras besoin d'une lampe. Il fait vraiment super sombre."
+
+msgid "I see. Thank you for all of this information."
+msgstr "Okay. Merci de m'avoir donné autant d'informations, Rune."
+
+msgid "I expected...\"demons\" such as yourself to be more hostile."
+msgstr "Je pensais que les…\"démons\" comme toi étaient un peu plus hostiles."
+
+msgid "That is a fair expectation!"
+msgstr "C’est une attente raisonnable!"
+
+msgid "One that you should keep."
+msgstr "Une attente que tu devrais garder à l'esprit."
+
+msgid "If anyone finds out you're human, they will kill you instantly."
+msgstr "Si un démon sait que tu es un humain, il te tuerait tout de suite."
+
+msgid "Take care!"
+msgstr "Bref, fais attention!"
+
+msgid "So..."
+msgstr "Alors..."
+
+msgid "Why aren't you hostile?"
+msgstr "Pourquoi tu ne m'attaques pas?"
+
+msgid "Why do you collect runes?"
+msgstr "Pourquoi tu collectionnes les runes?"
+
+msgid "Red's treehouse?"
+msgstr "La Cabane dans les arbres de Red?"
+
+msgid "What will I find at the lighthouse?"
+msgstr "Je vais trouver quoi dans ce phare?"
+
+msgid "What is inside the locked site?"
+msgstr "Il y a quoi à l'intérieur de la zone verrouillée?"
+
+msgid "Never mind"
+msgstr "Laisser tomber"
+
+msgid "How come you aren't hostile like other demons?"
+msgstr "Pourquoi tu ne m’attaquerais pas comme les autres démons?"
+
+msgid "I am simply well-fed."
+msgstr "C'est juste que je me nourris bien."
+
+msgid "As for runes, why do you collect them?"
+msgstr "Et pour les runes, pourquoi tu les collectionnes?"
+
+msgid "I like runes!"
+msgstr "J'adore les runes!"
+
+msgid "What are you doing with them?"
+msgstr "Tu fais quoi avec?"
+
+msgid "Liking them."
+msgstr "Je leur montre mon affection pour elles."
+
+msgid "Is that why your name is Rune?"
+msgstr "C'est pour ça que tu t'appelles Rune?"
+
+msgid "I might have had another name once, but I don't recall."
+msgstr "J'avais un autre nom avant… Mais je ne m'en souviens plus."
+
+msgid "Why do you call this place \"Red's treehouse\"? This house is not in a tree."
+msgstr "Pourquoi cet endroit s'appelle \"La cabane dans les arbres de Red\"? Il n'y a pas d'arbres ici."
+
+msgid "But the house is MADE of tree."
+msgstr "Parce que la cabane VIENT des arbres."
+
+msgid "Do you mean wood?"
+msgstr "Tu veux dire qu'elle est faite en bois?"
+
+msgid "No...?"
+msgstr "Non...?"
+
+msgid "You are so odd, Miss Lacie!"
+msgstr "Tu es tellement étrange, Mademoiselle Lacie!"
+
+msgid "Will I find Red at the lighthouse?"
+msgstr "Je vais trouver Red dans le phare?"
+
+msgid "Maybe. Red often goes there."
+msgstr "Peut-être. Red va souvent là-bas."
+
+msgid "What if Red isn't there?"
+msgstr "Et si Red n'est pas là?"
+
+msgid "The lighthouse owner is a friend of Red's, he'll know how to guide you!"
+msgstr "Celui qui gère le phare est un ami de Red, alors il saura probablement t'aider!"
+
+msgid "He will not eat you, don't worry!"
+msgstr "Il ne va pas te manger, ne t'inquiète pas pour ça!"
+
+msgid "That's good."
+msgstr "Cool."
+
+msgid "What's behind that fence? In the locked site?"
+msgstr "Il y a quoi derrière la barrière? Dans la zone verrouillée?"
+
+msgid "Mainly just forest and...a monster."
+msgstr "Il y a juste la forêt et… un monstre."
+
+msgid "A monster???"
+msgstr "Un monstre???"
+
+msgid "It's okay, he won't kill you unless he sees you or hears you!"
+msgstr "Ça va, il ne te tuera pas sauf si il te voit ou si il t'entend!"
+
+msgid "It's very dark in there so you'll need a bit of light. If you hear him approaching, you should hide!"
+msgstr "Il fait vraiment noir là-bas donc tu as besoin d'un petit peu de lumière. Si tu l'entends s'approcher, tu devrais te cacher!"
+
+msgid "That doesn't sound safe. Is it really the only way to the lighthouse?"
+msgstr "C'est vraiment le seul moyen d'aller au phare?"
+
+msgid "It's the only way I know of."
+msgstr "C'est le seul moyen que je connaisse."
+
+msgid "How did you cross the bridge to get all the way here?"
+msgstr "Comment as-tu traversé le pont pour arriver jusqu’ici?"
+
+msgid "I walked."
+msgstr "J'ai marché."
+
+msgid "But... You didn't set off any traps?"
+msgstr "Mais… tu as déclenché aucun piège?"
+
+msgid "I must have missed them."
+msgstr "J’ai dû les rater."
+
+msgid "Do you live here?"
+msgstr "Tu vis ici?"
+
+msgid "Nope!"
+msgstr "Nope!"
+
+msgid "I move around a lot."
+msgstr "Je bouge beaucoup."
+
+msgid "Why did you come here to Red's treehouse?"
+msgstr "Pourquoi tu es venu ici?"
+
+msgid "I'm looking for more runes!"
+msgstr "Pour trouver encore plus de runes!"
+
+msgid "Rune is humming a tune."
+msgstr "Rune fredonne une petite chanson, sans vraie raison."
+
+msgid "It sounds very off-key."
+msgstr "Ça sonne très faux."
+
+msgid "An empty box with a crow on top."
+msgstr "Un boîte vide avec un corbeau dessus."
+
+msgid "This one decided to stay."
+msgstr "Celui-ci a décidé de rester."
+
+msgid "This isn't the time for that."
+msgstr "Ce n’est pas le moment pour ça."
+
+msgid "That was a close one."
+msgstr "C’était moins une."
+
+msgid "You almost had it!"
+msgstr "Tu y étais presque!"
+
+msgid "Will you be okay?"
+msgstr "Ça ira?"
+
+msgid "Maybe not."
+msgstr "Peut-être pas."
+
+msgid "Ouch."
+msgstr "Ouch."
+
+msgid "The trick is to not touch the spikes!"
+msgstr "Il faut juste éviter de toucher les pointes!"
+
+msgid "Everyone dies there."
+msgstr "Tout le monde meurt ici."
+
+msgid "Oh well."
+msgstr "Bah, c'est comme ça."
+
+msgid "Try Again?"
+msgstr "Réessayer?"
+
+msgid "Retry"
+msgstr "Recommencer"
+
+msgid "Skip"
+msgstr "Passer"
+
+msgid "Give Up"
+msgstr "Abandonner"
+
+msgid "What the... a trap?"
+msgstr "Hein… un piège?"
+
+msgid "That was dangerous... why are there traps here?"
+msgstr "C’était dangereux… pourquoi il y a des pièges ici?"
+
+msgid "Ooh! An interesting character appears!"
+msgstr "Ooh! Une personne intéressante est apparue!"
+
+msgid "(Someone's there?)"
+msgstr "(Il y a quelqu’un ici?)"
+
+msgid "Nobody has come in a long time!"
+msgstr "Personne n'est venu ici depuis longtemps!"
+
+msgid "I hope you can make it over here!"
+msgstr "J’espère que tu vas réussir à venir jusqu’ici!"
+
+msgid "Almost there!"
+msgstr "Tu y es presque!"
+
+msgid "Be careful not to die."
+msgstr "Fais attention à ne pas mourir."
+
+msgid "How much longer is this path?"
+msgstr "C’est encore loin?"
+
+msgid "Only 'till you get here!"
+msgstr "Encore un petit effort…!"
+
+msgid "Don't jump!"
+msgstr "Ne saute pas!"
+
+msgid "You have so much to live for..."
+msgstr "Tu as tellement de choses pour lesquelles vivre..."
+
+msgid "...Eh?"
+msgstr "...Eh?"
+
+msgid "Oh! I wasn't..."
+msgstr "Oh! Je ne faisais pas…"
+
+msgid "Be careful with the traps!"
+msgstr "Fais attention avec les pièges!"
+
+msgid "There's more!?"
+msgstr "Il y en a encore!?"
+
+msgid "Good luck!"
+msgstr "Bonne chance!"
+
+msgid "(I want to check out the house first...)"
+msgstr "(Je veux d’abord explorer la maison…)"
+
+msgid "Wow! Thank you! You can have something in return!"
+msgstr "Wow! Merci! Moi aussi je vais te donner un truc alors!"
+
+msgid "What am I supposed to do with this?"
+msgstr "Qu'est ce que je suis censée faire avec ça?"
+
+msgid "Dunno! Maybe it will come in handy."
+msgstr "J'sais pas! Peut-être que ça peut servir."
+
+msgid "Yay! Another one!"
+msgstr "Ouais! Encore un autre!"
+
+msgid "Here's another trinket."
+msgstr "Tiens une autre babiole."
+
+msgid "Wow... this actually looks useful."
+msgstr "Waw… ça, ça à l'air utile."
+
+msgid "Wow! You're amazing! Thank you!"
+msgstr "Wow! T'es incroyable! Merci beaucoup!"
+
+msgid "I gotta say, you have terrible manners!"
+msgstr "Franchement, t’es super malpolie!"
+
+msgid "Uhm... I'm sorry."
+msgstr "Euhh… Désolée."
+
+msgid "Ignoring me like that, after I cheered for you to get here and everything!"
+msgstr "M’ignorer comme ça, alors que je t’encourageais à venir jusqu’ici et tout!"
+
+msgid "(You didn't exactly help though...)"
+msgstr "(Tu ne m'as pas vraiment aidé non plus…)"
+
+msgid "I was just curious about the house here."
+msgstr "J'étais juste curieuse par rapport à cette cabane."
+
+msgid "Let's start over. What's your name?"
+msgstr "On va recommencer. C’est quoi ton nom?"
+
+msgid "What should I do with this?"
+msgstr "Qu'est-ce que je dois faire avec ça?"
+
+msgid "I'm not sure!"
+msgstr "J'en sais rien!"
+
+msgid "Maybe you could cut things that need cutting."
+msgstr "Tu peux peut-être couper des trucs."
+
+msgid "Isn't it nice? It's a bug net. For catching bugs."
+msgstr "C'est pas génial? C'est un filet à insectes. Pour attraper les insectes."
+
+msgid "There are other kinds of nets, but this one is for catching bugs."
+msgstr "Je le précise car il y a d'autres types de filets, mais celui là c'est pour attraper que des insectes."
+
+msgid "This candle... is from the lighthouse!"
+msgstr "Cette bougie… elle vient du phare!"
+
+msgid "What? Really?"
+msgstr "Hein? Vraiment?"
+
+msgid "(Did I just miss my chance to get to the lighthouse faster...?)"
+msgstr "(Je viens juste de rater ma chance pour me rendre au phare plus vite...?)"
+
+msgid "Do you collect doorknobs, Miss Lacie?"
+msgstr "Tu collectionnes les poignées de portes, Mademoiselle Lacie?"
+
+msgid "Personally I prefer runes, but to each their own!"
+msgstr "Moi, je préfère les runes, mais chacun ces goûts!"
+
+msgid "Alba sells nice fish!"
+msgstr "Alba vend du poisson très bon!"
+
+msgid "She also gives me runes sometimes, in exchange for coins."
+msgstr "Elle me donne aussi des runes parfois, contre des pièces."
+
+msgid "She's a very nice person!"
+msgstr "C'est vraiment une bonne personne!"
+
+msgid "How many coins does she charge you?"
+msgstr "Et tu lui donnes combien de pièces?"
+
+msgid "Usually about 40 coins."
+msgstr "Un peu près 40 pièces pour une rune."
+
+msgid "Rune, I think she might be ripping you off."
+msgstr "Rune, je pense qu'elle profite un peu de toi."
+
+msgid "Not a chance! I really love runes!"
+msgstr "Pas moyen! J’adore beaucoup trop les runes!"
+
+msgid "An artist's inspiration!"
+msgstr "Oh! Une inspiration d'artiste!"
+
+msgid "I heard it can be quite valuable."
+msgstr "J’ai entendu dire que ça pouvait valoir cher."
+
+msgid "Artist's Inspiration"
+msgstr "Inspiration d'Artiste"
+
+msgid "Apparently, that's the flower's name."
+msgstr "Apparemment, c'est le nom de cette fleur."
+
+msgid "Oh, that would make a nice container for something!"
+msgstr "Oh, ça ferait un joli récipient!"
+
+msgid "Like what?"
+msgstr "Comme quoi?"
+
+msgid "I don't know."
+msgstr "Je sais pas."
+
+msgid "Did you put fireflies inside?"
+msgstr "Tu as mis des lucioles à l'intérieur?"
+
+msgid "Genius!"
+msgstr "C'est du génie!"
+
+msgid "Pointy."
+msgstr "Pointu."
+
+msgid "Pointy pointy."
+msgstr "Très pointu."
+
+msgid "Miss Lacie, that's a dangerous item!"
+msgstr "Mademoiselle Lacie, c'est vraiment un objet dangereux!"
+
+msgid "I never thought you'd try to poison me this fast."
+msgstr "Je ne croyais pas que tu allais vouloir m'empoisonner aussi vite."
+
+msgid "Sorry."
+msgstr "Désolée."
+
+msgid "No thank you, I don't need to sleep!"
+msgstr "Non merci, Je n'ai pas besoin de dormir!"
+
+msgid "A bag filled with... garbage, probably."
+msgstr "Un sac rempli de… déchets, sûrement."
+
+msgid "It's tied too hard to check the contents."
+msgstr "C’est trop serré pour voir ce qu’il y a à l'intérieur."
+
+msgid "A box with some birds trapped inside."
+msgstr "Une boîte avec quelques oiseaux coincés dedans."
+
+msgid "Open the box?"
+msgstr "Ouvrir la boîte?"
+
+msgid "A strong lamp."
+msgstr "Une très belle lampe."
+
+msgid "A small window. You can't see anything, so it may be fake."
+msgstr "Une petite fenêtre. Tu ne peux rien voir à travers, ça doit être une fausse."
+
+msgid "Thin vertical windows."
+msgstr "Des fenêtres verticales étroites."
+
+msgid "I just got this far, let's take a look around."
+msgstr "Je viens juste d’arriver, explorons un peu."
+
+msgid "I haven't finished talking to Rune..."
+msgstr "Je n'avais pas fini de parler à Rune..."
+
+msgid "(Seems like there's nobody here...)"
+msgstr "(On dirait que plus personne n'est ici…)"

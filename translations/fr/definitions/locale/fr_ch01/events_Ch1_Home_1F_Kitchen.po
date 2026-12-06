@@ -1,0 +1,159 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "Remove the red string?"
+msgstr "Enlever le fil rouge?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "This is the cable I need to tie a red string to."
+msgstr "C'est le câble sur lequel j'ai besoin d'attacher un fil rouge."
+
+msgid "This is the cable you should tie a red string to."
+msgstr "C'est le câble sur lequel tu devrais attacher un fil rouge."
+
+msgid "Some bird food."
+msgstr "Un peu de nourriture pour oiseaux."
+
+msgid "Take ${item:ch1.bird_food}?"
+msgstr "Prendre la ${item:ch1.bird_food}?"
+
+msgid "Is a bunny rabbit knot fine...?"
+msgstr "Un nœud en lapin ça ira…?"
+
+msgid "Nothing of interest."
+msgstr "Rien d'intéressant."
+
+msgid "Drawers filled with miscellaneous items unfit for a kitchen."
+msgstr "Des tiroirs remplis d’objets peu adaptés à une cuisine."
+
+msgid "A landline phone."
+msgstr "Un téléphone fixe."
+
+msgid "Dial a number?"
+msgstr "Composer un numéro?"
+
+msgid "A red string can be seen hanging from its cord."
+msgstr "Une ficelle rouge est attaché au fil du téléphone fixe."
+
+msgid "The phone is ringing. Pick up?"
+msgstr "Le téléphone sonne. Décrocher?"
+
+msgid "Pick up the phone"
+msgstr "Décrocher le téléphone"
+
+msgid "Ignore it"
+msgstr "Ignorer"
+
+msgid "Looks like I just missed it..."
+msgstr "On dirait que je l’ai raté de peu…"
+
+msgid "A large cupboard. There's nothing inside."
+msgstr "Une grande commode. Il n'y a rien à l'intérieur."
+
+msgid "A rice cooker."
+msgstr "Un cuiseur à riz."
+
+msgid "Various kitchen tools are stored in the drawers underneath."
+msgstr "Divers ustensiles de cuisine sont rangés dans les tiroirs du dessous."
+
+msgid "Cutlery is stored in this drawer."
+msgstr "Les couverts sont rangés dans ce tiroir."
+
+msgid "Checking the contents of the fridge calms you down."
+msgstr "Regarder ce qu'il y a dans le frigo t'apaise un petit peu."
+
+msgid "Do you want to have the leftovers mother left for you?"
+msgstr "Tu veux les restes que maman a laissés pour toi?"
+
+msgid "...for a last meal, it kind of sucked."
+msgstr "...comme dernier repas, c'était vraiment nul."
+
+msgid "Nothing new has materialized since the last time you checked."
+msgstr "Rien de nouveau n’est apparu depuis la dernière fois."
+
+msgid "There's no time for snacks right now."
+msgstr "Ce n'est pas le moment pour un petit goûter."
+
+msgid "A bowl full of fresh fruit."
+msgstr "Un bol rempli de fruits frais."
+
+msgid "The microwave emanates an aura of familiarity."
+msgstr "Le micro-ondes dégage une aura familière."
+
+msgid "A microwave oven."
+msgstr "Un four micro-ondes."
+
+msgid "A note from your mother."
+msgstr "Une note de ta mère."
+
+msgid "Read it?"
+msgstr "La lire?"
+
+msgid "\"Your dad and I will be back on Monday."
+msgstr "\"Votre père et moi serons de retour lundi."
+
+msgid "There's food in the fridge, make sure to heat it up."
+msgstr "Il y a de la nourriture dans le frigo, pensez à la réchauffer."
+
+msgid "Call us at (195)-224#1 if there's any problem."
+msgstr "Appellez-nous au (195)-224#1 s’il y a le moindre problème."
+
+msgid "- Mom\""
+msgstr "- Maman"
+
+msgid "The letter is gone."
+msgstr "La lettre a disparue."
+
+msgid "Didyousee?Didyouseeit?Yousawit.Youpretendedyoudidnt.Yousawit.Didyoupretend?Whydidyoupretend?Yousawallofit."
+msgstr "Tul’asvu?Tul’asvu,hein?Tul’asvu.Tuasfaitsemblantdenepasl’avoirvu.Tul’asvu.Tuasfaitsemblant?Pourquoituasfaitsemblant?Tuastoutvu."
+
+msgid "Butyouforgotsomething.Doyouknowwhatyouforgot?Youforgotsomethingthere.Backthen.Don'tworry.Itookcareofit.Shetookcareofit.Shetakescareofiteverytime."
+msgstr "Maituasoubliéquelquechose.Tusaiscequetuasoublié?Tuasoubliéquelquechose,là-bas.Mais.Net’enfaispas.Jem’ensuisoccupé.Elles’ensestoccupée.Elles’ensoccupeàchaquefois."
+
+msgid "A note from someone."
+msgstr "Une note de quelqu'un."
+
+msgid "\"_____ Ritual. What you'll need: Candles, a knife, a chunk of meat, a hiding place, an accomplice, a victim..."
+msgstr "\"_____ Rituel. Ce dont tu auras besoin: Des bougies, un couteau, un morceau de viande, une cachette, une victime..."
+
+msgid "Wait... was that really how it went?\""
+msgstr "Attends... c’est vraiment comme ça que ça se passait?\""
+
+msgid "The oven. You hardly ever use it."
+msgstr "Le four. Tu l’utilises rarement."
+
+msgid "A tall, green plant."
+msgstr "Une grande plante verte."
+
+msgid "A very clean sink."
+msgstr "Un évier très propre."
+
+msgid "Turn on the tap?"
+msgstr "Ouvrir le robinet?"
+
+msgid "Turn off the tap?"
+msgstr "Fermer le robinet?"
+
+msgid "A dining table. You sometimes eat here."
+msgstr "Une table à manger. Tu manges ici parfois."
+
+msgid "A toaster."
+msgstr "Un toaster."
+
+msgid "A trash can with nothing but the memory of bad kitchen smells."
+msgstr "Une poubelle contenant les mauvaises odeurs de cuisine."

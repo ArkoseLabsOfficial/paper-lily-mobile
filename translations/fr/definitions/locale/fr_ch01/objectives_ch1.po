@@ -1,0 +1,374 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "Go to your room"
+msgstr "Aller dans ta chambre"
+
+msgid "This day needs to end. I want to lie in bed."
+msgstr "Cette journée doit se terminer, J'ai envie de m'allonger dans mon lit."
+
+msgid "Find the ritual items"
+msgstr "Trouver les objets du rituel"
+
+msgid "I should gather the items that I'll need for the ritual. Shouldn't be too hard."
+msgstr "Je devrais rassembler les objets dont j'aurais besoin pour le rituel. Ça ne devrait pas être trop compliqué."
+
+msgid "Something red to draw"
+msgstr "Quelque chose de rouge pour dessiner"
+
+msgid "I need to find something red to paint or mark the front of the house with."
+msgstr "Je dois trouver quelque chose de rouge pour peindre ou dessiner à l'avant de la maison."
+
+msgid "Something red to tie"
+msgstr "Quelque chose de rouge à attacher"
+
+msgid "I need to find something red to tie onto the phone cord."
+msgstr "Je dois trouver quelque chose de rouge à attacher au fil du téléphone."
+
+msgid "Prepare the ritual"
+msgstr "Préparer le rituel"
+
+msgid "I need to prepare the ritual before night time."
+msgstr "Je dois préparer le rituel avant la nuit."
+
+msgid "Paint symbol"
+msgstr "Peindre le symbole"
+
+msgid "I need to paint a symbol on the front door of the house. I hope no one will see me..."
+msgstr "Je dois peindre le symbole sur la porte d'entrée de la maison. J'espère que personne ne me verra..."
+
+msgid "Tie string on phone cord"
+msgstr "Attacher une ficelle sur le fil du téléphone"
+
+msgid "I need to tie a red ribbon on the cord of my landline phone in the kitchen."
+msgstr "Je dois attacher un ruban rouge au fil du téléphone fixe dans la cuisine."
+
+msgid "Set alarm clock"
+msgstr "Régler le réveil"
+
+msgid "I need to set an alarm for midnight."
+msgstr "Je dois régler mon alarme pour minuit."
+
+msgid "Get the ritual reversal instructions"
+msgstr "Obtenir les instructions pour annuler le rituel"
+
+msgid "I messed up the ritual. I need to undo it by following the steps I left at my PC."
+msgstr "J'ai raté le rituel. Je dois l'annuler, il y a sûrement les instructions dans mon PC."
+
+msgid "Undo the ritual"
+msgstr "Annuler le rituel"
+
+msgid "I need to undo the ritual for my own safety."
+msgstr "Je dois l'annuler pour ma sécurité."
+
+msgid "Untie red string"
+msgstr "Détacher la ficelle rouge"
+
+msgid "Add salt to front door"
+msgstr "Ajouter du sel à la porte d'entrée"
+
+msgid "Add salt to back door"
+msgstr "Ajouter du sel à la porte de derrière"
+
+msgid "Add salt to garage door"
+msgstr "Ajouter du sel au garage"
+
+msgid "Go to sleep"
+msgstr "Aller dormir"
+
+msgid "The ritual reversal is complete. There's nothing left to do other than to get in bed."
+msgstr "L'annulation du rituel est fini. Il n'y a rien d'autre à faire que d'aller dormir."
+
+msgid "Talk to Hiro"
+msgstr "Parler à Hiro"
+
+msgid "I need to tell Hiro to leave the house..."
+msgstr "Je dois dire à Hiro de quitter la maison..."
+
+msgid "Get in bed"
+msgstr "Aller au lit"
+
+msgid "Apparently, I need to lie in bed until the alarm goes off."
+msgstr "Apparemment, je dois rester allongée dans mon lit tant que mon alarme n'a pas sonné."
+
+msgid "Call the Bus"
+msgstr "Appeler le Bus"
+
+msgid "I need to call the bus. The phone number I should dial is 999281#0."
+msgstr "Je dois appeler le bus. Le numéro de téléphone est le 999281#0."
+
+msgid "Take the Bus"
+msgstr "Prendre le Bus"
+
+msgid "Get on the bus. Hurry!"
+msgstr "Monte dans le bus. Vite!"
+
+msgid "Look Around"
+msgstr "Regarder aux alentours"
+
+msgid "I arrived somewhere. What do I do now?"
+msgstr "Je suis arrivée...quelque part. Je fais quoi maintenant?"
+
+msgid "Explore the Forest"
+msgstr "Explorer la Forêt"
+
+msgid "I arrived at my destination. Can I find someone to help me?"
+msgstr "Je suis arrivée. Je peux trouver quelqu'un pour m'aider?"
+
+msgid "Rotate the Signs"
+msgstr "Tourner les Panneaux"
+
+msgid "I think I can open up a path towards the Daylight Gate if I rotate the blue signs towards the correct direction."
+msgstr "Je pense pouvoir ouvrir un passage vers le Portail du Jour en orientant les panneaux bleus correctement."
+
+msgid "Open the Daylight Gate"
+msgstr "Ouvrir Le Portail du Jour"
+
+msgid "There's a gate impeding my progress. I need to find a way to open it."
+msgstr "Avec cette porte je ne peux pas avancer. Je dois trouver un moyen de l'ouvrir."
+
+msgid "Restore the Sign"
+msgstr "Restaurer le Panneau"
+
+msgid "A sign is missing from the front of the station. If I find it, I should put it back in place."
+msgstr "Il manque un panneau devant la station. Si je le trouve je pourrais le remettre à sa place."
+
+msgid "I found a blue sign. I should put it back in its spot in front of the station."
+msgstr "J'ai trouvé un panneau bleu. Je devrais le remettre à sa place devant la station."
+
+msgid "Pick the Right Path"
+msgstr "Choisir le Bon Chemin"
+
+msgid "There are three paths in front of me, and a ticket as a hint for which one to pick..."
+msgstr "Il y a 3 chemins devant moi. Ce ticket doit être un indice pour choisir le bon..."
+
+msgid "Enter the Locked Site"
+msgstr "Entrer dans la Zone Verrouillée"
+
+msgid "Seems like the only way north might be through the Locked Site."
+msgstr "On dirait que le seul moyen d'aller vers le nord et de passer par la Zone Verrouillée..."
+
+msgid "Find a Light"
+msgstr "Trouver une Lumière"
+
+msgid "Apparently, I'll' need a light to walk into the Locked Site."
+msgstr "Je pense que j'aurais besoin d'une lumière pour aller à la Zone Verrouillée."
+
+msgid "Find 3 Keys"
+msgstr "Trouver 3 Clés"
+
+msgid ""
+"I found clues to the location of the three keys for the padlocks:\n"
+"-Behind a tree\n"
+"-In a cactus pot\n"
+"-Under a fake rug"
+msgstr ""
+"Avec ses indices je pense savoir où se trouve les 3 clés des cadenas:\n"
+"-Derrière un arbre\n"
+"-Dans un pot de cactus\n"
+"-Sous un faux tapis"
+
+msgid "Key 1"
+msgstr "Clé 1"
+
+msgid "Key 2"
+msgstr "Clé 2"
+
+msgid "Key 3"
+msgstr "Clé 3"
+
+msgid "Find an Exit"
+msgstr "Trouver une Sortie"
+
+msgid "You're trapped inside the fairy ring. Find a way out!"
+msgstr "Tu es piégée dans un cercle de fées. Trouve un moyen de partir!"
+
+msgid "Find a Head"
+msgstr "Trouver une Tête"
+
+msgid "Find a new head for Kozmo. Hurry, he seems in danger!"
+msgstr "Trouver une nouvelle tête pour Kozmo. Dépêche toi, il a l'air en danger!"
+
+msgid "Give the new head to Kozmo"
+msgstr "Donner cette nouvelle tête à Kozmo"
+
+msgid "Kozmo needs his new head. Hurry!"
+msgstr "Kozmo a vraiment besoin de sa nouvelle tête. Vite!"
+
+msgid "Find the Lighthouse"
+msgstr "Trouver le Phare"
+
+msgid "By continuing north through the forest, I should be able to find the lighthouse at some point."
+msgstr "Si je continue vers le nord de la forêt, je pourrais trouver le phare."
+
+msgid "Find Paddles"
+msgstr "Trouver les Pagaies"
+
+msgid "There's a boat I can take to continue north, but I need paddles."
+msgstr "Il y a un bateau que je peux prendre pour continuer vers le nord, mais j'ai besoin de pagaies."
+
+msgid "Get Rid of the Monster"
+msgstr "Se débarrasser du Monstre"
+
+msgid "There's a boat I can take to continue north, but a monster is guarding it."
+msgstr "Il y a un bateau ici! Je vais pouvoir continuer vers le nord, mais un monstre le garde."
+
+msgid "Take the Boat"
+msgstr "Prendre le Bateau"
+
+msgid "Taking the boat might be the only way to continue north."
+msgstr "Utiliser le bateau est mon seul moyen de continuer vers le nord."
+
+msgid "Get Rid of the Caterpillar"
+msgstr "Se Débarrasser de la Chenille"
+
+msgid "The moths will reward me with a doorknob if I get rid of it..."
+msgstr "Les mites me donneront une Poignée de porte si je m’en débarrasse..."
+
+msgid "Get Your Reward"
+msgstr "Récupérer ta Récompense"
+
+msgid "The moths should reward me with a doorknob now."
+msgstr "Les mites devraient m'offrir une poignée de porte normalement."
+
+msgid "Use the Doorknob"
+msgstr "Utiliser la Poignée de Porte"
+
+msgid "I got a doorknob from the moths. It seems to be the only way forward."
+msgstr "J'ai enfin la Poignée de Porte. C'était le seul moyen de continuer."
+
+msgid "Escape your prison"
+msgstr "Échapper de ta prison"
+
+msgid "I woke up in a strange prison cell. I need to get out of here."
+msgstr "Je me suis réveillée dans cette étrange cellule. Je dois partir d'ici."
+
+msgid "Investigate the facility"
+msgstr "Enquêter sur la Station"
+
+msgid "Explore this place."
+msgstr "Explorer cet endroit."
+
+msgid "Find a way to go deeper down"
+msgstr "Trouver un moyen de descendre plus bas"
+
+msgid "The only way out of the facility is by going deeper down, according to Rune."
+msgstr "Pour Rune, le seul moyen de sortir de la station est de descendre plus bas."
+
+msgid "Lower the water level"
+msgstr "Abaisser le niveau de l'eau"
+
+msgid "In order to go deeper, the water level may need to be lowered somehow."
+msgstr "Pour descendre plus bas, je dois baisser le niveau de l’eau d’une manière ou d’une autre."
+
+msgid "Fix the elevator"
+msgstr "Réparer l'ascenseur"
+
+msgid "In order to go deeper, the elevator could perhaps be fixed."
+msgstr "Pour aller plus loin, on pourrait réparer et utiliser l'ascenseur."
+
+msgid "Find the cursed door"
+msgstr "Trouver la porte maudite"
+
+msgid "Rune said there should be a cursed door that leads outside, somewhere deep in this facility."
+msgstr "Rune a dit qu’il devrait y avoir une porte maudite qui mène vers l’extérieur, quelque part dans les profondeurs de la station."
+
+msgid "Find an exit"
+msgstr "Trouver une sortie"
+
+msgid "Find a way to leave this strange house."
+msgstr "Trouver un moyen de partir de cette étrange maison."
+
+msgid "Find your items"
+msgstr "Trouver tes affaires"
+
+msgid "Find out what happened to your items and retrieve them."
+msgstr "Découvre ce qu'il s'est passé avec tes affaires et récupère-les."
+
+msgid "Help Sai escape"
+msgstr "Aide Sai à s'échapper"
+
+msgid "Find a way to unlock the cage Sai is in."
+msgstr "Trouver un moyen d'ouvrir la cage de Sai."
+
+msgid "Find and Unseal 5 Special Items"
+msgstr "Chercher et Desceller les 5 Objets spéciaux"
+
+msgid "Miss Knives keeps 5 important items in her house. I need to find and unseal each of them."
+msgstr "Miss Knives garde 5 objets importants dans sa maison. Je dois tous les trouver."
+
+msgid "Ask Spider What To Do Next"
+msgstr "Demander à Spider quoi faire ensuite"
+
+msgid "I have the 5 items, but I don't know what to do with them."
+msgstr "J'ai enfin les 5 objets, mais je ne sais plus quoi en faire."
+
+msgid "Find a Lighter"
+msgstr "Trouver un Briquet"
+
+msgid "I need to find something to start a fire with."
+msgstr "Je dois trouver quelque chose pour allumer un feu."
+
+msgid "Burn the 5 Special Items"
+msgstr "Brûler les 5 Objets Spéciaux"
+
+msgid "I need to burn the items in the correct order. There's a fireplace I could use."
+msgstr "Je dois brûler les objets dans le bon ordre. La cheminée pourrait m’être utile."
+
+msgid "Bring Alcohol to the Plant"
+msgstr "Ramener de l'Alcool à la Plante"
+
+msgid "One of the plants requires alcohol (or water)."
+msgstr "Une des plantes à besoin d'alcool (ou d'eau)."
+
+msgid "Bring Food to the Plant"
+msgstr "Ramener de la nourriture à la plante"
+
+msgid "One of the plants requires to be fed. Meat is recommended."
+msgstr "Une des plantes à besoin d'être nourri. De la viande serait utile."
+
+msgid "Play Music for the Plant"
+msgstr "Jouer de la Musique pour la Plante"
+
+msgid "One of the plants requires music."
+msgstr "Une des plantes à besoin de musique."
+
+msgid "Bring Flowers to the Plant"
+msgstr "Ramèner des Fleurs à une Plante"
+
+msgid "One of the plants requires a flower crown."
+msgstr "Une des plantes à besoin d'une couronne de fleurs."
+
+msgid "Perform the Paper Lily ritual"
+msgstr "Réaliser le rituel du \"Lys en Papier\""
+
+msgid "In order to open the door, the letter needs to be folded into a paper lily and placed in the jar."
+msgstr "Pour ouvrir la porte, la lettre doit être pliée en forme de lys en papier, puis placée dans le vase."
+
+msgid "Go through the door"
+msgstr "Passer la porte"
+
+msgid "The door is open. I can go home."
+msgstr "La porte est ouverte. Je peux rentrer à la maison."
+
+msgid "Get to the Wardrobe"
+msgstr "Atteindre l'Armoire"
+
+msgid "I can only wake up from these dreams when I reach the large wardrobe at the end."
+msgstr "Je peux me réveiller de ces rêves seulement quand j'atteins la grande armoire au bout."
+
+msgid "Find a _____ for mom"
+msgstr "Trouve un _____ pour maman"
+
+msgid "It's in a closet in the garage."
+msgstr "C'est dans le placard du garage."

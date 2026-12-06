@@ -1,0 +1,84 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "There's a can of red paint here."
+msgstr "Il y a un pot de peinture rouge ici."
+
+msgid "Take ${item:ch1.paint}?"
+msgstr "Prendre la ${item:ch1.paint}?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "It's already done."
+msgstr "C'est déjà fait."
+
+msgid "(You scattered salt on the entrance.)"
+msgstr "(Tu as mis du sel à l’entrée.)"
+
+msgid "Some boxes containing holiday decorations."
+msgstr "Quelques cartons contenant des décorations de fête."
+
+msgid "Some boxes that may or may not be empty."
+msgstr "Des cartons qui sont vides… ou pas."
+
+msgid "A large pile of boxes."
+msgstr "Un gros tas de cartons."
+
+msgid "An empty bucket. Not a trash can."
+msgstr "Un seau vide qui n'est pas une poubelle."
+
+msgid "An empty bucket."
+msgstr "Un seau vide."
+
+msgid "A chair that's sometimes used to reach high places."
+msgstr "Une chaise qui sert parfois à atteindre les étagères."
+
+msgid "A large cupboard. There's quite a bit of space inside."
+msgstr "Une grande armoire avec beaucoup d'espace."
+
+msgid "The garage door. It leads outside."
+msgstr "La porte du garage. Elle donne sur l’extérieur."
+
+msgid "It opens with a remote control. My parents probably took it in the car with them."
+msgstr "Elle s’ouvre avec une télécommande. Mes parents l’ont prise avec eux."
+
+msgid "An old lamp. It's not plugged in."
+msgstr "Une vieille lampe. Elle n'est pas branchée."
+
+msgid "A shelf unit filled with various tools, paint, and old manuals."
+msgstr "Une étagère remplie d’outils, de pots de peinture, et de vieux manuels."
+
+msgid "There's nothing of use here."
+msgstr "Rien d'utile."
+
+msgid "A shoe rack with no shoes."
+msgstr "Un meuble à chaussures vide."
+
+msgid "A shoe rack."
+msgstr "Un meuble pour ranger les chaussures."
+
+msgid "An empty trash can. Not a bucket."
+msgstr "Une poubelle vide qui n'est pas un seau."
+
+msgid "An empty trash can."
+msgstr "Une poubelle vide."
+
+msgid "An umbrella basket."
+msgstr "Un porte parapluies."
+
+msgid "There was a discount for buying two of them."
+msgstr "Il y avait une réduction si on en achetait deux."

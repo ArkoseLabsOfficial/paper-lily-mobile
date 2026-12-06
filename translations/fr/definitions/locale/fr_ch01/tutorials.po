@@ -1,0 +1,105 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "Battle"
+msgstr "Combat"
+
+msgid "Move around to avoid the spikes!"
+msgstr "Déplace-toi et évite les pointes!"
+
+msgid "Minigame: Box Puzzle"
+msgstr "Mini jeu: Boîte à Puzzle"
+
+msgid "Push the desks into the green zones to complete the puzzle"
+msgstr "Pousse les bureaux dans les zones vertes pour compléter le puzzle"
+
+msgid "Documents"
+msgstr "Documents"
+
+msgid "Your papers and notes are stored in the notebook in your inventory."
+msgstr "Tes papiers et tes notes sont stockés dans ton carnet de notes dans ton inventaire."
+
+msgid "Hiding"
+msgstr "Se Cacher"
+
+msgid "Hide in the bushes with {0} to avoid being caught."
+msgstr "Cache-toi dans les buissons avec {0} pour éviter d'être attrapé."
+
+msgid "Interacting"
+msgstr "Interagir"
+
+msgid "Press {0} to interact with the environment"
+msgstr "Appuie sur {0} pour interagir"
+
+msgid "Using Items"
+msgstr "Utiliser des Items"
+
+msgid "To use an item, stand close and select the item from the menu ({0})"
+msgstr "Pour utiliser un item, tiens toi à proximité de l'endroit où tu veux l'utiliser et sélectionne l'item depuis le menu ({0})"
+
+msgid "To use an item, stand close and select the item from the menu"
+msgstr "Pour utiliser un item, tiens toi à proximité de l'endroit où tu veux l'utiliser et sélectionne l'item depuis le menu"
+
+msgid "Opening the Menu"
+msgstr "Ouvrir le Menu"
+
+msgid "Press {0} to open the menu and see your items"
+msgstr "Appuie sur {0} pour ouvrir le menu et voir tes items"
+
+msgid "Moving"
+msgstr "Bouger"
+
+msgid "Use {0}{1}{2}{3} to move"
+msgstr "Utilise {0}{1}{2}{3} pour te déplacer"
+
+msgid "Picking Up Items"
+msgstr "Prendre des Items"
+
+msgid "Press {0} to pick up items"
+msgstr "Appuie sur {0} pour prendre les items"
+
+msgid "Running"
+msgstr "Course"
+
+msgid "While moving, hold {0} to run"
+msgstr "Quand tu marches, maintiens {0} pour courir"
+
+msgid "Saving the Game"
+msgstr "Sauvegarde"
+
+msgid "Crows can save your game. Save often, since the future is uncertain"
+msgstr "Les corbeaux te permettent de sauvegarder. Sauvegarde souvent, le futur est incertain"
+
+msgid "Sneaking"
+msgstr "Se faufiler"
+
+msgid "Running will make you easier to spot. Hold {0} to sneak past enemies"
+msgstr "Courir te rend plus visible. Maintiens {0} pour te faufiler entre les ennemis"
+
+msgid "Climbing Stairs"
+msgstr "Monter les Escaliers"
+
+msgid "Hold {0} while moving to climb up the stairs"
+msgstr "Maintiens {0} en te déplaçant pour monter les escaliers"
+
+msgid "Timed Event"
+msgstr "Événement chronométré"
+
+msgid "Get to the bus before the time runs out!"
+msgstr "Rejoins le bus avant qu'il ne soit trop tard!"
+
+msgid "Minigame: Timing Bar"
+msgstr "Mini jeu: Barre de synchronisation"
+
+msgid "Press {0} when the indicator matches the green zone"
+msgstr "Appuie sur {0} lorsque l'indicateur est sur la zone verte"

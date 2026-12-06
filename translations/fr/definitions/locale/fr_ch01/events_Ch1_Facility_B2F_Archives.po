@@ -1,0 +1,120 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "Wait... you made me climb over all those boxes for nothing?"
+msgstr "Attends… tu m'as fais monter sur ces boîtes pour rien?"
+
+msgid "It wasn't for nothing. Exercise is good for you."
+msgstr "Ce n'était pas pour rien. Le sport c'est bon pour toi."
+
+msgid "Huuuh?! I can't believe this..."
+msgstr "Ehhhh?! J'n'arrive pas à le croire..."
+
+msgid "Man... it's really stuffy in there. I don't wanna do that again."
+msgstr "Pfiou… c'était étouffant là-dedans. Je ne veux plus jamais refaire ça de ma vie."
+
+msgid "It doesn't look like we can reach it to go back anyway."
+msgstr "Je ne pense pas qu'on peut encore atteindre la grille de toute façon."
+
+msgid "What?!"
+msgstr "Quoi?!"
+
+msgid "We're stuck?!"
+msgstr "On est coincés?!"
+
+msgid "There's a door right there."
+msgstr "Il y a une porte là-bas."
+
+msgid "Sheesh... why are all the vents exits so high up..."
+msgstr "Pff... pourquoi toutes les sorties d’aération sont-elles si hautes..."
+
+msgid "If you're going to make them traversable, at least put them at a reasonable height."
+msgstr "Si il faut vraiment passer par là, faut que ça soit à une hauteur raisonnable."
+
+msgid "A bookshelf with very few remaining books."
+msgstr "Une bibliothèque avec très peu de livres."
+
+msgid "Read a passage?"
+msgstr "Lire un passage?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "All of the pages are blank."
+msgstr "Toutes les pages du livre sont vides.."
+
+msgid "A bookshelf with very few remaining books. All of their pages are blank."
+msgstr "Une bibliothèque remplie de livres. Toutes leurs pages sont vierges."
+
+msgid "An empty bookshelf."
+msgstr "Une bibliothèque vide."
+
+msgid "...Actually, there's a key at the very back."
+msgstr "...En fait, il y a une clé tout au fond."
+
+msgid "A purple book."
+msgstr "Un livre violet."
+
+msgid "All of its pages are blank, but you can see a faint outline of some letters."
+msgstr "Toutes les pages sont vierges, mais tu peux voir des traces de quelques lettres."
+
+msgid "(Have all of these books been erased... somehow?)"
+msgstr "(Tous ces livres ont été effacés...mais comment?)"
+
+msgid "Someone didn't want to leave any traces here."
+msgstr "Quelqu'un ne veut pas laisser de traces ici."
+
+msgid "I agree."
+msgstr "Je veux bien te croire."
+
+msgid "There's a hole on the floor."
+msgstr "Il y a un trou dans le sol."
+
+msgid "Going down there is out of the question."
+msgstr "Hors de question d’aller là-dessous."
+
+msgid "Crawl inside?"
+msgstr "Ramper dedans?"
+
+msgid "It's not a good idea to go in there without a way out."
+msgstr "Ce n’est pas une bonne idée d’y aller sans issue de secours."
+
+msgid "A ventilation shaft."
+msgstr "Un conduit de ventilation."
+
+msgid "The cover is screwed in."
+msgstr "La grille est vissée."
+
+msgid "Hmm..."
+msgstr "Mhh..."
+
+msgid "Ah. I spot a shiny over there."
+msgstr "Ah. Je vois un truc brillant là-bas."
+
+msgid "A... \"shiny\"?"
+msgstr "Un “truc brillant”?"
+
+msgid "You know... a useful item."
+msgstr "Je pense… que c'est un objet qui peut être utile."
+
+msgid "How do you know it will be useful..."
+msgstr "Comment tu pourrais savoir si c'est utile..."
+
+msgid "Might need to push some boxes around to get it though."
+msgstr "Faudrait peut-être déplacer ces caisses pour l’atteindre."
+
+msgid "Arrange the boxes?"
+msgstr "Arranger les caisses?"

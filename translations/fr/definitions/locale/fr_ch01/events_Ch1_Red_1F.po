@@ -1,0 +1,195 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "I don't want to carry these around..."
+msgstr "Je n’ai pas envie de me trimballer ça partout…"
+
+msgid "(Discarded ingredients)."
+msgstr "(Tu as laissé le reste des ingrédients à l'intérieur)"
+
+msgid "I still don't have all the ingredients to make this..."
+msgstr "Je n’ai toujours pas tous les ingrédients pour fabriquer ça…"
+
+msgid "I'm missing \"Artist's Inspiration\"..."
+msgstr "Il me manque de \"L'inspiration d'Artiste\"..."
+
+msgid "Could it be Kett's flowers?"
+msgstr "Ça pourrait être les fleurs de Kett?"
+
+msgid "What in the world is that?"
+msgstr "Mais qu’est-ce que c’est que ce truc?"
+
+msgid "(You don't know what to do with this...)"
+msgstr "(Tu ne sais pas quoi faire avec ça...)"
+
+msgid "You can't cut through that with scissors."
+msgstr "Tu ne peux pas couper ça avec des ciseaux."
+
+msgid "Some books about cursed trees."
+msgstr "Quelques livres qui parlent d'arbres maudits."
+
+msgid "Read a passage?"
+msgstr "Lire un passage?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "\"Despite their usually small size, cursed trees have a distinctive habit of extending their roots to a distance of up to 60 meters."
+msgstr "\"Malgré leur taille généralement réduite, les arbres maudits ont la particularité d’étendre leurs racines jusqu’à une distance de 60 mètres."
+
+msgid "Their roots extend even deeper underground. It is unknown how far they are able to reach before stopping.\""
+msgstr "Leurs racines s’enfoncent encore plus profondément sous terre. On ignore jusqu’où elles peuvent s’étendre avant de s’arrêter.\""
+
+msgid "Four small blue butterflies on display."
+msgstr "Quatre petits papillons bleus sous vitrine."
+
+msgid "They're somewhat mesmerizing."
+msgstr "Ils ont quelque chose d'envoûtant."
+
+msgid "A large blue butterfly on display."
+msgstr "Un grand papillon bleu sous vitrine."
+
+msgid "It's kind of mesmerizing..."
+msgstr "Il est vraiment envoûtant."
+
+msgid "A small blue butterfly on display."
+msgstr "Un petit papillon bleu sous vitrine."
+
+msgid "It's not as mesmerizing."
+msgstr "Celui là n'est pas très envoûtant."
+
+msgid "A simple chemistry set for mixing substances."
+msgstr "Un kit de chimie pour faire différents types de mixtures."
+
+msgid "Some bottles and other containers."
+msgstr "Quelques bouteilles et d'autres contenants."
+
+msgid "A book filled with extensive research on all sorts of materials."
+msgstr "Un livre rempli de recherches approfondies sur toutes sortes de matériaux."
+
+msgid "There's also an AC adapter in the drawers."
+msgstr "Il y a aussi un adaptateur secteur dans les tiroirs."
+
+msgid "Take ${item:ch1.forest_adapter}?"
+msgstr "Prendre l' ${item:ch1.forest_adapter}?"
+
+msgid "Some notes on curse removal rituals."
+msgstr "Quelques notes sur des rituels de levée de malédiction."
+
+msgid "Take ${item:ch1.red_notes}?"
+msgstr "Prendre les ${item:ch1.red_notes}?"
+
+msgid "(Can I even use this for anything...?)"
+msgstr "(À quoi ça peut bien me servir, au juste…?)"
+
+msgid "An empty desk that you stole some notes from."
+msgstr "Un bureau vide dans lequel tu as volé quelques notes."
+
+msgid "A red doll. Both eyes are colored in."
+msgstr "Une poupée rouge. Ses deux yeux sont coloriés."
+
+msgid "I know this."
+msgstr "Je sais ce que c'est."
+
+msgid "It's a doll that helps you reach your wishes."
+msgstr "C'est une poupée qui peut réaliser nos vœux."
+
+msgid "You color in one eye when you make a wish, and the doll will help grant it."
+msgstr "On colorie un œil en faisant un vœu, et la poupée aide à le réaliser."
+
+msgid "In return, once you've reached your goal, you color in the other eye..."
+msgstr "Et en échange, quand ton vœu se réalise, tu dessines le second œil."
+
+msgid "...essentially giving the doll his sight back as gratitude."
+msgstr "…comme pour lui redonner la vue, en remerciement."
+
+msgid "..."
+msgstr "..."
+
+msgid "Hiro reads a lot about this kind of stuff."
+msgstr "Hiro lit beaucoup sur ce genre de choses."
+
+msgid "I wonder what this person's wish was."
+msgstr "Je me demande quel était le vœu de cette personne."
+
+msgid "Some books about butterflies."
+msgstr "Des livres sur les papillons."
+
+msgid "\"A blue butterfly appears for each curse lifted."
+msgstr "\"Un papillon bleu apparaît pour chaque malédiction levée."
+
+msgid "They are attracted to cursed trees and will burrow into the trunk, rendering it completely hollow with time."
+msgstr "Ils sont attirés par les arbres maudits et creusent dans leur tronc, le rendant complètement creux avec le temps."
+
+msgid "It is unknown why this behavior happens.\""
+msgstr "« La raison de ce comportement reste inconnue.\""
+
+msgid "A furnace."
+msgstr "Une chaudière."
+
+msgid "Inside is a... thing."
+msgstr "Il y a… un truc, là-dedans."
+
+msgid "Is this... art? It looks like the carcass of a sculpture of some sort."
+msgstr "Est-ce que c’est… de l’art? On dirait la carcasse d’une sorte de sculpture."
+
+msgid "Maybe it could work for Kozmo, but he might hate me for it."
+msgstr "Peut-être que ça pourrait faire une tête pour Kozmo, j'espère qu'il ne va pas me détester pour avoir choisi ça."
+
+msgid "Take ${item:ch1.red_pot}?"
+msgstr "Prendre la ${item:ch1.red_pot}?"
+
+msgid "Some incomplete notes on removing curses."
+msgstr "Quelques notes incomplètes sur la levée de malédictions."
+
+msgid "I don't really understand any of this."
+msgstr "Je n'y comprends pas grand-chose."
+
+msgid "A small plant."
+msgstr "Une petite plante."
+
+msgid "The leaves look like they're tied in a bow."
+msgstr "On dirait que les feuilles sont nouées comme un ruban."
+
+msgid "A plant that looks like a bow."
+msgstr "Une plante qui ressemble à un nœud."
+
+msgid "Some purple mushrooms are growing here."
+msgstr "Des champignons violets qui ont l'air de pousser ici."
+
+msgid "Some black mushrooms are growing here."
+msgstr "Des champignons noirs qui ont l'air de pousser ici."
+
+msgid "Some pink plants are growing here."
+msgstr "Des plantes roses qui ont l'air de pousser ici."
+
+msgid "The carpet here seems suspicious."
+msgstr "Le tapis est un peu bizarre."
+
+msgid "Take a closer look?"
+msgstr "Regarder de plus près?"
+
+msgid "There's a ladder, but the entrance is locked with a padlock."
+msgstr "Il y a une échelle, mais l’entrée est verrouillée avec un cadenas."
+
+msgid "Gardening supplies are laid on the shelf."
+msgstr "Des fournitures de jardinage sont rangées sur l’étagère."
+
+msgid "A tree filled with blue butterflies."
+msgstr "Un arbre couvert de papillons bleus."
+
+msgid "Thin vertical windows."
+msgstr "Des fenêtres verticales très étroites."

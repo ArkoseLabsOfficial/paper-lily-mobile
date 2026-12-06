@@ -1,0 +1,93 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "There are colored thread rolls inside."
+msgstr "Il y a des ficelles de toutes les couleurs à l'intérieur."
+
+msgid "The red thread may be useful."
+msgstr "Ce fil rouge peut être très utile."
+
+msgid "Take ${item:ch1.thread}?"
+msgstr "Prendre le ${item:ch1.thread}?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "My parents' bed."
+msgstr "Le lit de mes parents."
+
+msgid "A bookshelf with complicated books."
+msgstr "Une étagère avec des livres super compliqués à comprendre."
+
+msgid "Black... Black... No red markers here."
+msgstr "Noir… Noir… Aucun marqueur rouge ici."
+
+msgid "Maybe in my room?"
+msgstr "Peut-être dans ma chambre?"
+
+msgid "Maybe downstairs?"
+msgstr "Peut-être en bas?"
+
+msgid "A classic alarm clock."
+msgstr "Un réveil."
+
+msgid "Father doesn't trust the alarm app."
+msgstr "Papa ne fait pas confiance en l'alarme de son téléphone."
+
+msgid "A computer chair."
+msgstr "Une chaise de bureau."
+
+msgid "A computer chair. Yours is better."
+msgstr "Une chaise de bureau. La tienne est la meilleure de toute."
+
+msgid "An older computer."
+msgstr "Un vieil ordinateur."
+
+msgid "It's mostly for spreadsheets, so you can't game on it."
+msgstr "Il sert surtout à faire des tableurs, donc tu ne peux pas jouer dessus."
+
+msgid "A plant."
+msgstr "Une plante."
+
+msgid "A plant. We have several like this one."
+msgstr "Une plante. On en a pleins des comme ça."
+
+msgid "A sewing kit."
+msgstr "Un kit de couture."
+
+msgid "A shelf with nothing of interest."
+msgstr "Une étagère sans rien d’intéressant."
+
+msgid "The wardrobe. It doesn't close well anymore."
+msgstr "L’armoire. Elle ne ferme plus très bien."
+
+msgid "Something is written on the door:"
+msgstr "Quelque chose est écrit sur la porte:"
+
+msgid "\"The wardrobe is stuffy, isn't it? You almost can't breathe in there."
+msgstr "\"C'est étouffant dans une armoire, non? On peut à peine respirer là-dedans."
+
+msgid "You almost stopped breathing. Take a deep breath, Lacie.\""
+msgstr "Tu as failli arrêter de respirer, Lacie. Oublie pas d'inspirer et d'expirer.\""
+
+msgid "Open it?"
+msgstr "L'ouvrir?"
+
+msgid "A cold breeze blows from inside."
+msgstr "Un courant d’air froid en sort."
+
+msgid "There's a few clothes inside."
+msgstr "Il y a quelques vêtements à l’intérieur."

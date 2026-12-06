@@ -1,0 +1,195 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "I'm sorry for disturbing you."
+msgstr "Je suis désolée de te déranger."
+
+msgid "(She's crying...)"
+msgstr "(Elle pleure...)"
+
+msgid "How long has she been locked up in here?"
+msgstr "Depuis combien de temps elle est enfermée ici?"
+
+msgid "I don't know."
+msgstr "J'en sais rien."
+
+msgid "No hard feelings."
+msgstr "Pas de ressentiment."
+
+msgid "You're food, after all."
+msgstr "Tu n’es que de la nourriture, après tout."
+
+msgid "What are your thoughts?"
+msgstr "Qu’est-ce que tu en penses?"
+
+msgid "Go take a look."
+msgstr "Va jeter un œil."
+
+msgid "Psst..."
+msgstr "Psst..."
+
+msgid "Over here."
+msgstr "Par ici."
+
+msgid "A small toy."
+msgstr "Un petit jouet."
+
+msgid "..."
+msgstr "..."
+
+msgid "Is that... Miss Knives?"
+msgstr "Est-ce que c’est… Miss Knives?"
+
+msgid "Is this what she actually looks like..?"
+msgstr "Elle ressemble vraiment à ça…?"
+
+msgid "Whoa."
+msgstr "Woah."
+
+msgid "She looks like a used napkin."
+msgstr "On dirait une serviette déjà utilisée."
+
+msgid "It looks like this gate could be opened. Open it?"
+msgstr "On dirait que ce portail peut s’ouvrir. L’ouvrir?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "You're... Spider?"
+msgstr "Tu es...Spider?"
+
+msgid "Good work back there. Didn't think you'd actually do it."
+msgstr "Tu as bien bossé, là-bas. Je pensais pas que t'y arriverais."
+
+msgid "It feels good to see this place again."
+msgstr "C'est sympa de revoir cet endroit."
+
+msgid "How's this good? You're locked up."
+msgstr "Pourquoi ça serait sympa? Tu es enfermé."
+
+msgid "I don't need much to be content."
+msgstr "Je n'ai pas besoin de grand-chose pour être heureux."
+
+msgid "My cell neighbor keeps me entertained."
+msgstr "Ma voisine de cellule m'aide à rester debout."
+
+msgid "...?"
+msgstr "...?"
+
+msgid "You mean Miss Knives...?"
+msgstr "Tu veux parler de Miss Knives...?"
+
+msgid "About Miss Knives..."
+msgstr "En parlant de Miss Knives..."
+
+msgid "Are you surprised?"
+msgstr "Tu es surprise?"
+
+msgid "Well... kind of."
+msgstr "Bah… un peu."
+
+msgid "She's seen better days."
+msgstr "Elle a vu de meilleurs jours."
+
+msgid "But she'll be fine. She's just like a spider."
+msgstr "Mais elle s’en sortira. Elle ressemble à une araignée."
+
+msgid "After a little while, she'll make a new web and entangle everyone in it again."
+msgstr "Elle finira par tisser une nouvelle toile et piéger tout le monde dedans."
+
+msgid "I'm curious to see what it will look like next time."
+msgstr "J’ai hâte de voir à quoi ressemblera, la prochaine."
+
+msgid "Huh."
+msgstr "Mhh."
+
+msgid "I see..."
+msgstr "D'accord..."
+
+msgid "Besides. She does get a visitor every so often."
+msgstr "En plus, elle a le droit à une petite visite de temps en temps."
+
+msgid "Really?"
+msgstr "Ah bon?"
+
+msgid "Yes. An intriguing one by the name of Red."
+msgstr "Oui. Quelqu’un d’intriguant, qui s’appelle Red."
+
+msgid "...!"
+msgstr "...!"
+
+msgid "Don't look so excited."
+msgstr "Ne sois pas trop emballée."
+
+msgid "Red won't be back here anytime soon."
+msgstr "Red ne reviendra pas de si tôt."
+
+msgid "I see."
+msgstr "Je vois."
+
+msgid "Is Red the lighthouse person?"
+msgstr "Red c'est la personne du phare?"
+
+msgid "Yes..."
+msgstr "Oui..."
+
+msgid "Ah, damn."
+msgstr "Ah, mince."
+
+msgid "Interesting."
+msgstr "Intéressant."
+
+msgid "If the lighthouse is what you're searching for, perhaps this is of use to you."
+msgstr "Si tu cherches le phare, ça pourrait t’être utile."
+
+msgid "Is this... a doorknob to the lighthouse?"
+msgstr "C’est… la poignée de porte du phare?"
+
+msgid "What remains of it."
+msgstr "Ce qu'il en reste."
+
+msgid "That's fine, I... I think I know how to fix it."
+msgstr "Ça ira. Je… je pense savoir comment le réparer."
+
+msgid "This is a big help, Spider."
+msgstr "Ça m'aide énormément Spider."
+
+msgid "Thank you. I appreciate it, even if it's broken."
+msgstr "Merci beaucoup. Même cassé, ça me fait super plaisir."
+
+msgid "Then consider our debts settled."
+msgstr "Dans ce cas, considère que nos dettes sont réglées."
+
+msgid "Spider seems at peace in its cell."
+msgstr "Spider a l’air en paix dans sa prison."
+
+msgid "Crayons and children's drawings."
+msgstr "Des crayons et des dessins d’enfants."
+
+msgid "Denomination: G8. Potential: Questionable. Training interrupted."
+msgstr "Dénomination: G8. Potentiel: Discutable. Entraînement interrompu."
+
+msgid "Requesting installation of an anti-distortion field."
+msgstr "Requête pour l’installation d’un champ antidistorsion."
+
+msgid "An old, crusty pillow."
+msgstr "Un vieil oreiller crasseux."
+
+msgid "Denomination: G11. Potential: High. Training ongoing."
+msgstr "Dénomination :G11. Potentiel: Élevé. Entraînement en cours."
+
+msgid "A set of four toy plants."
+msgstr "Un lot de quatre plantes en jouets."

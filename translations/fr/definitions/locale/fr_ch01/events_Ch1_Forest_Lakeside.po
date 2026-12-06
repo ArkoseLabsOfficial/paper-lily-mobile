@@ -1,0 +1,183 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "....."
+msgstr "....."
+
+msgid "Let's get rid of some items..."
+msgstr "Je devrais me débarrasser de certaines choses..."
+
+msgid "(You got rid of some items.)"
+msgstr "(Tu t'es débarrassée de quelques objets.)"
+
+msgid "There's a bucket here."
+msgstr "Il y a un seau ici."
+
+msgid "Take ${item:ch1.bucket}?"
+msgstr "Prendre le ${item:ch1.bucket}?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "There are easier ways to fill a bucket with water."
+msgstr "Il y a plus simple pour remplir un seau d’eau."
+
+msgid "It doesn't want to go in there..."
+msgstr "Ça ne rentrera pas…"
+
+msgid "The fish is long dead. Putting it in water won't change that."
+msgstr "Ce poisson est mort depuis longtemps. Le mettre dans l’eau ne changera rien."
+
+msgid "The monster swims away after being splashed."
+msgstr "Le monstre s’éloigne à la nage après avoir été éclaboussé."
+
+msgid "That won't accomplish anything."
+msgstr "Ça ne servira à rien."
+
+msgid "I thought it hated water...?"
+msgstr "Je croyais qu’il détestait l’eau…?"
+
+msgid "Well, no... it's clearly swimming in the water just fine."
+msgstr "Alors, non… c'est clairement en train de nager dans l'eau."
+
+msgid "Maybe it's some different kind of water."
+msgstr "C’est peut-être un type d’eau différent."
+
+msgid "The monster stares at you without moving from its spot."
+msgstr "Le monstre te fixe sans bouger."
+
+msgid "No... what if something lives down there?"
+msgstr "Non… et si quelque chose vivait là-dessous?"
+
+msgid "I wouldn't want to drown it."
+msgstr "Je voudrais pas le noyer."
+
+msgid "A boat that has seen better days."
+msgstr "Un bateau qui a connu de meilleurs jours."
+
+msgid "It could probably take you north."
+msgstr "Il pourrait sans doute t’emmener vers le nord."
+
+msgid "Ideally, I'd like to have two paddles."
+msgstr "Ce serait bien si j'avais deux pagaies."
+
+msgid "I can't take it anywhere without paddles."
+msgstr "Je n'irais pas loin sans pagaies."
+
+msgid "Also..."
+msgstr "Et puis…"
+
+msgid "(What should I do?)"
+msgstr "(Je devrais faire quoi?)"
+
+msgid "Get on the boat"
+msgstr "Aller dans le bateau"
+
+msgid "Do not"
+msgstr "Ne pas y aller"
+
+msgid "What the heck is that thing...?"
+msgstr "C’est quoi ce truc…?"
+
+msgid "(Maybe I shouldn't get on while it's there...)"
+msgstr "(Je devrais peut-être pas monter tant qu’il est là…)"
+
+msgid "A puddle of what looks like blood."
+msgstr "Une flaque de ce qui ressemble à du sang."
+
+msgid "Did this thing just turn into blood...?"
+msgstr "Ça vient de se transformer en sang…?"
+
+msgid "A small burrow."
+msgstr "Un petit terrier."
+
+msgid "Reach inside?"
+msgstr "Aller à l’intérieur?"
+
+msgid "You can't feel anything special."
+msgstr "Tu ne ressens rien de spécial."
+
+msgid "A cage attached to a tree."
+msgstr "Une cage attachée à un arbre."
+
+msgid "It looks like I could put something inside."
+msgstr "On dirait que je peux mettre quelque chose dedans."
+
+msgid "A bunny stares at you from inside."
+msgstr "Un lapin te fixe depuis l’intérieur."
+
+msgid "The 5-coin fish rests inside. It's not even grilled."
+msgstr "Le poisson qui t'as coûté 5 pièces repose à l’intérieur. Il n’est même pas grillé."
+
+msgid "A pack of chips is inside."
+msgstr "Un paquet de chips est à l'intérieur."
+
+msgid "A chocolate bar is inside."
+msgstr "Le chocolat est à l'intérieur."
+
+msgid "(Take it back?)"
+msgstr "(Le reprendre?)"
+
+msgid "There's no need to push the cage into the water anymore."
+msgstr "Plus besoin de pousser la cage dans l’eau."
+
+msgid "(Push the cage into the water?)"
+msgstr "(Pousser la cage dans l'eau?)"
+
+msgid "(The monster seems to like what you put inside the cage.)"
+msgstr "(Le monstre à l'air d'aimer ce qu'il y a dans la cage.)"
+
+msgid "The cage is in the water."
+msgstr "La cage est dans l'eau."
+
+msgid "No need to mess with it anymore."
+msgstr "Plus la peine de s’en occuper maintenant."
+
+msgid "(Pull it back up?)"
+msgstr "(La remonter?)"
+
+msgid "A fishing rod."
+msgstr "Une canne à pêche."
+
+msgid "Try it?"
+msgstr "L'essayer?"
+
+msgid "A structure housing a lamp."
+msgstr "Une structure qui abrite une lampe."
+
+msgid "A crow standing on a rock."
+msgstr "Un corbeau debout sur un rocher."
+
+msgid "Is it waiting to take the boat?"
+msgstr "Est-ce qu’il attend de prendre le bateau?"
+
+msgid "Colorful logs sticking out of the water."
+msgstr "Des rondins colorés dépassent de l’eau."
+
+msgid "Despite your best efforts, you can't read the note from this side of the tree."
+msgstr "Malgré tous tes efforts, tu n’arrives pas à lire la note depuis ce côté de l’arbre."
+
+msgid "A note is attached to the tree. It says:"
+msgstr "Une note est accrochée à l’arbre. Il est écrit:"
+
+msgid ""
+"\"THE MONSTER\n"
+"LOVES MEAT\n"
+"HATES WATER\""
+msgstr ""
+"\"LE MONSTRE\n"
+"AIME LA VIANDE\n"
+"DÉTESTE L'EAU\""

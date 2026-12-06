@@ -1,0 +1,66 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "What seems like a trash bag."
+msgstr "Ça ressemble à un sac-poubelle."
+
+msgid "It has dust all over."
+msgstr "Il est recouvert de poussières."
+
+msgid "A wooden crate."
+msgstr "Une caisse en bois."
+
+msgid "A bus. It doesn't seem to have been used in a long time."
+msgstr "Un bus. Il n’a pas l’air d’avoir servi depuis longtemps."
+
+msgid "There's another bus stacked on top of it."
+msgstr "Un autre bus est empilé dessus."
+
+msgid "A broken bus is stacked on top of it."
+msgstr "Un bus cassé est empilé dessus."
+
+msgid "A keypad."
+msgstr "Un clavier."
+
+msgid "It doesn't seem to be working."
+msgstr "Il n’a pas l’air de fonctionner."
+
+msgid "Touch some buttons?"
+msgstr "Appuyer sur les boutons?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "The keypad does not respond in any way."
+msgstr "Le clavier ne réagit absolument pas."
+
+msgid "Looks like a mailbox."
+msgstr "On dirait une boîte aux lettres."
+
+msgid "There's no mail right now."
+msgstr "Il n’y a pas de courrier pour l’instant."
+
+msgid "A small light. It changes colors every few seconds."
+msgstr "Une petite lumière. Elle change de couleurs toutes les secondes."
+
+msgid "Strange street signs fill the walls."
+msgstr "D’étranges panneaux sont sur les murs."
+
+msgid "A garage door."
+msgstr "Une porte de garage."
+
+msgid "Can I get this open somehow?"
+msgstr "Il y a un moyen de l'ouvrir?"

@@ -1,0 +1,362 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "OH."
+msgstr "OH."
+
+msgid "A child."
+msgstr "Un enfant."
+
+msgid "A child is in my gallery. But my gallery is closed. So how can a child be in my gallery?"
+msgstr "Un enfant est dans ma galerie. Mais elle est fermée normalement... Comment il a fait pour arriver dans ma galerie?"
+
+msgid "Atrocious."
+msgstr "Atroce."
+
+msgid "Smells like..."
+msgstr "Ça sent..."
+
+msgid "..."
+msgstr "..."
+
+msgid "GARBAGE."
+msgstr "DES DÉCHETS."
+
+msgid "What? That's not true..."
+msgstr "Quoi? Ah bon..."
+
+msgid "Who is this child?"
+msgstr "Qui est cet enfant?"
+
+msgid "My name is Lacie."
+msgstr "Je m'appelle Lacie."
+
+msgid "(Wait... I shouldn't give out my name like that to demons!)"
+msgstr "(Attends... Je ne devrais pas donner mon nom comme ça à un démon!)"
+
+msgid "Lacie..."
+msgstr "Lacie..."
+
+msgid "(Did he figure out I'm human...?)"
+msgstr "(Il a remarqué que j'étais humaine...?)"
+
+msgid "So..."
+msgstr "Euh..."
+
+msgid "What is your name?"
+msgstr "Comment vous vous appelez?"
+
+msgid "What's under that drape?"
+msgstr "Qu'est-ce qu'il y a en dessous de ce rideau?"
+
+msgid "You seem better now."
+msgstr "Vous avez l'air d'aller mieux."
+
+msgid "You're dropping a lot of flowers."
+msgstr "Vous laissez tomber beaucoup de fleurs."
+
+msgid "Never mind"
+msgstr "Peu importe"
+
+msgid "Kett is what I am called."
+msgstr "Kett c'est comme ça que je m'appelle."
+
+msgid "Oh."
+msgstr "Oh."
+
+msgid "And who are you?"
+msgstr "Et toi tu es qui?"
+
+msgid "I... already told you my name."
+msgstr "Je.. Je vous ai déjà dit comment je m'appelle."
+
+msgid "(He forgot it...? Maybe that's a good thing.)"
+msgstr "(Il l'a oublié..? C'est peut-être une bonne chose.)"
+
+msgid "Please excuse me. I have no use for meaningless information in my mind."
+msgstr "Je m'excuse. Je n'ai que faire des informations dénuées de sens dans mon esprit."
+
+msgid "No... that's okay."
+msgstr "Hein? Non… Ça va ce n'est pas grave."
+
+msgid "A commission."
+msgstr "Une commande."
+
+msgid "I have been stuck, blocked, uninspired, you could say."
+msgstr "On peut dire que j’étais coincé, bloqué… sans inspiration."
+
+msgid "FOR AGES."
+msgstr "DEPUIS DES LUSTRES."
+
+msgid "Everything I made..."
+msgstr "Tout ce que j'ai fait ressemble à..."
+
+msgid "But now suddenly I feel..."
+msgstr "Mais d'un seul coup je me sens..."
+
+msgid "Awaken."
+msgstr "Réveillé."
+
+msgid "You seemed very um...crazy...a while ago."
+msgstr "Vous aviez l’air euh... un peu fou... tout à l’heure."
+
+msgid "Ah, sleep deprivation."
+msgstr "Ah, le manque de sommeil."
+
+msgid "I feel that."
+msgstr "Je comprends."
+
+msgid "HOWEVER, AN ANGEL delivered salvation to me."
+msgstr "EN TOUT CAS, UN ANGE m’a offert un salut."
+
+#, fuzzy
+msgid "I brought you that."
+msgstr "Je t'ai rapporté ça."
+
+msgid "IF I COULD FIND THIS ANGEL, well, they would be humbly welcomed into my gallery, for no fee."
+msgstr "SI JE POUVAIS TROUVER CET ANGE, il serait humblement accueilli dans ma galerie, sans avoir à payer pour y entrer."
+
+msgid "It was me."
+msgstr "C'était moi."
+
+msgid "BUT ALAS."
+msgstr "MAIS, HÉLAS."
+
+msgid "They are the fruit of my inspiration."
+msgstr "Ils sont le fruit de mon inspiration."
+
+msgid "I picked up some of your inspiration, I hope you don't mind."
+msgstr "J’ai pris un peu de votre inspiration… j’espère que cela ne vous dérange pas."
+
+msgid "Your inspiration is all over the floor."
+msgstr "Votre inspiration est partout sur le sol."
+
+msgid "What is that commission about?"
+msgstr "C'est une commission par rapport à quoi?"
+
+msgid "I keep my business matters private."
+msgstr "Mes affaires restent privées."
+
+msgid "Can I commission you for a piece?"
+msgstr "Puis-je vous passer une commande?"
+
+msgid "Of course. You may add your name to my waiting list."
+msgstr "Bien sûr. Je peux ajouter ton nom sur la liste d'attente."
+
+msgid "...Never mind then."
+msgstr "...Peu importe dans ce cas."
+
+msgid "Where is it?"
+msgstr "Où est cette liste?"
+
+msgid "On the wall."
+msgstr "Sur le mur."
+
+msgid "Why don't you make anything colorful?"
+msgstr "Pourquoi vous ne faites pas quelque chose de plus colorée?"
+
+msgid "Color....ful..?"
+msgstr "Colo...rée..?"
+
+msgid "What ever do you mean?"
+msgstr "Que veux-tu dire par là?"
+
+msgid "Well...all of your...art...is blue or grey."
+msgstr "Eh bien…toutes vos…œuvres d'arts…sont bleues ou grises."
+
+msgid "Blue...? Grey...?"
+msgstr "Bleues..? Grises...?"
+
+msgid "(He seems really perplexed.)"
+msgstr "(Il a l'air vraiment confus.)"
+
+msgid "What did you smell on me earlier?"
+msgstr "Vous avez senti quoi sur moi tout à l'heure?"
+
+msgid "I don't recall the event you're referring to."
+msgstr "Je ne me souviens pas à quoi tu fais référence."
+
+msgid "Because you don't keep meaningless information in your mind?"
+msgstr "Parce que vous ne gardez pas \"d'informations dénuées de sens\" dans votre esprit? C'est ça?"
+
+msgid "Yes, how did you know?"
+msgstr "Oui, comment tu sais?"
+
+msgid "Just a feeling."
+msgstr "Je m'en doutais, un peu."
+
+msgid "Of course.. the patterns must match on each limb."
+msgstr "Bien sûr… Les motifs doivent correspondre à chaque membre."
+
+msgid "But how shall I go about it...?"
+msgstr "Comment je vais m'y prendre..?"
+
+msgid "Kett seems to be concentrated."
+msgstr "Kett à l'air super concentré."
+
+msgid "There's someone there. Grab their attention?"
+msgstr "Il y a quelqu'un ici. Attirer son attention?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "!!!"
+msgstr "!!!"
+
+msgid "He seems to be asleep."
+msgstr "Il a l'air d'être endormi."
+
+msgid "I'd really rather not bother him..."
+msgstr "Je ne devrais vraiment pas le déranger..."
+
+msgid "This isn't the time for that."
+msgstr "Ce n'est pas le moment pour ça."
+
+msgid "This is from the lighthouse."
+msgstr "Ça vient du phare."
+
+msgid "Garbage."
+msgstr "Des déchets."
+
+msgid "Huh? Really?"
+msgstr "Hein? Sérieux?"
+
+msgid "It sickens me."
+msgstr "Ça m'écœure."
+
+msgid "Do you know where the lighthouse is?"
+msgstr "Saviez-vous où se trouve le phare?"
+
+msgid "Begone, child."
+msgstr "Va t'en, enfant."
+
+msgid "...Guess not."
+msgstr "...Je suppose que non."
+
+msgid "This candle looks familiar to me. How curious."
+msgstr "Cette bougie m'a l'air familière. C'est curieux."
+
+msgid "What is that garbage smell?"
+msgstr "Quelle est cette odeur de détritus?"
+
+msgid "You may keep that. It is little more than garbage to me."
+msgstr "Tu devrais les garder. C'est quelque chose d'un peu plus spécial qu'un déchet pour moi."
+
+msgid "A rock. It's carving is skillful."
+msgstr "Une pierre. Sa sculpture est magnifique."
+
+msgid "Could there be another artist out there...?"
+msgstr "Peut-être qu'il y a d'autres artistes ici...?"
+
+msgid "No. Impossible."
+msgstr "Non. Impossible."
+
+msgid "(He ate it!?)"
+msgstr "(Il l'a mangé!?)"
+
+msgid "This tool is not well suited for carving."
+msgstr "Cet outil n'est pas très utile pour la sculpture."
+
+msgid "This is one of those things that isn't very interesting when seen from behind."
+msgstr "C'est l'un de ces objets qui ne sont pas très intéressants vus de dos."
+
+msgid "Blue paint."
+msgstr "Peinture bleue."
+
+msgid "A blank canvas. Paint something?"
+msgstr "Une toile noire. Peindre quelque chose?"
+
+msgid "What should I paint?"
+msgstr "Qu'est-ce que je devrais peindre?"
+
+msgid "A blue butterfly"
+msgstr "Un papillon bleu"
+
+msgid "A self-portrait"
+msgstr "Un auto-portrait"
+
+msgid "Hiro"
+msgstr "Hiro"
+
+msgid "A portrait of Kett"
+msgstr "Un portrait de Kett"
+
+msgid "A ghost"
+msgstr "Un fantôme."
+
+msgid "A dinosaur"
+msgstr "Un dinosaure"
+
+#, fuzzy
+msgid "Show drawing here"
+msgstr "Montrer le dessin ici"
+
+msgid "It's the painting I made. Kett will probably trash it soon enough."
+msgstr "C'est la peinture que j'ai faite. Kett va probablement la jeter bientôt."
+
+msgid "Pick up ${item:ch1.kett_flower}?"
+msgstr "Prendre ${item:ch1.kett_flower}?"
+
+msgid "A waiting list. It has over a hundred names on it."
+msgstr "Une liste d'attente. Il y a une centaine de nom dessus."
+
+msgid "...Never mind."
+msgstr "...Peu importe."
+
+msgid "A painting of some landscape."
+msgstr "Une peinture d'un paysage."
+
+msgid "There must be a huge sculpture hidden under this drape."
+msgstr "Il doit sûrement y avoir une sculpture cachée en dessous du drap."
+
+msgid "Check under the drape?"
+msgstr "Regarder sous le drap?"
+
+msgid "It looks like an unfinished sculpture of a lady. She looks like she's made of porcelain."
+msgstr "On dirait que c'est une sculpture d'une femme a moitié fini peut-être en porcelaine."
+
+msgid "There's a sculpture of a lady under this drape."
+msgstr "Il y a une sculpture d'une femme sous le drap."
+
+msgid "A tall vase."
+msgstr "Un grand vase."
+
+msgid "Reach inside?"
+msgstr "Mettre la main à l'intérieur?"
+
+msgid "There's nothing inside."
+msgstr "Il n'y a rien à l'intérieur."
+
+msgid "A small art piece."
+msgstr "Une petite œuvre d'art."
+
+msgid "A weird thing."
+msgstr "Un truc étrange."
+
+msgid "What... is this?"
+msgstr "C'est quoi… ça?"
+
+msgid "A twisty pot."
+msgstr "Un pot tordu."
+
+msgid "A broken pot."
+msgstr "Un pot cassé."
+
+msgid "It looks like a dinosaur."
+msgstr "Ça ressemble à un dinosaure."
+
+msgid "A small dinosaur."
+msgstr "Un petit dinosaure."

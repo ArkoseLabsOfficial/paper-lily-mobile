@@ -1,0 +1,96 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "..."
+msgstr "..."
+
+msgid "There's no one behind the window."
+msgstr "Il n’y a personne derrière la fenêtre."
+
+msgid "Ads. Don't acknowledge them."
+msgstr "Des pubs. Il ne faut pas prêter attention à ça."
+
+msgid "It says \"No cutting in line.\""
+msgstr "Il est écrit \"Ne pas couper la file.\""
+
+msgid "Cutting in front of who? There's nobody here!"
+msgstr "Couper devant qui? Il y a vraiment personne ici!"
+
+msgid "Looks like ticket prices."
+msgstr "On dirait les prix des billets."
+
+msgid "A regular ticket is 20 coins."
+msgstr "Un ticket simple vaut 20 pièces."
+
+msgid "...That's a lot of coins... for me at least."
+msgstr "…C'est beaucoup de pièces...En tout cas pour moi."
+
+msgid "A number dispenser."
+msgstr "Un distributeur de numéros."
+
+msgid "It looks like the numbers ran out, though."
+msgstr "Mais il n'y a plus de numéros à l'intérieur."
+
+msgid "A half-withered plant."
+msgstr "Une plante à moitié fanée."
+
+msgid "A dead plant."
+msgstr "Une plante morte."
+
+msgid "A trash can."
+msgstr "Une poubelle."
+
+msgid "It's missing the pedal thingy, so you can't open it to check the contents."
+msgstr "Il manque la pédale, donc tu ne peux pas vérifier son contenu."
+
+msgid "Touching the lid with your bare hands is out of the question."
+msgstr "Toucher le couvercle avec les mains nues est hors de question."
+
+msgid "A coin-operated vending machine. It says \"OUT OF ORDER\"."
+msgstr "Un distributeur, Il est écrit \" HORS SERVICE\"."
+
+msgid "Insert a coin anyways?"
+msgstr "Mettre une pièce?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "The machine took the coin, but nothing's happening."
+msgstr "La machine a prit ta pièce, mais rien ne s'est passé."
+
+msgid "A coin-eating, evil vending machine."
+msgstr "Un distributeur du démon qui mange les pièces."
+
+msgid "What should I do, put another coin?"
+msgstr "Je dois faire quoi, mettre une autre pièce?"
+
+msgid "This upsets me..."
+msgstr "Je ne veux vraiment pas faire ça..."
+
+msgid "A coin-swallowing, useless vending machine."
+msgstr "Un distributeur inutile qui avale les pièces."
+
+msgid "Kick it?"
+msgstr "Frapper dessus?"
+
+msgid "Today, violence was the answer."
+msgstr "Aujourd'hui, la violence était la solution."
+
+msgid "A broken vending machine."
+msgstr "Un distributeur cassé."
+
+msgid "A coin-spitting vending machine that got what it deserved."
+msgstr "Un distributeur qui recrache les pièces et qui a eu ce qu’elle méritait."

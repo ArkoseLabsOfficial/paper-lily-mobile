@@ -1,0 +1,303 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "It makes me happy to see you carry your cellphone around."
+msgstr "Ça me fait plaisir que tu gardes ton téléphone sur toi."
+
+msgid "Because you're the one that got it for me?"
+msgstr "C'est parce que c'est toi qui me l'a offert?"
+
+msgid "That, but also..."
+msgstr "C'est vrai que ça me fait plaisir aussi, mais…"
+
+msgid "...how to put this..."
+msgstr "…comment dire..."
+
+msgid "It would be easy to forget it in a drawer if you don't have much use for it."
+msgstr "Ce serait facile de l’oublier si tu ne t’en sers pas."
+
+msgid "...At the very least, it makes for a good flashlight."
+msgstr "…Après, tu peux aussi l'utiliser comme lampe de poche."
+
+msgid "Right! What matters is that you carry it with you."
+msgstr "Ouais! Ce qui compte, c’est que tu l’aies avec toi."
+
+msgid "Yeah."
+msgstr "Ouais."
+
+msgid "You already have my number."
+msgstr "Tu as déjà mon numéro."
+
+msgid "Or are you showing me your wallpaper?"
+msgstr "Oh, tu veux juste me montrer ton fond d'écran?"
+
+msgid "Look."
+msgstr "Regarde."
+
+msgid "What's this?"
+msgstr "C'est quoi?"
+
+msgid "Apparently, it's my ticket back home."
+msgstr "Apparemment, c’est avec ça que je vais pouvoir rentrer à la maison."
+
+msgid "Really?"
+msgstr "Vraiment?"
+
+msgid "If this ritual ends up working..."
+msgstr "Si ce rituel fonctionne…"
+
+msgid "(...And this doorknob isn't just some online scam...)"
+msgstr "(…Et si ce n'est pas juste une arnaque…)"
+
+msgid "Then supposedly I can use this on a special door and it'll take me back home."
+msgstr "Alors, en théorie, si je l'utilise sur une porte spéciale ça me ramènera à la maison."
+
+msgid "Really?!"
+msgstr "Sérieux?!"
+
+msgid "Yeah, well, I wasn't going to do this ritual without a plan."
+msgstr "Ouais, enfin, j’allais pas faire ce rituel sans réfléchir."
+
+msgid "Thank goodness."
+msgstr "Heureusement."
+
+msgid "All of my pestering worked."
+msgstr "J’ai tellement insisté que tu as fini par m’écouter."
+
+msgid "Don't lose it!!"
+msgstr "Ne le perds pas hein!!"
+
+msgid "Of course."
+msgstr "Évidemment."
+
+msgid "(This should reassure him a bit.)"
+msgstr "(Ça devrait le rassurer un peu.)"
+
+msgid "(Reassurance complete. No need to bring this back up.)"
+msgstr "(Rassurance terminée. Pas besoin de revenir là-dessus.)"
+
+msgid "Are you going to try on makeup?"
+msgstr "Tu vas essayer de mettre du maquillage?"
+
+msgid "Or maybe..."
+msgstr "Ou peut-être que…"
+
+msgid "You want to put it on me???"
+msgstr "Tu veux m’en mettre???"
+
+msgid "...I was just showing you..."
+msgstr "...Je voulais juste te montrer…"
+
+msgid "Oh..."
+msgstr "Oh..."
+
+msgid "You sound almost... disappointed?"
+msgstr "Tu as presque l'air… déçue?"
+
+msgid "Do you need help putting lipstick on?"
+msgstr "Tu veux de l’aide pour mettre du rouge à lèvres?"
+
+msgid "I-I'm not using it!"
+msgstr "J-Je ne m’en sers même pas!"
+
+msgid "You do know that you're supposed to do that while the person is asleep, right?"
+msgstr "Tu sais que tu es censée faire ça pendant que la personne dort, hein?"
+
+msgid "You seemed so concentrated, I thought I could pull it off."
+msgstr "Tu avais l’air tellement concentré, je me suis dit que je pouvais tenter."
+
+msgid "I think I'll be locking my room tonight..."
+msgstr "Je crois que je vais fermer ma porte à clé ce soir…"
+
+msgid "Drawing on Hiro's face will have to wait."
+msgstr "Dessiner sur le visage de Hiro devra attendre."
+
+msgid "Lace, I don't know what you're planning with that,"
+msgstr "Lace, je ne sais pas ce que tu comptes faire avec ça,"
+
+msgid "but it's gonna be really hard to wash off."
+msgstr "mais ça va être super dur à nettoyer."
+
+msgid "Yeah... I'm aware."
+msgstr "Ouais… je sais."
+
+msgid "Um... do you need me to get up?"
+msgstr "Euh… tu veux que je me lève?"
+
+msgid "Are you painting this bench?"
+msgstr "Tu veux peindre ce banc?"
+
+msgid "N-no... sorry."
+msgstr "N-non désolée."
+
+msgid "Okay, turn around."
+msgstr "Okay, tourne toi."
+
+msgid "...Huh?"
+msgstr "...Hein?"
+
+msgid "You don't want me to tie your hair with the ribbon?"
+msgstr "Tu ne veux pas que j'attache ton ruban dans tes cheveux?"
+
+msgid "Oh! I forgot we used to do that."
+msgstr "Oh! J’avais oublié qu’on faisait ça avant."
+
+msgid "But I need it for something else, so no."
+msgstr "Mais j’en ai besoin pour autre chose, donc non désolée."
+
+msgid "Bummer!"
+msgstr "Tant pis!"
+
+msgid "Tying your hair will have to wait."
+msgstr "Attacher tes cheveux devra attendre."
+
+msgid "...This is...?"
+msgstr "...C'est...?"
+
+msgid "A rune, for the ritual."
+msgstr "Une rune, pour le rituel."
+
+msgid "Oh... It's just a rock with a greek letter?"
+msgstr "Oh… C’est juste un caillou avec une lettre grecque?"
+
+msgid "It's not greek, but yeah, more or less."
+msgstr "C’est pas grec, mais ouais, c'est un peu près ça."
+
+msgid "Interesting."
+msgstr "Intéressant."
+
+msgid "No reason to show him again."
+msgstr "Pas la peine de lui remontrer."
+
+msgid "The salt goes on the inside only..."
+msgstr "Le sel va uniquement à l’intérieur…"
+
+msgid "Oh...? Lacie is learning to cook?"
+msgstr "Oh…? Lacie apprend à cuisiner?"
+
+msgid "No, not yet."
+msgstr "Non, pas encore."
+
+msgid "Aww... It could've been fun!"
+msgstr "Aww… Ça aurait pu être sympa!"
+
+msgid "Maybe some other time."
+msgstr "Peut-être la prochaine fois."
+
+msgid "Hiro needs no further seasoning."
+msgstr "Hiro n’a pas besoin d’être assaisonné."
+
+msgid "My shoelaces! It's going to take ages to lace those back!"
+msgstr "Mes lacets! Ça va me prendre une éternité pour les remettre!"
+
+msgid "I'm sorry, it's necessary."
+msgstr "Désolée, mais j'en ai besoin."
+
+msgid "Those are my favorite, please don't lose them."
+msgstr "C’est mes préférés, les perds pas s'te plaît."
+
+msgid "Lucky shoes? Or lucky shoelaces?"
+msgstr "C'est tes chaussures porte-bonheur? Ou tes lacets porte-bonheur?"
+
+msgid "Lucky nothing if you lose them!!"
+msgstr "Porte-bonheur de rien du tout si tu les perds!!"
+
+msgid "I'll be careful!"
+msgstr "Je ferai attention!"
+
+msgid "Here, take a look at them one last time."
+msgstr "Tiens, regarde-les une dernière fois."
+
+msgid "Whaaat?"
+msgstr "Quoiiii?"
+
+msgid "I have to burn them for the ritual."
+msgstr "Je dois les brûler pour le rituel."
+
+msgid "Can't you use different ones?"
+msgstr "Tu ne peux pas en utiliser d’autres?"
+
+msgid "They have to be red, and worn by a dummy."
+msgstr "Nan, il faut qu'ils soit rouges, et déjà être portés par une andouille."
+
+msgid "There's no way it says that..."
+msgstr "C'est impossible que ça soit écrit ça..."
+
+msgid "Let's not tease him anymore."
+msgstr "Je vais arrêter de l'embêter."
+
+msgid "Are you learning how to sew?"
+msgstr "Tu apprends à coudre?"
+
+msgid "Not this year."
+msgstr "Pas cette année."
+
+msgid "I have a hole on this sweater you can practice on, you know."
+msgstr "Il y a un trou dans ce pull, tu peux t’entraîner dessus si tu veux."
+
+msgid "And risk damaging the kitty pattern even further?"
+msgstr "Et risquer d’abîmer encore plus le motif de chat?"
+
+msgid "I believe in you!"
+msgstr "Moi, je crois en toi!"
+
+msgid "Make me a new sweater or something."
+msgstr "Au pire, tu peux me faire un nouveau pull si tu as envie."
+
+msgid "This isn't yarn..."
+msgstr "Ce n'est pas de la laine, ça…"
+
+msgid "Hiro isn't here."
+msgstr "Hiro n’est pas là."
+
+msgid "A nice bench, isolated from the public gaze."
+msgstr "Un joli banc, à l’abri des regards."
+
+msgid "A bush."
+msgstr "Une buisson."
+
+msgid "A nice chair."
+msgstr "Une superbe chaise."
+
+msgid "Some pretty flowers are lined up on the sides."
+msgstr "De jolies fleurs sont alignées sur les côtés."
+
+msgid "A pond surrounded by flowers."
+msgstr "Un étang entouré de fleurs."
+
+msgid "I wish we had frogs here."
+msgstr "J’aimerais bien qu’on ait des grenouilles ici."
+
+msgid "Lamps that look a lot nicer at night."
+msgstr "Des lampes qui sont beaucoup plus belles la nuit."
+
+msgid "Another nice plant."
+msgstr "Encore une jolie plante."
+
+msgid "Some pretty flowers."
+msgstr "De jolies fleurs."
+
+msgid "A potted plant. This one is called Jacques."
+msgstr "Une plante dans un pot. Celle-là s'appelle Jacques."
+
+msgid "A potted plant."
+msgstr "Une plante."
+
+msgid "A potted plant. This one is called Lucardo."
+msgstr "Une plante dans un pot. Celle-là s'appelle Lucardo."
+
+msgid "A nice table."
+msgstr "Une très belle table."
+
+msgid "A tree."
+msgstr "Un arbre."

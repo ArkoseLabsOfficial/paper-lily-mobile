@@ -1,0 +1,1020 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "You're done."
+msgstr "C'est fini."
+
+msgid "Good work."
+msgstr "Bon travail."
+
+msgid "What now?"
+msgstr "Et maintenant?"
+
+msgid "Now, all of these objects need to be burned in the correct order."
+msgstr "Maintenant, il faut qu'on brûle tout les objets dans le bon ordre."
+
+msgid "What's the order?"
+msgstr "C'est quoi l'ordre?"
+
+msgid "That's for you to figure out. The hands over there might provide a clue."
+msgstr "C’est à toi de le trouver. Les mains là-bas pourraient te donner un indice."
+
+msgid "I see..."
+msgstr "Oh… d'accord..."
+
+msgid "Make sure you have a way to light the fireplace as well."
+msgstr "Assure toi aussi de trouver un moyen d'allumer la cheminée."
+
+msgid "Oh, that's true..."
+msgstr "Ah, c'est vrai..."
+
+msgid "(Are there any places I haven't checked yet...?)"
+msgstr "(Il y a encore beaucoup d'endroits que je n'ai pas fouillé…?)"
+
+msgid "Lastly... this whole thing tends to culminate with candles going out."
+msgstr "Dernière chose… l’histoire se finit quand les bougies s’éteignent."
+
+msgid "Therefore, if you see any candles, put them out."
+msgstr "Donc, si tu vois des bougies, éteins les."
+
+msgid "Understood."
+msgstr "Compris."
+
+msgid "One more thing."
+msgstr "Encore une chose."
+
+msgid "I couldn't help but notice how weak you look."
+msgstr "Je n’ai pas pu m’empêcher de remarquer à quel point tu à l'air faible."
+
+msgid "The challenges ahead might be beyond your capabilities."
+msgstr "Les épreuves à venir pourraient dépasser tes capacités."
+
+msgid "There's an object inside my old hiding spot that can help with that."
+msgstr "Il y a un objet dans mon ancienne cachette secrète qui pourrait t’aider."
+
+msgid "Spider is just dangling there."
+msgstr "Spider est suspendu là."
+
+msgid "Psst..."
+msgstr "Psst..."
+
+msgid "Over here."
+msgstr "Par ici."
+
+msgid "Here. On the wall."
+msgstr "Ici. Sur le mur."
+
+msgid "..."
+msgstr "..."
+
+msgid "Spider...?"
+msgstr "Spider...?"
+
+msgid "Yes."
+msgstr "Oui."
+
+msgid "Is that really you?"
+msgstr "C'est vraiment toi?"
+
+msgid "Huh... you really meant it when you said you talked to a spider."
+msgstr "Hein... tu étais vraiment sérieuse quand tu as dit que tu avais parlé à une araignée."
+
+msgid "He looked different last time, but it's still basically a spider."
+msgstr "Il est très différent de la dernière fois, mais c'est toujours une simple araignée."
+
+msgid "Oh. There's two of you now."
+msgstr "Oh. Vous êtes deux maintenant."
+
+msgid "Well, no matter."
+msgstr "Bon, c'est pas grave."
+
+msgid "You look... different."
+msgstr "Tu as l'air…. différent."
+
+msgid "...But I can't quite put my finger on it."
+msgstr "...Mais je n'arrive pas à mettre le doigt dessus."
+
+msgid "I don't appreciate your humor."
+msgstr "Ton humour ne me fait pas rire."
+
+msgid "Miss Knives discovered my hiding spot."
+msgstr "Miss Knives a découvert ma cachette secrète."
+
+msgid "She's not fond of my presence."
+msgstr "Elle ne supportait pas ma présence."
+
+msgid "So she turned me into... this."
+msgstr "Alors elle m'a transformé en… ça."
+
+msgid "It's pathetic."
+msgstr "C'est pathétique."
+
+msgid "Damn, she must have crazy powers."
+msgstr "Purée, elle doit avoir des pouvoirs de fou."
+
+msgid "Is she really that powerful?"
+msgstr "Elle est vraiment si puissante?"
+
+msgid "Not quite."
+msgstr "Pas autant que tu pourrais le penser."
+
+msgid "You both must have had some time to look around this place by now."
+msgstr "Je pense que vous avez eu le temps de fouiller cet endroit, non?..."
+
+msgid "You must have had some time to look around this place by now."
+msgstr "Je pense que tu as eu le temps de fouiller cet endroit, non?..."
+
+msgid "Did you figure out anything strange?"
+msgstr "Tu as trouvé quelque chose de bizarre?"
+
+msgid "You mean aside from... everything?"
+msgstr "Tu veux dire autre que… tout ça?"
+
+msgid "Kind of a tall order, pal."
+msgstr "C'est un peu difficile à trouver."
+
+msgid "...Well..."
+msgstr "...Ah..."
+
+msgid "The location of this house is strange."
+msgstr "Cette maison est dans un endroit étrange."
+
+msgid "The walls are filled with creepy paintings."
+msgstr "Les murs sont remplis de peintures flippantes."
+
+msgid "It's all very purple, I guess."
+msgstr "C'est très… violet? J'imagine."
+
+msgid "...Maybe humans are just slow."
+msgstr "Eh bien… peut-être que les humains sont simplement longs à la détente."
+
+msgid "None of what you're seeing is real."
+msgstr "Rien de ce que tu vois n'est vrai."
+
+msgid "Huh?"
+msgstr "Hein?"
+
+msgid "What?"
+msgstr "Quoi?"
+
+msgid "Miss Knives is a strange case."
+msgstr "Miss Knives est un cas étrange."
+
+msgid "She created this place out of her own desires."
+msgstr "Elle a créé cet endroit selon ses propres désirs."
+
+msgid "But the house doesn't actually exist."
+msgstr "Mais cette maison n'existe pas vraiment."
+
+msgid "Convenient."
+msgstr "Pratique ça."
+
+msgid "So then... it's an illusion?"
+msgstr "Alors… c'est juste une illusion?"
+
+msgid "To an extent, yes."
+msgstr "Pour faire court, oui."
+
+msgid "That's also why I look like this."
+msgstr "C'est aussi pour ça que je ressemble à ça."
+
+msgid "Miss Knives only sees what she wants to see."
+msgstr "Miss Knives ne voit que ce qu'elle a envie de voir."
+
+msgid "So she sees you as... a little spider on the wall?"
+msgstr "Donc elle te voit comme… une petite araignée sur un mur?"
+
+msgid "It would seem so."
+msgstr "On dirait que oui."
+
+msgid "I see."
+msgstr "Je vois."
+
+msgid "Then... to escape..."
+msgstr "Donc… pour s'échapper..."
+
+msgid "You have to break the illusion."
+msgstr "Il faut briser cette illusion."
+
+msgid "Remind her who she is."
+msgstr "Rappelle-lui qui elle est."
+
+msgid "Or rather... who she isn't."
+msgstr "Ou plutôt… qui elle n’est pas."
+
+msgid "That's where those objects you need to collect come into play."
+msgstr "C’est là que tes objets vont pouvoir servir."
+
+msgid "They seem to have some sort of connection to her memories."
+msgstr "On dirait qu'ils ont tous une sorte de connexion avec ses souvenirs."
+
+msgid "Once you find and unseal them all, come back and see me."
+msgstr "Une fois que tu les as tous trouvés et descellés, reviens me voir."
+
+msgid "If you need help with the burning order..."
+msgstr "Si tu as besoin d'aide sur comment brûler les objets dans l'ordre…."
+
+msgid "The painting with the hands might provide you with a hint."
+msgstr "La peinture avec les mains pourrait te donner un indice."
+
+msgid "That seems to be already unsealed."
+msgstr "Ça me semble déjà être descellé."
+
+msgid "You don't need to do anything else with it."
+msgstr "Tu n'as pas besoin de faire quoi que ce soit avec ça."
+
+msgid "(The hands reject the item... it needs to be unsealed first.)"
+msgstr "(Les mains rejettent l’objet… il doit être descellé d’abord.)"
+
+msgid "My mother got worse one day."
+msgstr "Un jour, l'état de ma mère a empiré."
+
+msgid "Father thinks she might die."
+msgstr "Mon père pensait qu'elle allait mourir."
+
+msgid "I don't want mom to die."
+msgstr "Je ne voulais pas que maman meurt."
+
+msgid "I brought her a cold compress to lower the fever."
+msgstr "Je lui ai rapporté une poche de glace pour baisser sa température."
+
+msgid "Mother always said that water provides the best healing."
+msgstr "Ma mère m'a toujours dit que l'eau était le meilleur des remèdes."
+
+msgid "That night, I said a prayer to try to help her."
+msgstr "Cette nuit-là, J'ai prié pour essayer de l'aider."
+
+msgid "I wished for her to get better, and I wished for our family to go back to normal, at least."
+msgstr "J'ai souhaité qu'elle aille mieux, et que notre famille redevienne comme avant."
+
+msgid "The [color=#90EE90]third blessing[/color] came as a surprise to everyone in the village."
+msgstr "La [color=#90EE90]troisième bénédiction[/color] a surpris tout le village."
+
+msgid "The morning after my prayer, my mother was out of bed, and cooking."
+msgstr "Le lendemain de ma prière, ma mère était sortie de son lit, et cuisinait."
+
+msgid "She said she felt much better, she even had strength to go to the market."
+msgstr "Elle disait qu'elle se sentait beaucoup mieux, et qu'elle avait assez de forces pour aller au marché."
+
+msgid "You see? The cold compress did the job!"
+msgstr "Tu vois? La poche de glace à fait son boulot!"
+
+msgid "Clean water is the purest thing we have."
+msgstr "L'eau fraîche est la chose la plus pure que nous avons."
+
+msgid "Are you sure you should be out of bed?"
+msgstr "Tu es sûre que tu ne devrais pas te reposer?"
+
+msgid "This is the best I've felt in years."
+msgstr "Je ne me suis jamais sentie aussi bien depuis des années."
+
+msgid "But... the doctor said..."
+msgstr "Mais… le docteur a dit..."
+
+msgid "I'm sure he was just wrong."
+msgstr "Je suis sûre qu'il s'est trompé."
+
+msgid "You know, medicine isn't always entirely accurate."
+msgstr "Tu sais, les médicaments sont pas toujours très fiables."
+
+msgid "No more than two days later, some adults knocked at the door."
+msgstr "Puis après pas moins de deux jours, des adultes ont toqué chez nous."
+
+msgid "They took my mother. They called her a witch."
+msgstr "Ils ont prit ma mère. Ils disaient que c’était une sorcière."
+
+msgid "They claimed she used her powers to get cured of a deadly illness."
+msgstr "Ils disaient qu’elle avait utilisé ses pouvoirs pour guérir d’une maladie mortelle."
+
+msgid "They said the village needs to be cleansed, and that witch hunts were important for this."
+msgstr "Ils disaient que le village devait être purifié, et que les chasses aux sorcières étaient nécessaires pour ça."
+
+msgid "The next day, my mother was burned at the stake."
+msgstr "Le jour d'après, ma mère a été brûlé vive sur le bûcher."
+
+msgid "Everyone watched, and everyone cheered, as she died slowly, for a sin she did not commit."
+msgstr "Tout le monde la regardait, applaudissait, alors qu'elle mourrait lentement, pour un crime qu'elle n'avait pas commit."
+
+msgid "This was the first time I wished that I couldn't see anymore."
+msgstr "C'était la première fois que je souhaitais ne plus jamais voir de ma vie."
+
+msgid "Have you somehow missed the large painting that's lacking eyes?"
+msgstr "Tu n'aurais pas vu une grande peinture sans yeux, par hasard?"
+
+msgid "The [color=#90EE90]fourth blessing[/color] was something I would never wish for."
+msgstr "La [color=#90EE90]quatrième bénédiction[/color] était quelque chose que je n’aurais pas voulu vivre."
+
+msgid "Give it back!"
+msgstr "Rends le moi!"
+
+msgid "How'd you get your hands on such an expensive-looking sketchbook, huh?"
+msgstr "Comment t’as mis la main sur un carnet de croquis aussi cher, hein?"
+
+msgid "Let's see..."
+msgstr "Voyons voir..."
+
+msgid "Stop! Just give it to me!"
+msgstr "Arrête! Rends le moi!"
+
+msgid "What the heck is this?"
+msgstr "C’est quoi ça…?"
+
+msgid "They flipped through the pages of my sketchbook, and their faces got an awful ghostly white."
+msgstr "Il a feuilleté quelques pages de mon carnet, et son visage est devenu blanc et affreux."
+
+msgid "Is she a witch?"
+msgstr "C'est une sorcière?"
+
+msgid "What are those?"
+msgstr "C'est quoi ces trucs?"
+
+msgid "I didn't draw that!"
+msgstr "Je n'ai pas dessiné ça!"
+
+msgid "Hey, I didn't know you were a witch."
+msgstr "Eh, je ne savais pas que t'étais une sorcière."
+
+msgid "I'm not!!!"
+msgstr "J'en suis pas une!!!"
+
+msgid "Pages and pages of creepy drawings."
+msgstr "Des pages et des pages de dessins flippants."
+
+msgid "What is this? Some kind of curse casting shit?"
+msgstr "Qu’est-ce que c’est? Un truc pour jeter une malédiction?"
+
+msgid "I didn't make them! I don't know where they came from!"
+msgstr "C'est pas moi qui les ai dessiné! Je sais pas d'où ils viennent!"
+
+msgid "It's the truth. Why didn't they believe me?"
+msgstr "C'est la vérité. Pourquoi tu ne me crois pas?"
+
+msgid "STOP! WHAT ARE YOU DOING?!?"
+msgstr "ARRÊTE! QU'EST CE QUE TU FAIS?!?"
+
+msgid "You're just a filthy witch!"
+msgstr "Tu n'es qu'une sale sorcière!"
+
+msgid "I'm reporting you, you won't be needing this!"
+msgstr "Je vais te dénoncer, tu n'aurais plus besoin de ça!"
+
+msgid "PLEASE DON'T BREAK IT!"
+msgstr "S'IL TE PLAÎT NE L'ARRACHE PAS!"
+
+msgid "You don't even need all of these colors."
+msgstr "De toute façon tu n'as pas besoin de voir toutes ces couleurs."
+
+msgid "Nothing but black."
+msgstr "Tu ne devrais voir rien d'autre que du noir."
+
+msgid "You were never supposed to see anything but darkness anyway."
+msgstr "Tu n'es même pas censée voir quoi que ce soit."
+
+msgid "Blind freak."
+msgstr "Grosse tarée aveugle."
+
+msgid "Please stop... Give them back..."
+msgstr "S'il te plaît arrête… Rends le moi..."
+
+msgid "Aww.. poor little crybaby."
+msgstr "Aww .. pauvre petit bébé."
+
+msgid "I'm gonna report you."
+msgstr "Je vais le dire que t'es une sorcière."
+
+msgid "Father will be so proud, I caught my own witch."
+msgstr "Mon père va être trop fier de moi, j'ai attrapé une sorcière."
+
+msgid "I'm not a witch..."
+msgstr "Je ne suis pas une sorcière…"
+
+msgid "I swear I'm not..."
+msgstr "Je promets que je n'en suis pas une..."
+
+msgid "No! Don't!!!! Please!!!"
+msgstr "Non! Non!!! S'il te plaît!!!"
+
+msgid "(Stop, please stop...)"
+msgstr "(Stop, pitié s'il te plaît...)"
+
+msgid "(Please stop...)"
+msgstr "(Pitié stop…)"
+
+msgid "(What did I do to you...?)"
+msgstr "(Qu'est ce que je t'ai fait...?)"
+
+msgid "(Please stop.......)"
+msgstr "(Non stop.......)"
+
+msgid "I hate them. I hate my life. Why is this happening to me?"
+msgstr "Je les déteste. Je déteste ma vie. Pourquoi c'est arrivé à moi?"
+
+msgid "Soon enough, the boy dropped the sketchbook."
+msgstr "Peu après, le garçon a laissé tomber le carnet de croquis."
+
+msgid "My eyes were focused on the crumpled pages of my sketchbook hitting the ground, so I didn't see it until someone screamed."
+msgstr "Mes yeux étaient fixés sur les pages froissées de mon carnet au sol, je n'ai pas vu ce qui se passait autour de moi jusqu'à ce que quelqu'un hurle."
+
+msgid "...!?"
+msgstr "...!?"
+
+msgid "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHHHHHHHHH!!!!"
+msgstr "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHHHHHHHHH!!!!"
+
+msgid "The boy's right leg twisted almost 360 degrees, as if it was some form of nightmarish witchcraft."
+msgstr "La jambe droite du garçon s’est tordue presque à 360 degrés, c’était flippant, comme un truc de sorcellerie."
+
+msgid "Then it twisted again."
+msgstr "Puis elle s’est tordue à nouveau."
+
+msgid "Something broke in his leg, and he fell down, writhing in pain."
+msgstr "Quelque chose s’est brisé dans sa jambe, et il s’est effondré, se tordant de douleur."
+
+msgid "I couldn't understand what I was seeing."
+msgstr "Je ne comprenais pas ce que je voyais."
+
+msgid "Y-you... what did you do to his leg?!?"
+msgstr "Qu-qu'est ce que tu as fais à sa jambe?!?"
+
+msgid "N-Nothing I didn't even touch him..."
+msgstr "R-Rien je ne l'ai même pas touché..."
+
+msgid "AAAAAAAAGGGHHHH! IT HURTS!!!!"
+msgstr "AAAAAAAAGGGHHHH! ÇA FAIT MAL!!!!"
+
+msgid "Call someone! We need help! HELP!!!"
+msgstr "Appelle quelqu'un! On a besoin d'aide! AU SECOURS!!!"
+
+msgid "YOU'RE A WITCH!! YOU'RE A WITCH!!!"
+msgstr "T'ES UNE SORCIÈRE!! T'ES UNE SORCIÈRE!!"
+
+msgid "I WILL DESTROY YOU!!!! YOU'LL BE BURNED!!!!"
+msgstr "JE VAIS TE TUER!!! ON VA TE BRÛLER VIVE!!!"
+
+msgid "................."
+msgstr "................."
+
+msgid "BURN IN HELL!!!"
+msgstr "BRÛLE EN ENFER!!!"
+
+msgid "The adults came and took him away."
+msgstr "Des adultes sont arrivés et l'ont amenés avec eux."
+
+msgid "When I finally lifted my gaze from the dirt below my fingers, Iris was standing in front of me."
+msgstr "Quand j’ai enfin levé les yeux de la terre sous mes doigts, Iris se tenait devant moi."
+
+msgid "My heart sank... Did she see what happened?"
+msgstr "Mon cœur s’est serré… Elle a vu ce qui s’est passé?"
+
+msgid "...A-Are you alright...?"
+msgstr "...T-Tu vas bien...?"
+
+msgid "............"
+msgstr "............"
+
+msgid "I-I... You didn't do that to his leg, right?"
+msgstr "J-je... C'est pas toi qui a fait ça à sa jambe, hein?"
+
+msgid "No! Of course I didn't!"
+msgstr "Non! J'ai rien fait!"
+
+msgid "O-Okay."
+msgstr "O-okay."
+
+msgid "...I... Why are you here?"
+msgstr "...Je… Pourquoi tu es ici?"
+
+msgid "Um... I came because... my parents said..."
+msgstr "Mh… Je suis venue parce que… mes parents m'ont dit..."
+
+msgid "...That I'm not allowed to see you anymore."
+msgstr "...Que je n'avais plus le droit de venir te voir."
+
+msgid "Take ${item:ch1.mk_jar} x3?"
+msgstr "Prendre le ${item:ch1.mk_jar} x3?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "You may use that on the canvas over there."
+msgstr "Tu peux utiliser ça sur la toile là-bas."
+
+msgid "That's the right idea, I think."
+msgstr "C'est la bonne chose à faire, je pense."
+
+msgid "What should I be doing with these?"
+msgstr "Je suis censée faire quoi avec ça?"
+
+msgid "They're probably related to that canvas over there."
+msgstr "C’est sans doute lié à l'autre toile là-bas."
+
+msgid "Maybe you use them to make paint."
+msgstr "Tu pourrais les utiliser pour faire de la peinture?..."
+
+msgid "That's the key to the bedroom."
+msgstr "C'est la clé de la chambre."
+
+msgid "Oh... I don't need this anymore."
+msgstr "Oh... Je n'en ai plus besoin."
+
+msgid "That's a key to the cages."
+msgstr "C'est la clé des cages."
+
+msgid "I see you don't need it anymore."
+msgstr "Je vois que tu n'en as plus besoin."
+
+msgid "I can take that off your hands."
+msgstr "Je vais t'en débarasser."
+
+msgid "Oh... I see."
+msgstr "Oh... okay."
+
+msgid "That's the key to this room."
+msgstr "C'est la clé de cette pièce."
+
+msgid "I shall get rid of it, given that you already made it in."
+msgstr "Je vais m’en occuper, puisque tu as déjà réussi à rentrer ici après tout."
+
+msgid "After the incident with that boy's leg, the authorities knocked at our door again."
+msgstr "Après l'incident avec le garçon, les autorités sont encore venus chez nous."
+
+msgid "\"Your daughter is a witch\" they said to my father."
+msgstr "Ils ont dit à mon père: “Votre fille est une sorcière”."
+
+msgid "They talked about how I hurt that boy, how my mother healed from a fatal illness, how my eyesight came back."
+msgstr "Ils ont parlé de la jambe cassé du garçon, de comment ma mère s'est soignée miraculeusement, et de ma vue qui est revenue."
+
+msgid "They told us both me and my father are accused of witchcraft."
+msgstr "Ils nous accusaient moi et mon père de sorcellerie."
+
+msgid "T-That's nonsense! What are you talking about??"
+msgstr "C-c'est insensé! De quoi vous parlez?"
+
+msgid "The whole family needs to be cleansed."
+msgstr "Toute votre famille doit être purifiée."
+
+msgid "Your daughter will be tried for witchcraft, and due to your ties to her, you will be as well."
+msgstr "Votre fille sera jugée pour sorcellerie, et à cause de votre lien avec elle, vous le serez aussi."
+
+msgid "H-Hold on... Wait... You've got it all wrong. She's not my daughter."
+msgstr "M-mais… Attendez… Vous vous trompez totalement. Ce n'est pas ma fille."
+
+msgid "I merely found her on the streets, she does not share my blood."
+msgstr "Je l'ai juste trouvé dans la rue, mon sang n'est pas en elle."
+
+msgid "(...Father...)"
+msgstr "(...Père...)"
+
+msgid "Take him."
+msgstr "Emmenez le."
+
+msgid "N-NO NO! PLEASE! I HAVE NOTHING TO DO WITH THIS!"
+msgstr "N-NON NON! S'IL VOUS PLAÎT JE N'AI RIEN À VOIR AVEC ÇA!"
+
+msgid "When the men walked in the house, my father ran towards the back door."
+msgstr "Quand les hommes sont entrés dans la maison, mon père a couru vers la porte de derrière."
+
+msgid "He was frantically bumping into the furniture to reach it."
+msgstr "Il fonçait dans les meubles pour pouvoir l'atteindre."
+
+msgid "Find the girl."
+msgstr "Trouvez la fille."
+
+msgid "And burn his body."
+msgstr "Et brûlez son corps."
+
+msgid "Burn the whole house, it's cursed."
+msgstr "Brûlez entièrement cette maison, elle doit être maudite."
+
+msgid "My father's blood ran down the hallway like a small river stream."
+msgstr "Le sang de mon père coulait dans le couloir comme un petit ruisseau."
+
+msgid "It seeped into the cracks of the broken floorboards."
+msgstr "Son sang se glissait entre les planches abîmées du parquet."
+
+msgid "This is all that boy's fault."
+msgstr "Et tout ça, c'était à cause de ce garçon."
+
+msgid "The prison cell was cold, and dark."
+msgstr "Ma cellule était gelée, et très sombre."
+
+msgid "There was nobody else there with me, except for the occasional rat."
+msgstr "Il n'y avait personne avec moi, sauf un petit rat."
+
+msgid "People always said rats are dirty and dangerous."
+msgstr "Les gens disent que les rats sont sales et assez dangereux."
+
+msgid "But at that moment, I appreciated the company."
+msgstr "Mais à ce moment là, j'étais contente d'en voir un."
+
+msgid "The adults told me my execution will be the following morning."
+msgstr "Des adultes m'ont dit que mon exécution se passerait le lendemain matin."
+
+msgid "They said I will be burned in order to purify the village."
+msgstr "Ils ont dit que je serais brûlée pour purifier le village."
+
+msgid "What does that even mean? Purify the village..."
+msgstr "Qu'est ce que ça veut dire? Purifier le village..."
+
+msgid "I was alone with my thoughts for what felt like hours before someone came by."
+msgstr "J'étais seule avec mes pensées pendant ce qui me paraissait être des heures avant que quelqu'un arrive."
+
+msgid "Hey..."
+msgstr "Hey..."
+
+msgid "Iris...?"
+msgstr "Iris...?"
+
+msgid "(Will I get out of here...??)"
+msgstr "(Est-ce que je vais sortir d’ici…??)"
+
+msgid "Um... listen... I'm so sorry...!"
+msgstr "Hum... écoute... Je suis vraiment désolée...!"
+
+msgid "...?"
+msgstr "...?"
+
+msgid "I-... I told my dad about everything..."
+msgstr "J-...j'ai tout raconté à mon père."
+
+msgid "What...?"
+msgstr "Quoi...?"
+
+msgid "(...No way...)"
+msgstr "(...Ce n'est pas possible...)"
+
+msgid "I... I thought if you might really be a witch, he could protect you...."
+msgstr "Je… Je pensais que si tu étais vraiment une sorcière, il aurait pu te protéger..."
+
+msgid "B-Because he knew we were friends!"
+msgstr "P-parce que il sait qu'on était amies!"
+
+msgid "I'm sorry... I did this...!"
+msgstr "Je suis désolée… d'avoir fait ça…!"
+
+msgid "I didn't know he would kill your dad... and... and you..."
+msgstr "Je ne savais pas qu'il allait tuer ton père… et…. et toi..."
+
+msgid "Please..."
+msgstr "S'il te plaît..."
+
+msgid "Please take this knife..."
+msgstr "S'il te plaît prends ce couteau..."
+
+msgid "P-please... please use it... before they kill you."
+msgstr "S-S'il te plaît… s'il te plaît utilise le… avant qu'ils ne te tuent."
+
+msgid "You'll be better off if you end it this way...!"
+msgstr "C'est mieux si tu meurs de cette façon…!"
+
+msgid "What's happening?"
+msgstr "Qu'est-ce qui se passe?"
+
+msgid "Why would she tell me something like this?"
+msgstr "Qu’est-ce qui lui prend de me dire quelque chose comme ça?"
+
+msgid "What's going on?"
+msgstr "Que se passe-t-il?"
+
+msgid "I-I love you and... father said burning is slow and painful...!!"
+msgstr "J-je t'aime et… mon père m'a dit que brûler était une façon de mourir lente et douloureuse..!"
+
+msgid "You're better off doing it this way..!"
+msgstr "Tu ferais mieux de mourir comme ça…!"
+
+msgid "....."
+msgstr "....."
+
+msgid "You're asking me to kill myself..?"
+msgstr "Tu me demandes de me suicider…?"
+
+msgid "Y-Yes... because... I still care about you...!"
+msgstr "O-Oui... car… tu comptes toujours beaucoup pour moi…!"
+
+msgid "Is this what you call... care?"
+msgstr "C'est ça que tu appelles… compter pour quelqu'un?"
+
+msgid "I didn't know that my vision would get blurry if I cry."
+msgstr "Je ne savais pas que ma vue devenait floue quand je pleurais."
+
+msgid "I need help with this."
+msgstr "J’ai besoin d’aide pour ça."
+
+msgid "Ah, this is a knife."
+msgstr "Ah, c'est un couteau."
+
+msgid "You might have to draw some blood to unseal it."
+msgstr "Tu vas sûrement devoir verser un peu de sang pour le desceller."
+
+msgid "Are you brave enough to cut yourself?"
+msgstr "Tu es assez courageuse pour te couper toute seule?"
+
+msgid "Why should I cut myself?"
+msgstr "Pourquoi je devrais me couper?"
+
+msgid "I don't see who else you could cut."
+msgstr "Je ne vois pas ce que tu veux couper d'autre."
+
+msgid "I could cut you instead."
+msgstr "Je peux te couper à ta place."
+
+msgid "You'll never aim properly."
+msgstr "Tu ne vas même pas savoir où te couper correctement."
+
+msgid "Your aim is terrible."
+msgstr "Ta précision pour ça est vraiment horrible."
+
+msgid "Perhaps there are advantages to being small after all."
+msgstr "En tout cas, il y a des avantages à être petite."
+
+msgid "You're not skilled enough for that."
+msgstr "Tu n'es pas assez douée pour ça."
+
+msgid "(The hands reject the item... they're scared of it.)"
+msgstr "(Les mains rejettent l’objet… elles en ont peur.)"
+
+msgid "That should serve you well in lighting the fireplace."
+msgstr "Ça devrait être utile pour allumer la cheminée."
+
+msgid "My life is below average."
+msgstr "Ma vie est misérable."
+
+msgid "I've been blind since I was a baby, so my parents thought of abandoning me."
+msgstr "Je suis aveugle depuis ma naissance, alors mes parents ont voulu m’abandonner."
+
+msgid "\"A blind child cannot help the family\" they said. \"Especially not a girl.\""
+msgstr "\"Un enfant aveugle ne va pas pouvoir nous aider\" disaient-ils. \"et encore moins une fille.\""
+
+msgid "But my mother says they loved me so much that they wanted to give me a chance."
+msgstr "Mais ma mère m'a dit qu’ils m’aimaient beaucoup et qu’ils voulaient me donner une chance."
+
+msgid "Right now, I manage just fine."
+msgstr "Aujourd’hui, je me débrouille très bien."
+
+msgid "I do my chores, I go to the market, I help with the vegetable garden."
+msgstr "Je fais mes corvées, je vais au marché, j’aide dans le potager."
+
+msgid "Mother is sick, so she's always in bed."
+msgstr "Maman est malade, c'est pour ça qu'elle reste au lit."
+
+msgid "The doctor says she might be like this for the rest of her life."
+msgstr "Le médecin dit qu’elle pourrait rester comme ça toute sa vie."
+
+msgid "Every day, I go meet my friend at the riverbank."
+msgstr "Tout les jours, j'allais voir mon amie près de la rivière."
+
+msgid "Iris is always talking excitedly about everything you could find outside of the village."
+msgstr "Iris parlait toujours avec enthousiasme de tout ce qu’on pourrait trouver en dehors du village."
+
+msgid "She makes the world sound so bright."
+msgstr "Elle rendait le monde si beau avec ces paroles."
+
+msgid "We made a deal, that when we turn 14, we'll run away together, and travel to mountains and seas."
+msgstr "On s’est promis qu’à nos 14 ans, on s’enfuirait ensemble pour aller en ville."
+
+msgid "But I was actually fine with a simple life. The bare minimum was enough, as long as I had Iris."
+msgstr "Mais en vérité, une vie simple m’allait très bien. Le strict minimum me suffisait, tant que Iris était avec moi."
+
+msgid "If there's one thing I wanted..."
+msgstr "S’il y avait une chose que je voulais…"
+
+msgid "It was just to be able to see her."
+msgstr "C'était de pouvoir la voir."
+
+msgid "The [color=#90EE90]first blessing[/color] changed the course of my life."
+msgstr "La [color=#90EE90]première bénédiction[/color] a changé le cours de ma vie."
+
+msgid "........."
+msgstr "........."
+
+msgid "I couldn't calm my breathing."
+msgstr "Je n’arrivais pas à calmer ma respiration."
+
+msgid "I woke up one morning and I could see."
+msgstr "Un matin, je me suis réveillée et je pouvais voir."
+
+msgid "I saw shapes, and colors, and my parents."
+msgstr "Je voyais des formes, des couleurs, et mes parents."
+
+msgid "I saw the broken dining table."
+msgstr "J’ai vu la table cassée de la salle à manger."
+
+msgid "I saw the weeds in the vegetable garden."
+msgstr "J’ai vu les mauvaises herbes dans le potager."
+
+msgid "I saw the chipped cup that I drank from."
+msgstr "J’ai vu la tasse abîmée dans laquelle je buvais."
+
+msgid "I saw my wrinkled clothes."
+msgstr "J’ai vu mes vêtements froissés."
+
+msgid "Despite not having much, they were the most beautiful things I laid my eyes on."
+msgstr "Même si je n’avais pas grand-chose, c'était ce qu’il y avait de plus beau à mes yeux."
+
+msgid "I couldn't say the same about my reflection."
+msgstr "Je ne pouvais pas en dire autant de mon reflet."
+
+msgid "(Have I always looked like this?)"
+msgstr "(J'ai toujours ressemblé à ça?)"
+
+msgid "(Were my eyes always so... bland?)"
+msgstr "(Mes yeux ont-ils toujours été aussi… ternes?)"
+
+msgid "(Was my hair always so... dull?)"
+msgstr "(Mes cheveux ont-ils toujours été aussi… fades?)"
+
+msgid "My parents gradually grew distant."
+msgstr "Mes parents sont devenus de plus en plus distants."
+
+msgid "People in the village stared at me, and whispered behind my back."
+msgstr "Les gens du village me fixaient et chuchotaient dans mon dos."
+
+msgid "Why did they seem scared of me?"
+msgstr "Pourquoi avaient-ils peur de moi?"
+
+msgid "Iris said she's a little nervous around me, but she was really happy that I got my eyesight."
+msgstr "Iris m'a dit qu’elle était un peu mal à l’aise avec moi, mais qu’elle était vraiment heureuse pour moi."
+
+msgid "She called it a miracle."
+msgstr "Elle m'a dit que c'était un miracle."
+
+msgid "My parents started avoiding me."
+msgstr "Mes parents ont commencé à m’éviter."
+
+msgid "When I spoke to them, they always tried to brush me away."
+msgstr "Quand je leur parlais, ils essayaient toujours de m’éloigner."
+
+msgid "The only times their tired eyes met mine, I only saw hatred in them."
+msgstr "Les rares fois où leurs yeux fatigués croisaient les miens, je ne voyais que de la haine dans leurs yeux."
+
+msgid "Did they always look at me this way?"
+msgstr "M'ont-ils toujours regardé de cette façon?"
+
+msgid "Hmmm..."
+msgstr "Hmmm..."
+
+msgid "Have you tried simply looking at it?"
+msgstr "Tu as essayé de simplement le regarder?"
+
+msgid "(The hands reject the item... it is irrelevant to them.)"
+msgstr "(Les mains rejettent l’objet… elles le trouvent sans importance.)"
+
+msgid "With your masterpiece complete, the canvas turns into a sketchbook."
+msgstr "Une fois ton chef-d’œuvre terminé, la toile se transforme en un carnet."
+
+msgid "The pigment doesn't stick on its own..."
+msgstr "Le pigment ne va pas se coller sans un peu d'aide…"
+
+msgid "You soak the rag in the pool..."
+msgstr "Tu trempes le chiffon dans la piscine…"
+
+msgid "It's already wet enough."
+msgstr "Il est déjà mouillé."
+
+msgid "A dry piece of cloth?"
+msgstr "Un morceau de tissu sec?"
+
+msgid "Try moisturizing it."
+msgstr "Essayer de le mouiller dans l'eau."
+
+msgid "The [color=#90EE90]second blessing[/color] came as a gift."
+msgstr "La [color=#90EE90]deuxième bénédiction [/color]est arrivée comme un cadeau."
+
+msgid "I always met Iris out by the river, and we sat and talked for hours."
+msgstr "J'allais toujours avec Iris au bord d'une rivière, puis on s'asseyait et on parlait pendant des heures."
+
+msgid "She told me all about the things I couldn't see."
+msgstr "Elle me parlait de beaucoup de choses que je ne pouvais pas voir."
+
+msgid "But it was different now."
+msgstr "Mais maintenant, tout était différent."
+
+msgid "She spoke with such happiness and excitement."
+msgstr "Elle avait l’air tellement heureuse en me parlant."
+
+msgid "I couldn't take my eyes off of her."
+msgstr "Je n’arrivais pas à la quitter des yeux."
+
+msgid "So to celebrate this miracle..."
+msgstr "Alors pour célébrer ton miracle..."
+
+msgid "I got you something!"
+msgstr "Je t'ai prit quelque chose!"
+
+msgid "For me?"
+msgstr "Pour moi?"
+
+msgid "Of course! Your eyes work now! It's amazing! We have to celebrate!"
+msgstr "Bien sûr! Il faut célébrer ça! Maintenant que tu peux voir! C'est tellement génial!"
+
+msgid "So... I stole this from my family..."
+msgstr "Donc pour toi… J'ai volé ça à ma famille..."
+
+msgid "But shh!"
+msgstr "Mais chuut!"
+
+msgid "Don't tell!"
+msgstr "Ne le dis à personne!"
+
+msgid "Wha-.."
+msgstr "Qu-.."
+
+msgid "Iris! A sketchbook and paints are... so expensive...!"
+msgstr "Iris! Un carnet et de la peinture… c'est super cher…!"
+
+msgid "H-How...? Why...?"
+msgstr "C-Comment...? Pourquoi...?"
+
+msgid "You always said you wanted to paint! I believe in you!"
+msgstr "Tu as toujours dit que tu voulais peindre! Je crois en toi!"
+
+msgid "I'm so excited to see what you'll come up with!"
+msgstr "J’ai trop hâte de voir ce que tu vas faire avec!"
+
+msgid "I couldn't believe it! My very own sketchbook and watercolors!"
+msgstr "Je n’arrivais pas à y croire! Mon propre carnet et mes aquarelles rien que pour moi!"
+
+msgid "There were so many things I could paint!"
+msgstr "Il y avait tellement de choses que je pouvais peindre!"
+
+msgid "Mother was always bedridden, so I made a habit of showing her my paintings."
+msgstr "Maman était toujours au lit, alors j’ai pris l’habitude de lui montrer mes peintures."
+
+msgid "I started with trees and objects."
+msgstr "J’ai commencé par des arbres et des objets."
+
+msgid "But I took a liking to portraits of people."
+msgstr "Mais ce que j'aimais le plus faire c'était le portrait des gens."
+
+msgid "They all have such distinct, beautiful faces."
+msgstr "Ils ont tous des visages si distincts et si beaux."
+
+msgid "After only 2 days, I had already made 8 portraits!"
+msgstr "Au bout de seulement deux jours, j’avais déjà fait huit portraits!"
+
+msgid "But when I flipped to the next page... a different kind of portrait filled the brown paper."
+msgstr "Mais quand j’ai tourné la page d'après… un autre genre de portrait remplissait le carnet de feuilles brunes."
+
+msgid "It was all painted in black, and it was twisted and scary."
+msgstr "Tout était peint en noir et les dessins étaient tordus, et terrifiants."
+
+msgid "I hadn't painted this..."
+msgstr "Ce n'était pas moi qui avait peint ce genre de chose..."
+
+msgid "I didn't even know who this person- or... creature, was."
+msgstr "Je ne savais même pas si ces dessins étaient des personnes humaines… ou non."
+
+msgid "Every morning after that, I found new distorted portraits in the pages, but I never remembered painting them."
+msgstr "Chaque matin après ça, je trouvais de nouveaux portraits déformés dans mon carnet, mais je ne me rappelais jamais les avoir peints."
+
+msgid "A bookshelf full of coloring books, and other children's books."
+msgstr "Une étagère remplie de livres de coloriage et d’histoires pour enfants."
+
+msgid "A bookshelf full of books about painting."
+msgstr "Une étagère pleine de livres qui parlent de peinture."
+
+msgid "One of them stands out. Read a passage?"
+msgstr "L’un d’eux sort du lot. Lire un passage?"
+
+msgid "\"Should a merchant not be available in your region, it is always possible to create your own paint by mixing pigments with water.\""
+msgstr "\"Si aucun marchand n’est disponible dans votre région, il est toujours possible de créer votre propre peinture en mélangeant des pigments avec de l’eau.\""
+
+msgid "There's something covered with a drape."
+msgstr "Il y a quelque chose recouvert d’un drap."
+
+msgid "Remove the drape?"
+msgstr "Enlever le drap?"
+
+msgid "Looks like a flat, black square."
+msgstr "On dirait un carré noir et plat."
+
+msgid "Take it with you?"
+msgstr "Le prendre avec toi?"
+
+msgid "...It's too large and heavy to carry around."
+msgstr "...C’est trop grand et trop lourd pour que je puisse faire ça."
+
+msgid "A crow stands at the edge of the pool."
+msgstr "Un corbeau se tient au bord de la piscine."
+
+msgid "A painting with two protruding hands expecting something."
+msgstr "Un tableau avec deux mains qui dépassent, comme si elles attendaient quelque chose."
+
+msgid "Looks like I can place something on these hands..."
+msgstr "On dirait que je peux poser un objet dans ces mains…"
+
+msgid "A small pool. The water looks clean."
+msgstr "Une petite piscine. L'eau à l'air propre."

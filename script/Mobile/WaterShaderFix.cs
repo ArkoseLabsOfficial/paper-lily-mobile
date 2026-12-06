@@ -135,7 +135,9 @@ namespace LacieEngine.Mobile
 							int x0 = Mathf.Min(10, img.GetWidth() - 1);
 							int x1 = Mathf.Min(100, img.GetWidth() - 1);
 							int y1 = img.GetHeight() > 1 ? 1 : 0;
+							img.Lock();
 							info += $" px10={img.GetPixel(x0, 0)} px100={img.GetPixel(x1, y1)}";
+							img.Unlock();
 						}
 						else
 						{

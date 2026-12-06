@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "A note details how to unclog some pipes..."
+msgstr "Une note qui explique comment déboucher les canalisations..."
+
+msgid "...but you have bigger problems right now."
+msgstr "...mais tu as des problèmes bien plus urgents pour l’instant."
+
+msgid "A shrine of some sorts."
+msgstr "Un genre de sanctuaire."
+
+msgid "There's no longer a goldfish inside the bowl."
+msgstr "Il n’y a plus de poisson dans le bocal."
+
+msgid "The goldfish sits unmoving at the bottom of the bowl."
+msgstr "Le poisson est immobile au fond du bocal."
+
+msgid "The water has turned blood red."
+msgstr "L’eau a viré au rouge sang."

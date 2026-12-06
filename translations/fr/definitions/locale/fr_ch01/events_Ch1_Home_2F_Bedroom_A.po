@@ -1,0 +1,284 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "As I thought... the internet is not working."
+msgstr "Comme prévu, pas de réseau."
+
+msgid "Thankfully, I saved that post as a PDF."
+msgstr "Heureusement pour moi, je l'ai gardé en PDF."
+
+msgid "\"What to do if you mess up bus ritual\""
+msgstr "\"Que faire si vous ratez le rituel du bus\""
+
+msgid ""
+"[color=green]spikyTrap2, 1 year ago[/color]\n"
+"i was about to do the bus ritual, and saw that there are no clues about what to do if the bus doesnt come or something"
+msgstr ""
+"[color=green]spikyTrap2, il y a 1 an[/color]\n"
+"j’allais faire le rituel du bus, et j’ai vu qu’y a aucun indice sur quoi faire si le bus vient pas ou un truc comme ça"
+
+msgid "someone here said that leaving a ritual half-done can be rly bad, so i'm just asking to be safe"
+msgstr "quelqu’un ici a dit que laisser un rituel à moitié fini peut être vrmt dangereux, donc je demande juste pour être sûr"
+
+msgid ""
+"[color=green]miko_baby, 1 year ago[/color]\n"
+"I don't guarantee this will work, as I haven't personally tried the bus ritual. But! My family works at a shrine so I have some experience with banishing spirits. The steps should be:"
+msgstr ""
+"[color=green]miko_baby, il y a 1 an[/color]\n"
+"Je garantis pas que ça peut marcher, j’ai jamais essayé ce rituel là. Mais! Ma famille bosse dans un sanctuaire donc j’ai un peu d’expérience pour chasser les esprits et tout ça. Les étapes devraient être:"
+
+msgid ""
+"1) Untie the red string or thread or whatever you used from the phone.\n"
+"2) Take a whole bunch of salt, any salt, and pour it in front of any exit doors of your home (indoors)."
+msgstr ""
+"1) Détache le fil rouge (ou la ficelle, peu importe ce que tu as utilisé) du téléphone.\n"
+"2) Prends une bonne quantité de sel, n’importe quel sel et verse-le devant toutes les portes de sortie de ta maison (à l’intérieur)."
+
+msgid ""
+"Make sure to pour salt on EVERY exit (windows aren't necessary though).\n"
+"That's all! Hope this helps!"
+msgstr ""
+"Assure-toi de verser du sel devant CHAQUE sortie (pas besoin de faire ça pour les fenêtres).\n"
+"C’est tout! J’espère que ça aidera!"
+
+msgid ""
+"[color=green]spikyTrap2, 1 year ago[/color]\n"
+"thanks!"
+msgstr ""
+"[color=green]spikyTrap2, il y a 1 an[/color]\n"
+"merci!"
+
+msgid "[User marked this thread as solved]"
+msgstr "[L’utilisateur a marqué cette discussion comme résolue]"
+
+msgid "In other words, remove the red string from the phone and scatter salt in front of the front door, the back door and the garage door."
+msgstr "En résumé, j'enlève le fil rouge du téléphone et je disperse du sel devant la porte d’entrée, la porte de derrière et la porte du garage."
+
+msgid "It sounds a little weak for a ritual but... it's better than nothing."
+msgstr "Ça paraît un peu léger pour un rituel, mais… c’est mieux que rien."
+
+msgid "I'd rather not change right now..."
+msgstr "Je préfère ne pas me changer maintenant…"
+
+msgid "My digital alarm clock."
+msgstr "Mon alarme."
+
+msgid "I'm so used to pushing snooze on this thing-"
+msgstr "Je suis trop habituée à repousser mon alarme avec ça-"
+
+msgid "I hope I don't do it again out of reflex and ruin the ritual."
+msgstr "J’espère que je ne vais pas le refaire et ruiner le rituel."
+
+msgid "Set it for midnight?"
+msgstr "Régler l'alarme?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "It's done."
+msgstr "C'est fait."
+
+msgid "It's set to ring at midnight."
+msgstr "J'ai mis une alarme pour minuit."
+
+msgid "My bed."
+msgstr "Mon lit."
+
+msgid "Go to sleep?"
+msgstr "Aller dormir?"
+
+msgid "There's something I need to tell Hiro first."
+msgstr "Il y a quelque chose que je dois dire à Hiro d'abord."
+
+msgid "I should take the stuff I left by the window, or I'm going to forget it here."
+msgstr "Je devrais prendre les affaires que j’ai laissées près de la fenêtre, sinon je vais encore les oublier ici."
+
+msgid "I need to finish cleaning up the ritual first..."
+msgstr "Je dois d'abord finir de nettoyer le rituel..."
+
+msgid "A book on the occult."
+msgstr "Un livre sur l'occulte."
+
+msgid "Read a passage?"
+msgstr "Lire un passage?"
+
+msgid "\"Salt is important when dealing with demons. For best results, a handful must be thrown at the target.\""
+msgstr "\"Le sel est important quand on a affaire à des démons. Pour de meilleurs résultats, il faut en jeter une poignée complète sur la cible.\""
+
+msgid "A bookshelf with school related books."
+msgstr "Une étagère avec des livres scolaires."
+
+msgid "Manga and other non-academic stuff gets to go in the bottom compartment."
+msgstr "Les mangas et tout ce qui n'est pas pour les cours sont en bas."
+
+msgid "Blue... Pink... Looks like I don't have any red markers."
+msgstr "Bleu… Rose… On dirait que je n'ai pas de marqueur rouge."
+
+msgid "Maybe in my parents' room?"
+msgstr "Peut-être dans la chambre de mes parents?"
+
+msgid "Maybe downstairs?"
+msgstr "Peut-être en bas?"
+
+msgid "My computer chair."
+msgstr "Ma chaise de bureau."
+
+msgid "The instructions are simple enough. No need to check again."
+msgstr "La notice est plutôt simple à comprendre. Pas besoin de la revérifier."
+
+msgid "Sit at the computer?"
+msgstr "M’installer devant l’ordi?"
+
+msgid "A gaming console."
+msgstr "Une console de jeux."
+
+msgid "There's no time for games right now."
+msgstr "Pas le temps de jouer maintenant."
+
+msgid "My computer. It's always on."
+msgstr "Mon ordinateur. Il est toujours allumé."
+
+msgid "My desk."
+msgstr "Mon bureau."
+
+msgid "The mugs pile up here. The drawers contain school papers."
+msgstr "Les tasses s’accumulent ici. Les tiroirs contiennent des feuilles de cours."
+
+msgid "Leftover orange juice."
+msgstr "Du reste de jus d'orange."
+
+msgid "It's too warm to drink now."
+msgstr "Il est trop chaud pour être bu maintenant."
+
+msgid "Some blank paper."
+msgstr "Des feuilles vierges."
+
+msgid "I doodle sometimes."
+msgstr "Je gribouille parfois."
+
+msgid "A plant."
+msgstr "Une plante."
+
+msgid "The best plant in this house."
+msgstr "La meilleure plante de toute la maison."
+
+msgid "Some cute posters."
+msgstr "Des posters mignons."
+
+msgid "A fancy glass table."
+msgstr "Une table en verre stylée."
+
+msgid "An overflowing trash can."
+msgstr "Une poubelle qui déborde."
+
+msgid "Since you're the one who filled it up, there's no point in emptying it."
+msgstr "Vu que c’est toi qui l’as remplie, ça ne sert à rien de la vider."
+
+msgid "My trash can."
+msgstr "Ma poubelle."
+
+msgid "A TV."
+msgstr "Une télé."
+
+msgid "This TV is solely used to dock the game console."
+msgstr "Cette télé sert juste à brancher la console."
+
+msgid "It's too dark to see right now."
+msgstr "Il fait trop sombre pour voir quoi que ce soit."
+
+msgid "A window."
+msgstr "Une fenêtre."
+
+msgid "A cozy gaming space by the window."
+msgstr "Un coin gaming cosy près de la fenêtre."
+
+msgid "..."
+msgstr "..."
+
+msgid "Various bows and hair decorations."
+msgstr "Divers nœuds et accessoires pour les cheveux."
+
+msgid "There's some red ribbon here."
+msgstr "Il y a un ruban rouge ici."
+
+msgid "Take ${item:ch1.ribbon}?"
+msgstr "Prendre le ${item:ch1.ribbon}?"
+
+msgid "Some clothes I got as a gift. It's not time to open them yet."
+msgstr "Des vêtements qu’on m’a offerts. Ce n’est pas le moment de les ouvrir."
+
+msgid "Some clothes."
+msgstr "Quelques vêtements."
+
+msgid "A calendar. It's still stuck in March, 6 months ago."
+msgstr "Un calendrier, figé au 6 mars. Ça fait 6 mois."
+
+msgid "Is there even a point in turning the pages?"
+msgstr "À quoi bon le mettre à jour?"
+
+msgid "The year is more or less over anyways."
+msgstr "L’année est presque finie en plus."
+
+msgid "Lacie's diary."
+msgstr "Mon journal."
+
+msgid "I don't feel like going through it right now."
+msgstr "Franchement, je n'ai pas la tête à ça là."
+
+msgid "I should take all of this with me."
+msgstr "Je devrais prendre tout ça avec moi."
+
+msgid "My notebook, to organize my thoughts..."
+msgstr "Mon carnet, histoire d’y voir plus clair dans ma tête..."
+
+msgid "...the rune for the ritual..."
+msgstr "…la rune pour le rituel…"
+
+msgid "...salt, for self defense..."
+msgstr "…du sel, pour se défendre…"
+
+msgid "...and finally, this thing."
+msgstr "…et enfin, ce truc-là."
+
+msgid "If the information I got is accurate, then this is my ticket back home."
+msgstr "Si les infos que j’ai sont bonnes, alors c’est mon billet de retour à la maison."
+
+msgid "(You placed the letter and to-do list into the notebook.)"
+msgstr "(Tu as rangé ta lettre et ta liste de choses à faire dans ton carnet.)"
+
+msgid "A happy little green plant."
+msgstr "Une petite plante heureuse."
+
+msgid "It doesn't need a lot of watering, thankfully..."
+msgstr "Heureusement qu'elle n’a pas besoin de beaucoup d’eau…"
+
+msgid "Your TamaGhost™."
+msgstr "Ton TamaGhost™."
+
+msgid "I already fed it today."
+msgstr "Je l'ai déjà nourri aujourd'hui."
+
+msgid "(You fed your TamaGhost™)."
+msgstr "(Tu as nourri ton TamaGhost™)."
+
+msgid "An umbrella."
+msgstr "Un parapluie."
+
+msgid "It's nice outside."
+msgstr "Il fait beau dehors."
+
+msgid "But not nice enough to want to go back out."
+msgstr "Mais pas assez pour avoir envie d'y retourner."

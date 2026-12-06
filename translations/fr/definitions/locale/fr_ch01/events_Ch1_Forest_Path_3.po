@@ -1,0 +1,66 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "(You plugged in the cable using the adapter.)"
+msgstr "(Tu as branché le câble en utilisant l’adaptateur.)"
+
+msgid "There's an electrical socket hiding behind the bush."
+msgstr "Il y a une prise électrique cachée derrière le buisson."
+
+msgid "The plug and the socket don't match, so you can't plug it in."
+msgstr "Le connecteur et la prise ne sont pas compatibles, donc tu ne peux pas la brancher."
+
+msgid "I suppose I could try this adapter I found."
+msgstr "Je suppose que je pourrais essayer cet adaptateur que j’ai trouvé."
+
+msgid "Do I need an adapter? That's so weird."
+msgstr "J’ai besoin d’un adaptateur? C’est trop bizarre."
+
+msgid "The campfire is plugged here."
+msgstr "Le feu de camp est branché ici."
+
+msgid "The cable is plugged in."
+msgstr "Le câble est branché."
+
+msgid "\"Red's Treehouse\""
+msgstr "\"La Cabane dans les arbres de Red\""
+
+msgid "\"Treehouse\"... sheesh!"
+msgstr "'Cabane dans les arbres\"… pff!"
+
+msgid "...?"
+msgstr "...?"
+
+msgid "The floor here is unusual..."
+msgstr "Le sol est bizarre ici."
+
+msgid "There's a key hidden here."
+msgstr "Il y a une clé cachée ici."
+
+msgid "Take ${item:ch1.forest_lockedsite_key}?"
+msgstr "Prendre la ${item:ch1.forest_lockedsite_key}?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "(You don't need that key, so it was discarded.)"
+msgstr "(Tu n’as pas besoin de cette clé, donc tu l'as laissée là.)"
+
+msgid "There's a note as well."
+msgstr "Il y a aussi une note."
+
+msgid "There's nothing else here."
+msgstr "Il n’y a rien d’autre ici."

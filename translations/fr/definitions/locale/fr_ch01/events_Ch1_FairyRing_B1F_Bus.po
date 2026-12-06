@@ -1,0 +1,339 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "This is so fun, I haven't waited for the bus in ages!"
+msgstr "C'est trop fun, j’ai pas attendu un bus depuis super longtemps!"
+
+msgid "(There's nothing fun in waiting for the bus...)"
+msgstr "(Il n'y a rien de fun à attendre un bus...)"
+
+msgid "Anyways, you know how fairy rings gradually expand and cover more area?"
+msgstr "Bref, tu sais que les cercles de fées s’étendent petit à petit?"
+
+msgid "I hear once they eat enough, they kinda open up and swallow the surface!"
+msgstr "J’ai entendu dire qu’une fois qu’ils ont assez “mangé”, ils s’ouvrent et avalent la surface!"
+
+msgid "So when that happened, one of them swallowed the station and a whole bus."
+msgstr "Ça s'est déjà passé, et l'un d'eux a englouti tout un bus voir même une station complète."
+
+msgid "(Apparently Glen was really unhappy so they destroyed most of the fairy rings.)"
+msgstr "(Apparemment Glen n'était pas très contente, donc ils ont détruit la plupart des cercles de fées.)"
+
+msgid "(Glen?)"
+msgstr "(Glen?)"
+
+msgid "Wait... why don't they just destroy all of them?"
+msgstr "Attends… pourquoi ils n'ont pas juste tout détruits?"
+
+msgid "I dunno."
+msgstr "J'sais pas."
+
+msgid "They usually remove some of them, every few years..."
+msgstr "Ils en enlèvent quelques-uns tout les ans…"
+
+msgid "...Now that you mention it, I'm not sure why they don't just remove them all."
+msgstr "…Mais maintenant que tu le dis, je ne sais pas pourquoi ils ne les enlèvent pas tous."
+
+msgid "Maybe it's too much work to remove the fairy rings..?"
+msgstr "Peut-être que c'est trop de travail de les enlever...?"
+
+msgid "Hmm... I wonder..."
+msgstr "Hmm… C'est bizarre quand même..."
+
+msgid "..."
+msgstr "..."
+
+msgid "Oh I know!"
+msgstr "Oh je sais!"
+
+msgid "Maybe there's something even more terrible underneath, so they're using the fairy rings to seal it away!"
+msgstr "Peut-être qu’il y a quelque chose d’encore plus terrible en dessous, et qu’ils utilisent les cercles de fées pour empêcher qu'il sorte!"
+
+msgid "No, that can't be it."
+msgstr "Non, ça ne peut pas être ça."
+
+msgid "I'll keep thinking."
+msgstr "Je vais encore y réfléchir."
+
+msgid "Aoi is thinking."
+msgstr "Aoi est entrain de réfléchir."
+
+msgid "Hm?"
+msgstr "Mh?"
+
+msgid "Is that...the bus stop?"
+msgstr "C'est... l'arrêt de bus?"
+
+msgid "Not the current one."
+msgstr "Ce n'est pas celui du bus actuel.."
+
+msgid "But we must be right under the current one."
+msgstr "Mais on doit être juste en dessous de celui-ci."
+
+msgid "Wow, we sure walked a long way!"
+msgstr "Waouh, on a marché super loin!"
+
+msgid "(Did I walk all the way back to where I started...!?)"
+msgstr "(Est-ce que j’ai marché pendant aussi longtemps pour revenir au point de départ…!?)"
+
+msgid "So... what brings you here?"
+msgstr "Alors… qu’est-ce qui t’amène ici?"
+
+msgid "What brings me... down here?"
+msgstr "Qu’est-ce qui m’amène…ici?"
+
+msgid "I stepped into the fairy ring."
+msgstr "J’ai marché dans le cercle de fées."
+
+msgid "Ah. Right."
+msgstr "Ah. Oui."
+
+msgid "Classic."
+msgstr "Logique."
+
+msgid "I also stepped into it."
+msgstr "Pareil pour moi."
+
+msgid "Yes, of course."
+msgstr "Oui, je me doute."
+
+msgid "So what brings you to these parts of the forest?"
+msgstr "Et qu'est-ce qui t'amène dans cette partie de la forêt?"
+
+msgid "Um..."
+msgstr "Mh..."
+
+msgid "(Actually, I wonder if they can they tell I'm human?)"
+msgstr "(Je me demande si je peux dire à Aoi que je suis humaine?)"
+
+msgid "(It's best not to say anything about that...)"
+msgstr "(Mieux vaut ne rien dire à ce sujet…)"
+
+msgid "I'm looking for a lighthouse."
+msgstr "Je cherche un phare."
+
+msgid "Ooh."
+msgstr "Ooh."
+
+msgid "What for?"
+msgstr "Pourquoi faire?"
+
+msgid "Meeting... someone..?"
+msgstr "Trouver... quelqu'un..?"
+
+msgid "(Aoi definitely can't help me with my problem... this is basically a child we're talking about.)"
+msgstr "(Aoi ne pourra clairement pas m’aider avec mon problème… après tout, c’est encore un enfant.)"
+
+msgid "(So there's no point in elaborating much, I think.)"
+msgstr "(Donc pas besoin d’en dire plus, je pense.)"
+
+msgid "I'm just looking for someone to help me with a problem."
+msgstr "Je cherche juste quelqu’un pour m’aider avec un problème."
+
+msgid "Someone like a doctor? Or like an assassin?"
+msgstr "Quelqu'un comme un docteur? Ou comme un assassin?"
+
+msgid "....."
+msgstr "....."
+
+msgid "...Probably more like a doctor, I guess."
+msgstr "...Plutôt un docteur, Je crois."
+
+msgid "Oh... are you sick, Lacie?"
+msgstr "Oh... tu es malade, Lacie?"
+
+msgid "No, It's nothing serious, probably."
+msgstr "Non, c'est rien de grave, j'imagine."
+
+msgid "I guess I'll be able to tell once I meet them."
+msgstr "Je verrai bien quand je rencontrerai cette personne."
+
+msgid "Ooh!"
+msgstr "Ooh!"
+
+msgid "I had a friend I used to meet all the time!"
+msgstr "J'avais un ami que je voyais tout le temps!"
+
+msgid "But it wasn't at a lighthouse, it was..."
+msgstr "Mais, ce n'était pas dans un phare, c'était..."
+
+msgid "But..."
+msgstr "Mais..."
+
+msgid "...It was in the supply closet..."
+msgstr "… C’était dans un placard…"
+
+msgid "...in secret..."
+msgstr "...en secret..."
+
+msgid "???"
+msgstr "???"
+
+msgid "...But then they died."
+msgstr "...Mais après, mon ami est mort."
+
+msgid "And now I'll die too....."
+msgstr "Et maintenant je vais mourir aussi....."
+
+msgid "W-what brings YOU to the forest?"
+msgstr "E-et toi, pourquoi TU es dans cette forêt?"
+
+msgid "Oh, I'm on vacation!"
+msgstr "Oh, Je suis en vacances!"
+
+msgid "Oh, that's nice."
+msgstr "Oh, sympa."
+
+msgid "(Phew...)"
+msgstr "(Pfiou...)"
+
+msgid "That looks heavy..."
+msgstr "Ça a l’air lourd…"
+
+msgid "You're prepared for anything, aren't you?"
+msgstr "On dirait que rien ne t’arrête, non?"
+
+msgid "I also like bug-catching!"
+msgstr "Moi aussi j’aime attraper des insectes!"
+
+msgid "The small ones, at least..."
+msgstr "Enfin… les petits, du moins…"
+
+msgid "What's that?"
+msgstr "C’est quoi, ça?"
+
+msgid "Hmm... I'll show you someday."
+msgstr "Mhh… Je te montrerai un jour."
+
+msgid "Aww... alright."
+msgstr "Aww, ça me va."
+
+msgid "You'll show Aoi someday. Maybe."
+msgstr "Tu le montreras à Aoi un jour. Peut-être."
+
+msgid "Are you tired?"
+msgstr "Tu es fatiguée?"
+
+msgid "There's a bench right there, I guess."
+msgstr "Il y a un banc juste là, je crois."
+
+msgid "I give it at least 10 more years before it will be fully swallowed!"
+msgstr "Je lui donne encore dix ans avant qu’il ne soit totalement englouti!"
+
+msgid "Oh, I also have one of those!"
+msgstr "Oh, moi aussi j’en ai un comme ça!"
+
+msgid "I heard they taste great, but I'm afraid to try them since they're poisonous and all..."
+msgstr "J’ai entendu dire que c’est délicieux, mais j’ai trop peur d’y goûter, vu que c’est toxique et tout…"
+
+msgid "Or... are you suggesting something???"
+msgstr "Ou alors… tu insinues quelque chose???"
+
+msgid "(Best not to spoil Aoi too much.)"
+msgstr "(Mieux vaut ne pas trop en donner à Aoi.)"
+
+msgid "Aww! Thanks!"
+msgstr "Aww! Merci!"
+
+msgid "It's good that you have a light, in case it gets dark in here."
+msgstr "C’est bien que tu aies une lumière, au cas où il ferait sombre."
+
+msgid "I really hope it doesn't..."
+msgstr "J’espère vraiment que non…"
+
+msgid "Ah... those rocks..."
+msgstr "Ah… ces cailloux…"
+
+msgid "Sorry, I don't know what those do... You can keep it."
+msgstr "Déso, je ne sais pas à quoi ça sert… Tu peux le garder."
+
+msgid "Oh oh, are we cooking something?"
+msgstr "Oh oh, on cuisine quelque chose?"
+
+msgid "No, this is for self-defense."
+msgstr "Non, c’est pour me défendre."
+
+msgid "?????"
+msgstr "?????"
+
+msgid "Y-yes... I'll cut it off..."
+msgstr "O-oui… je vais me taire…"
+
+msgid "I'm sorry..."
+msgstr "Oh pardon..."
+
+msgid "Let's not traumatize Aoi any further."
+msgstr "On va épargner Aoi un peu, quand même."
+
+msgid "A bus. It has seen better days."
+msgstr "Un bus. Il a eu des meilleurs jours."
+
+msgid "Isn't that cool?!"
+msgstr "Ce n'est pas génial?!"
+
+msgid "Do you think they ever got the passengers out?"
+msgstr "Tu crois qu’ils ont réussi à faire sortir les passagers?"
+
+msgid "I can't see inside, so... I guess we'll never know."
+msgstr "Je n'arrive pas à voir l'intérieur, donc… j’imagine qu’on ne le saura jamais."
+
+msgid "Maybe it's best that way."
+msgstr "C’est peut-être mieux comme ça."
+
+msgid "I think it would ruin my day if we found corpses in there."
+msgstr "Ça me gâcherait la journée si on trouvait des cadavres là-dedans."
+
+msgid "(Is your day not already ruined by being trapped in this place?)"
+msgstr "(Ta journée n’est pas déjà gâchée depuis qu'on est coincés?)"
+
+msgid "Looks like pieces of asphalt."
+msgstr "On dirait des morceaux de bitume."
+
+msgid "A signpost. It's bent."
+msgstr "Un panneau. Il est tordu."
+
+msgid "(The schedule seems to show quite a few buses coming every day.)"
+msgstr "(L’horaire montre qu’il y avait pas mal de bus chaque jour.)"
+
+msgid "Strange... the other schedule I saw was empty."
+msgstr "Bizarre… l’autre horaire que j’ai vu était vide."
+
+msgid "Oh! Back in the day, the bus used to come more often... this is probably an old schedule."
+msgstr "Oh ! À l’époque, le bus passait plus souvent… ça doit être un vieux planning."
+
+msgid "The other schedule you saw must be the updated one."
+msgstr "L’autre horaire que tu as vu doit être le plus récent."
+
+msgid "Nowadays it's very rare..."
+msgstr "De nos jours, c'est très rare..."
+
+msgid "So if you're lucky enough to see the bus, you should definitely ride it!"
+msgstr "Alors si tu as la chance de voir le bus, surtout monte dedans!"
+
+msgid "That's what everyone does, at least. I never saw it myself..."
+msgstr "C’est ce que tout le monde fait, en tout cas. Moi, je l’ai jamais vu…"
+
+msgid "(It's just a bus, though...)"
+msgstr "(C'est juste un bus, hein...)"
+
+msgid "A bus stop."
+msgstr "Un arrêt de bus."
+
+msgid "The poster here is too faded to read."
+msgstr "L’affiche est trop effacée pour pouvoir la lire."
+
+msgid "It looks like a dead end."
+msgstr "On dirait une impasse."
+
+msgid "We just walked quite a bit to get here, let's at least look around."
+msgstr "On a quand même bien marché pour arriver ici, autant jeter un coup d’œil."

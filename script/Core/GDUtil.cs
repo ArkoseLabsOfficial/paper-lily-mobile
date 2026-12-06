@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
+using System.Reflection;
 using System.Runtime.Serialization.Formatters.Binary;
 using System.Text.RegularExpressions;
 using System.Threading.Tasks;
@@ -23,7 +24,22 @@ namespace LacieEngine.Core
 
 		static GDUtil()
 		{
+			DisableDynamicReflection();
 			serializerSettings.NullValueHandling = NullValueHandling.Ignore;
+		}
+
+		private static void DisableDynamicReflection()
+		{
+			try
+			{
+				Type reflector = Type.GetType("Newtonsoft.Json.Serialization.JsonTypeReflector, Newtonsoft.Json");
+				FieldInfo field = reflector?.GetField("_dynamicCodeGeneration", BindingFlags.Static | BindingFlags.NonPublic);
+				field?.SetValue(null, (bool?)false);
+			}
+			catch (Exception exception)
+			{
+				Log.Error("Failed to disable Newtonsoft dynamic code generation: ", exception.Message);
+			}
 		}
 
 		public static object ReadBinaryFile(string filename, string encryptionKey = null)

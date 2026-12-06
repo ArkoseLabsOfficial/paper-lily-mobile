@@ -1,0 +1,315 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "There's probably no point, this one didn't even do anything."
+msgstr "Ça ne sert probablement à rien, celui-là n’a même rien fait."
+
+msgid "Nothing good can come out of stabbing every single plant you see."
+msgstr "Il ne va rien se passer de bon si tu commences à poignarder toutes les plantes que tu vois."
+
+msgid "(Is this plant eating something... or someone?)"
+msgstr "(La plante mange un truc… ou quelqu’un?)"
+
+msgid "(Should I really risk opening it?)"
+msgstr "(Prendre le risque de l’ouvrir?)"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "(Probably best not to...)"
+msgstr "(Vaut mieux pas…)"
+
+msgid "(It's a person.)"
+msgstr "(C'est bien quelqu'un.)"
+
+msgid "(Are they... alright? They seem asleep.)"
+msgstr "(Quelqu'un qui dort? J'espère qu'elle... ou qu'il va bien?)"
+
+msgid "(Wait... that might be a demon. Maybe I'd better leave them alone.)"
+msgstr "(Attends… c’est peut-être un démon. Je ferais mieux de ne pas y toucher.)"
+
+msgid "(Well... I'll look around while they wake up.)"
+msgstr "(Bon… je vais un peu fouiller le temps que cette personne se réveille.)"
+
+msgid "AH!"
+msgstr "AH!"
+
+msgid "...!?"
+msgstr "...!?"
+
+msgid "Ahh... AHH!"
+msgstr "Ahh... AHH!"
+
+msgid "Get it off get it off get it off!!!"
+msgstr "Enlève le, enlève le, enlève le!!!"
+
+msgid "Oh god... oh god... gaaaah!"
+msgstr "Oh non… oh non… aaaaah!"
+
+msgid "..."
+msgstr "..."
+
+msgid "...!"
+msgstr "...!"
+
+msgid "Did you just save me?!?"
+msgstr "Tu viens de me sauver?!?"
+
+msgid "Everything was so dark and so gross, I thought I was gonna die for real this time!"
+msgstr "Tout était si sombre et dégoûtant, j’ai cru que j’allais vraiment y passer!"
+
+msgid "That gooey stuff was eating away at my skin, it's so itchy, uuugh I still feel it!!!"
+msgstr "Ce truc gluant me bouffait la peau, ça gratte encore, beuurkk je le sens encore!!!"
+
+msgid "I don't want it to eat me!!!"
+msgstr "Je ne veux pas qu'il me mange!!!"
+
+msgid "Oh god, I didn't plan to get digested today, this is NOT how I pictured my death!"
+msgstr "Oh non, j’avais pas prévu d’être digéré.e aujourd’hui, ce n'est PAS comme ça que je voyais ma mort!"
+
+msgid "WHAT IS THIS PLACE?!?"
+msgstr "C'EST QUOI CET ENDROIT?!?"
+
+msgid "Oh."
+msgstr "Oh."
+
+msgid "Hahaha no..."
+msgstr "Hahaha non..."
+
+msgid "We're in the fairy ring aren't we?!"
+msgstr "On est dans un cercle de fées, c'est ça?!"
+
+msgid "Noooo! There's no way to get out of here!!"
+msgstr "Noooon! On ne pourra jamais sortir d’ici!!"
+
+msgid "This is it. WE'RE DEAD!"
+msgstr "C’est fini. ON EST MORTS!"
+
+msgid "I might as well go back in the plant, at least it will be faster."
+msgstr "Autant retourner dans cette plante, ça serait plus rapide."
+
+msgid "Nooo I don't want it to end this way!!!"
+msgstr "Nonnn je ne veux pas finir comme ça!!!"
+
+msgid "Hey."
+msgstr "Hey."
+
+msgid "...?"
+msgstr "...?"
+
+msgid "Cut it off."
+msgstr "Coupe-la."
+
+msgid "...W-what...?"
+msgstr "...Q-Quoi...?"
+
+msgid "I said: cut it off."
+msgstr "J'ai dit: coupe-la."
+
+msgid "Ah, s-sorry..."
+msgstr "Ah, p-pardon..."
+
+msgid "(Is that supposed to be... a joke?)"
+msgstr "(C'était censé être… une blague?)"
+
+msgid "You know, I'm actually okay with dying."
+msgstr "Tu sais, moi ça me va de mourir."
+
+msgid "But I feel like being eaten alive isn't really the way to go, you know?"
+msgstr "Mais j'ai l'impression que cette façon de mourir n'est pas la bonne, tu comprends?"
+
+msgid "I see... I guess so."
+msgstr "Oui…Je vois ce que tu veux dire."
+
+msgid "My name's Aoi."
+msgstr "Je m'appelle Aoi."
+
+msgid "...I see."
+msgstr "...Okay."
+
+msgid "Lacie."
+msgstr "Lacie."
+
+msgid "Hehe... Were you trapped in one of those things too?"
+msgstr "Hehe... Toi aussi, t’étais piégée dans un de ces machins?"
+
+msgid "Yeah."
+msgstr "Ouaip."
+
+msgid "How'd you get out?"
+msgstr "Comment tu es sortie?"
+
+msgid "${item:ch1.scissors}."
+msgstr "${item:ch1.scissors}."
+
+msgid "Whoa."
+msgstr "Wow."
+
+msgid "If I get out of here I'll always carry scissors on me!"
+msgstr "Si j'arrive à sortir d'ici, je garderais toujours des ciseaux avec moi!"
+
+msgid "I promise you-"
+msgstr "Je promets-"
+
+msgid "No!"
+msgstr "Non!"
+
+msgid "I SWEAR to you."
+msgstr "Je le JURE."
+
+msgid "O-okay..."
+msgstr "O-okay..."
+
+msgid "(What am I supposed to say to that...?)"
+msgstr "(Je dois dire quoi après ça..?)"
+
+msgid "So um..."
+msgstr "Alors euh..."
+
+msgid "H-how do we get out..."
+msgstr "C-comment on va réussir à sortir d'ici…"
+
+msgid "I don't know."
+msgstr "J'sais pas."
+
+msgid "WE'RE ABSOLUTELY NEVER GETTING OUT WHAT ARE WE GOING TO DO!?!"
+msgstr "ON SORTIRA JAMAIS D’ICI QU’EST-CE QU’ON VA FAIRE?!?!"
+
+msgid "Should I go back and get eaten by that plant instead?"
+msgstr "Je devrais peut-être retourner voir la plante et me faire manger, non?"
+
+msgid "That might actually be better than losing my mind as I walk endlessly through this hellish place..."
+msgstr "C’est peut-être mieux que de devenir fou en marchant dans cet enfer pour l'éternité..."
+
+msgid "Can you imagine it???"
+msgstr "T'arrive à l'imaginer???"
+
+msgid "We would go insane!"
+msgstr "On va devenir fous!"
+
+msgid "I hear the fairy ring slowly digests you, even if you're not caught in a plant."
+msgstr "J'ai entendu dire que le cercle de fées peut te digérer lentement, sauf si tu te fais attraper par une de ces plantes."
+
+msgid "Eventually the skin on our feet will start chipping away from walking through this visceral floor."
+msgstr "À force de marcher, la peau de nos pieds finira par se détacher..."
+
+msgid "Then we'll start crawling, when our feet no longer work, hoping for the sweet release of death."
+msgstr "Quand on n’aura plus rien pour avancer, on s’accrochera au sol, traînant nos corps vers une fin qu’on espèrera moins cruelle."
+
+msgid "We might even wind up eating each other..."
+msgstr "On finira peut-être même par se manger entre nous..."
+
+msgid "Aoi."
+msgstr "Aoi."
+
+msgid "R-right..."
+msgstr "D-d'accord..."
+
+msgid "Sorry."
+msgstr "Je m'excuse."
+
+msgid "I'll look around first."
+msgstr "Je passe devant."
+
+msgid "I want to take another look at the next room."
+msgstr "Je veux jeter un œil à l'autre endroit."
+
+msgid "I haven't even left this room yet."
+msgstr "Je ne suis même pas encore sorti d'ici."
+
+msgid "OKAY!"
+msgstr "OKAY!"
+
+msgid "Can I follow you?"
+msgstr "Je peux te suivre?"
+
+msgid "No thank you."
+msgstr "Non, mais merci quand même."
+
+msgid "Y-you'll leave me alone?!"
+msgstr "T-tu vas me laisser… comme ça?!"
+
+msgid "Please let me come with you, I promise I'll be useful!"
+msgstr "S'te plaît laisse moi venir avec toi, Je te promets que je vais être utile!"
+
+msgid "...uh..."
+msgstr "…euh..."
+
+msgid "PLEASE!!!"
+msgstr "S'IL TE PLAÎÎT!!!"
+
+msgid "Okay... okay."
+msgstr "D'accord… d'accord."
+
+msgid "(It's probably a bad idea, but...)"
+msgstr "(C'est peut-être une mauvaise idée, mais...)"
+
+msgid "(This... boy... or girl? They don't seem dangerous.)"
+msgstr "(C'est...un garçon… ou une fille? En tout cas, iel n'a pas l'air menaçant.e.)"
+
+msgid "(Maybe it's best not to be alone in this place.)"
+msgstr "(C'est sûrement mieux d'être accompagné dans ce genre d'endroit.)"
+
+msgid "...Yes, I don't see why not."
+msgstr "...Oui, je ne vois pas le problème."
+
+msgid "Yay!"
+msgstr "Youpiii!"
+
+msgid "I promise I'll be useful!"
+msgstr "Je te promets que je serais utile!"
+
+msgid "Sure. Pleased to make your acquaintance."
+msgstr "Ça me va. Enchanté de faire ta connaissance."
+
+msgid "(I wonder if this girl... or boy... can help me with my problem.)"
+msgstr "(Je me demande si cette fille… ou ce garçon peut m'aider avec mon problème.)"
+
+msgid "(Were they... melting? They might be a spirit or something...)"
+msgstr "(Aoi était... en train de fondre? Ça doit être un esprit ou quelque chose du genre...)"
+
+msgid "(For now, let's focus on getting out of this place.)"
+msgstr "(Mais pour l'instant, trouvons un moyen de sortir d'ici.)"
+
+msgid "There's no one else to rescue in there."
+msgstr "Il n’y a plus personne à sauver là-dedans."
+
+msgid "It probably learned its lesson, I think."
+msgstr "Il a sûrement retenu la leçon."
+
+msgid "Various plants, similar to the one that caught you."
+msgstr "Diverses plantes, semblables à celle qui t’a attrapé."
+
+msgid "This one seems to be digesting something..."
+msgstr "Celui-là a l'air de digérer quelque chose..."
+
+msgid "The thing that almost ate Aoi. It's wide open."
+msgstr "La chose qui a failli manger Aoi. Elle est grande ouverte."
+
+msgid "The plant I was trapped in."
+msgstr "La plante dans laquelle j’étais piégée."
+
+msgid "It's not nice in there."
+msgstr "C'est horrible à l'intérieur."
+
+msgid "Does this even classify as a plant?"
+msgstr "Est ce que ça peut même être considéré comme une plante?"
+
+msgid "Not sure..."
+msgstr "Aucune idée.."
+
+msgid "It kinda looks like one."
+msgstr "Mais ça y ressemble en tout cas."

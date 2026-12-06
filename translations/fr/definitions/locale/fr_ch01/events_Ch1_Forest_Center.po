@@ -1,0 +1,1316 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "Welcome."
+msgstr "Bienvenue."
+
+msgid "5 coins each."
+msgstr "5 pièces chacun."
+
+msgid "Buy a fish?"
+msgstr "Acheter un poisson?"
+
+msgid "Buy"
+msgstr "Acheter"
+
+msgid "Buy all"
+msgstr "Tout acheter"
+
+msgid "Talk"
+msgstr "Parler"
+
+msgid "Never mind"
+msgstr "Laisser tomber"
+
+msgid "You don't have enough coins."
+msgstr "Tu n'as pas assez de pièces."
+
+msgid "(She looks intimidating...)"
+msgstr "(Elle est vraiment intimidante...)"
+
+msgid "What're you staring at?"
+msgstr "Y'a un problème?"
+
+msgid "You heard me. 5 coins each, no haggling."
+msgstr "T’as compris. 5 pièces chacun, pas moyen de négocier."
+
+msgid "Or, you could buy all my fish for 10 coins. It's a pretty good deal and I get to take the rest of the day off."
+msgstr "Ou, tu peux acheter tout mes poissons pour 10 pièces. C’est une bonne affaire, et en plus je pourrais prendre le reste de ma journée."
+
+msgid "(What kind of deal is that...?)"
+msgstr "(C'est quoi comme type d'affaire ça...?)"
+
+msgid "I'll take one."
+msgstr "J'en prendrais un."
+
+msgid "I'll take all of them."
+msgstr "Je vais tout prendre."
+
+msgid "I don't even have 5 coins."
+msgstr "Je n'ai même pas 5 pièces..."
+
+msgid "No thanks"
+msgstr "Non merci"
+
+msgid "Does that sound like my problem? 5 coins each, no exceptions."
+msgstr "Tu crois que c'est mon problème? C’est 5 pièces chacun, pas d’exception."
+
+msgid "Ready to buy?"
+msgstr "Prête à acheter?"
+
+msgid "What will I use the fish for?"
+msgstr "À quoi va me servir ce poisson?"
+
+msgid "What do I care?"
+msgstr "Qu'est-ce que ça peut me faire?"
+
+msgid "Will you at least grill it?"
+msgstr "Vous allez le faire griller?"
+
+msgid "Do I look like a buffet?! Scram."
+msgstr "J’ai l’air d’un buffet?! Dégage."
+
+msgid "Where can I find more coins?"
+msgstr "Où est-ce que je peux trouver plus de pièces?"
+
+msgid "Sorry...! Please forget about it."
+msgstr "Désolée…! Oubliez ça."
+
+msgid "She doesn't seem like she wants to talk."
+msgstr "Elle n’a pas l’air d’avoir envie de parler."
+
+msgid "Welcome~"
+msgstr "Bienvenue~"
+
+msgid "We're out of stock for today, so come back again soon."
+msgstr "On est en rupture de stock là, reviens plus tard si tu veux."
+
+msgid "Business is booming. Today was a good day."
+msgstr "La boutique tourne bien. Aujourd'hui était une bonne journée."
+
+msgid "You should have rotted down there."
+msgstr "Tu aurais dû pourrir là-dessous."
+
+msgid "Just like my fish."
+msgstr "Comme mon poisson."
+
+msgid "Alba is counting the money she earned today."
+msgstr "Alba compte l'argent qu'elle a gagné aujourd'hui."
+
+msgid "Aoi."
+msgstr "Aoi."
+
+msgid "Lacie!! Thank you!"
+msgstr "Lacie!! Merci beaucoup!"
+
+msgid "..."
+msgstr "..."
+
+msgid "(I was going to say that...)"
+msgstr "(J'allais dire la même chose...)"
+
+msgid "Thanks to your idea, we managed to get out!!"
+msgstr "Grâce à ton idée, on a réussi à s’en sortir!!"
+
+msgid "Ah, No... thank you."
+msgstr "Ah, Non...merci à toi..."
+
+msgid "Um... also... with the fish lady..."
+msgstr "Hum... aussi... avec la dame du poisson..."
+
+msgid "I mean... um..."
+msgstr "Ah, non, je veux dire... mhh..."
+
+msgid "You're nice."
+msgstr "T'es une personne géniale."
+
+msgid "...!"
+msgstr "...!"
+
+msgid "Heheh I'm glad I met you Lacie!"
+msgstr "Heheh, ça me fait plaisir de t’avoir rencontré, Lacie!"
+
+msgid "And I'm glad you had those amazing scissors!"
+msgstr "Et je te remercie d'avoir pris ces ciseaux avec toi!"
+
+msgid "They really saved us both."
+msgstr "Ça nous a réellement sauvé."
+
+msgid "I hope I'll be able to have such cool scissors some day too!"
+msgstr "J'espère qu'un jour j'aurais des ciseaux aussi cool que les tiens!"
+
+msgid "Oh... yeah."
+msgstr "Oh...ouais."
+
+msgid "You can keep them."
+msgstr "Tu peux les garder."
+
+msgid "WHAAAT?!"
+msgstr "QUOOOI?!"
+
+msgid "But Lacie, what if you need them!"
+msgstr "Mais Lacie, et si toi tu en as besoin?!"
+
+msgid "I'll be fine."
+msgstr "Nan ça ira."
+
+msgid "Wow!!"
+msgstr "Wow!!"
+
+msgid "Thank you so much!"
+msgstr "Merci beaucoup!"
+
+msgid "This is the best gift anyone's ever given me!"
+msgstr "C'est le meilleur cadeau de toute ma vie!"
+
+msgid "What will you do now?"
+msgstr "Tu vas faire quoi maintenant?"
+
+msgid "Well... I'm... looking for something. Some answers, I guess."
+msgstr "Bah...Je vais… chercher quelque chose. Des réponses, j'imagine."
+
+msgid "For now, I need to go through the locked site."
+msgstr "Mais pour l'instant on doit aller dans la zone verrouillée."
+
+msgid "Ohh!"
+msgstr "Ohh!"
+
+msgid "Be careful in there."
+msgstr "Fais attention là dedans."
+
+msgid "I have a tip! Always hide in the bushes!"
+msgstr "J'ai même un conseil! Cache toi toujours dans les buissons!"
+
+msgid "Thank you."
+msgstr "Merci."
+
+msgid "Are you leaving?"
+msgstr "Tu vas partir aussi?"
+
+msgid "Oh, yeah, back to work for me heheh."
+msgstr "Ah, yep, je dois retourner travailler hehe."
+
+msgid "I've had enough adventures..."
+msgstr "J'ai eu assez d'aventures pour aujourd'hui..."
+
+msgid "Is that good?"
+msgstr "Ça te va?"
+
+msgid "I'm not looking forward to it..."
+msgstr "Ça ne me réjouit pas vraiment…"
+
+msgid "But.. it's where I live, so..."
+msgstr "Mais… vu que je vis ici..."
+
+msgid "Maybe we'll meet again?"
+msgstr "On va peut-être se revoir?"
+
+msgid "Yeah."
+msgstr "Ouaip."
+
+msgid "(That would be nice.)"
+msgstr "(Ça serait bien.)"
+
+msgid "This isn't goodbye, okay!?"
+msgstr "C'est pas un adieu qu'on se fait là, okay!?"
+
+msgid "Oh, okay."
+msgstr "Oh, ouais."
+
+msgid "Then..."
+msgstr "Alors..."
+
+msgid "See you later!"
+msgstr "À la prochaine!"
+
+msgid "See you."
+msgstr "Salut."
+
+msgid "(I feel like I should have said more... Why am I so bad with words?)"
+msgstr "Je sens que j’aurais dû dire plus de choses… Pourquoi j’ai autant de mal à m’exprimer?)"
+
+msgid "(Sigh... I just have to make sure to say it next time we meet.)"
+msgstr "(Argh... je lui dirais la prochaine fois qu'on se voit j'imagine.)"
+
+msgid "Mee-mee-mee-"
+msgstr "En-enn-ennn-"
+
+msgid "...?"
+msgstr "...?"
+
+msgid "Mee-meet!"
+msgstr "En-Ench!"
+
+msgid "Uh...N-N-Nice to... meet..."
+msgstr "Euh... E-E-Enchan...té.."
+
+msgid "A-a-apologies. I-I-I'm not very good at speaking under pressure."
+msgstr "D-d-désolé. J-j-je suis pas à l'aise quand il faut parler sous pression..."
+
+msgid "(He's worse than me...)"
+msgstr "(Il est pire que moi...)"
+
+msgid "Kozmo."
+msgstr "Kozmo."
+
+msgid "...What?"
+msgstr "...Hein?"
+
+msgid "Oh... Y-y-you didn't ask for my name."
+msgstr "Ah... T-t-tu ne m'as pas demandé mon prénom..."
+
+msgid "Yeah... I didn't."
+msgstr "Ouais...Je ne l'ai pas demandé."
+
+msgid "Th-This interaction is not enjoyable."
+msgstr "C-cette interaction est désagréable."
+
+msgid "It's nice to meet you, Kozmo."
+msgstr "Un plaisir de te rencontrer, Kosmo."
+
+msgid "L-l-likewise, ...erm...?"
+msgstr "D-d-de même, ...euh… ?"
+
+msgid "Your-your..your-"
+msgstr "Ton-ton..ton-"
+
+msgid "Your name is...?"
+msgstr "Ton prénom c'est..?"
+
+msgid "Oh."
+msgstr "Ah."
+
+msgid "It's um... It's not important."
+msgstr "C'est euh… Pas important."
+
+msgid "O-oh... okay..."
+msgstr "O-oh... okay..."
+
+msgid "So..."
+msgstr "Mhh..."
+
+msgid "Why are you so bad at speaking?"
+msgstr "Pourquoi t'as autant de mal à parler?"
+
+msgid "What are you doing here?"
+msgstr "Qu'est ce que tu fais ici?"
+
+msgid "(Knock on his head)"
+msgstr "(Toquer sur sa tête)"
+
+msgid "Y-y-y-you think I'm bad at speaking...?"
+msgstr "T-t-t-tu penses que j'ai du mal à parler...?"
+
+msgid "Well... you said it yourself, did you not?"
+msgstr "Bah...tu l'as dis toi même, non?"
+
+msgid "Oh... w-well..."
+msgstr "Oh... en-enfaite..."
+
+msgid "Th-Th-The truth is..."
+msgstr "La-la-la vérité, c’est que…"
+
+msgid "I-I-I've been told I sometimes....."
+msgstr "On-on-on m’a dit que parfois…"
+
+msgid "S-s-stutter...!"
+msgstr "Je-je bégaie...!"
+
+msgid "Oh. I'm sorry to hear that."
+msgstr "Oh. Désolée de l'apprendre."
+
+msgid "D-d-d-do you think I stutter?!?"
+msgstr "T-t-t-tu penses que je bégaie?!?"
+
+msgid "(Do I think Kozmo stutters...?)"
+msgstr "(Si je pense que Kozmo bégaie...?)"
+
+msgid "It's not my place to say."
+msgstr "Ce n'est pas à moi de te le dire."
+
+msgid "Yes, it's very obvious."
+msgstr "Mais oui, c'est plutôt évident."
+
+msgid "O-oh... That's okay."
+msgstr "O-oh… Ça va."
+
+msgid "M-m-maybe I've improved, and it's not so noticeable!"
+msgstr "P-p-peut-être que je me suis amélioré, et que ça se remarque moins!"
+
+msgid "Maybe."
+msgstr "Peut-être."
+
+msgid "O-oh dear......"
+msgstr "O-oh mince…"
+
+msgid "Do you live here?"
+msgstr "Tu vis ici?"
+
+msgid "N-no.. Not many of us live in the forest."
+msgstr "N-non… On n’est pas beaucoup à vivre dans la forêt."
+
+msgid "I-it's too distant, you see..."
+msgstr "C-c'est trop loin, tu vois..."
+
+msgid "Too distant to... what, exactly?"
+msgstr "Trop loin de… quoi exactement?"
+
+msgid "T-t-the city, mainly."
+msgstr "D-d-de la ville, surtout."
+
+msgid "How do you get to the city from here?"
+msgstr "Comment tu fais pour aller en ville depuis ici?"
+
+msgid "Is-is-is-is this a quiz?"
+msgstr "C'est-c'est-c'est-c'est un test?"
+
+msgid "No, I..."
+msgstr "Non, Je..."
+
+msgid "We-well... It's... um... y-y-you can... you can take the bus... o-o-or the train..."
+msgstr "B-ben… Tu...mh… t-t-tu peux… tu peux prendre le bus… o-o-ou le train…"
+
+msgid "Don't you know this though?"
+msgstr "Tu ne le savais pas déjà?"
+
+msgid "Come to think of it, where are you from?"
+msgstr "Maintenant que j’y pense, tu viens d’où?"
+
+msgid "I should be going."
+msgstr "Il faut que j’y aille."
+
+msgid "A-a-a-a don't do that! It's fragile!"
+msgstr "A-a-a-a fais pas ça! C'est fragile!"
+
+msgid "S-s-s-s-stop...!!"
+msgstr "A-a-a-a-arrête...!!"
+
+msgid "Um... this isn't what I expected..."
+msgstr "Mh... je croyais pas que ça allait donner ça..."
+
+msgid "Wh-wh-what have you done..!? Oh no, oh no, oh no."
+msgstr "Qu-qu-qu'est-ce que t'as fais...?! Oh non, oh non, oh non."
+
+msgid "Please help me!"
+msgstr "S'il te plaît aide moi!"
+
+msgid "P-p-please find me a new head!"
+msgstr "S-s-s'il te plaît trouve moi une nouvelle tête!"
+
+msgid "A new head..?"
+msgstr "Une nouvelle tête...?"
+
+msgid "A-a-anything hollow can serve as one, please!"
+msgstr "N-n-n'importe quoi tant que ça peut me servir de tête, s'il te plaît!"
+
+msgid "H-h-h-hurry!"
+msgstr "D-d-d-dépêche!"
+
+msgid "If it all escapes I'll...I'll-"
+msgstr "Si tout pars, je… je-"
+
+msgid "Knock again?"
+msgstr "Toquer encore sur sa tête?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "A large amount of something leaks from Kozmo."
+msgstr "Beaucoup de quelque chose fuit de Kozmo."
+
+msgid "I should hurry."
+msgstr "Je devrais me dépêcher."
+
+msgid "Kozmo sways left and right."
+msgstr "Kozmo se balance de gauche à droite."
+
+msgid "Kozmo is sporting a new head."
+msgstr "Kozmo a une nouvelle tête."
+
+msgid "P-p-p-p-p-please... give me a moment..."
+msgstr "S-s-s-s-s-s’il te plaît… laisse moi tranquille un moment…"
+
+msgid "Apologize?"
+msgstr "S'excuser?"
+
+msgid "I'm sorry if I was rude."
+msgstr "Je suis désolée c'était pas sympa."
+
+msgid "I'm not very good at... interacting with people either."
+msgstr "Je n'arrive pas très bien… à communiquer avec les gens non plus."
+
+msgid "I don't get much practice."
+msgstr "Je n'ai pas beaucoup d'entraînement."
+
+msgid "R-r-really?"
+msgstr "V-v-vraiment?"
+
+msgid "Mhm..."
+msgstr "Mhm..."
+
+msgid "I think it's okay that you stutter."
+msgstr "Je pense que c’est bien que tu bégayes."
+
+msgid "At least you're still able to convey your feelings."
+msgstr "Au moins tu peux toujours exprimer ce que tu ressens."
+
+msgid "Thank you for reassuring me!"
+msgstr "Merci ça me rassure!"
+
+msgid "(Phew...)"
+msgstr "(Pfiou…)"
+
+msgid "Kozmo's clothes remain here."
+msgstr "Les vêtements de Kozmo sont ici."
+
+msgid "Kozmo isn't here anymore."
+msgstr "Kozmo n'est plus là."
+
+msgid "A pleasure."
+msgstr "Enchanté."
+
+msgid "Huh?"
+msgstr "Hein?"
+
+msgid "You're not from around here."
+msgstr "Tu n’es pas d’ici."
+
+msgid "How do you know?"
+msgstr "Comment vous le savez?"
+
+msgid "You wander around anxiously."
+msgstr "Tu tournes en rond nerveusement."
+
+msgid "Oh..."
+msgstr "Oh..."
+
+msgid "Sit if you wish... The fire is captivating."
+msgstr "Tu peux t'asseoir si tu veux… Le feu est sympa à regarder."
+
+msgid "No... thank you."
+msgstr "Non… merci quand même."
+
+msgid "What should I say?"
+msgstr "Qu'est ce que je pourrais dire?"
+
+msgid "\"Are you a bug?\""
+msgstr "\"Vous êtes un insecte?\""
+
+msgid "\"Can you help me?\""
+msgstr "\"Vous pouvez m'aider?\""
+
+msgid "About the reward"
+msgstr "Pour la récompense"
+
+msgid "You have wings."
+msgstr "Tu as des ailes."
+
+msgid "What of it?"
+msgstr "Et donc?"
+
+msgid "Are you a butterfly?"
+msgstr "Tu es un papillon?"
+
+msgid "...Disgusting."
+msgstr "...Beurk..."
+
+msgid "A-a-a moth is the correct term. It-it-it must be your first encounter with one."
+msgstr "Une-une-une mite serait plus approprié. Ç-ç-ça doit être la première fois que tu en rencontres un."
+
+msgid "Th-Th-Th-They say if you meet all 9 moths you'll get a reward."
+msgstr "Ils-il-ils disent que si tu rencontres les 9 mites tu peux avoir une récompense."
+
+msgid "Folklore is all it is. Why would anyone give you a reward?"
+msgstr "C'est des légendes ça. Pourquoi on te récompenserai?"
+
+msgid "So-so-sometimes, you get rewarded for hard work. I-I-I've already met f-f-four."
+msgstr "Pa-pa-parfois, on est récompensé pour son dur labeur… J-j-j’en ai déjà rencontré q-q-quatre."
+
+msgid "What a fool. Nobody will reward you for a scavenger hunt. The world is not a playground."
+msgstr "Quel idiot. Personne te récompensera pour une chasse au trésor. Le monde n’est pas un terrain de jeu."
+
+msgid "... Y-y-you're too grim, Milion."
+msgstr "... T-t-tu es trop pessimiste, Milion."
+
+msgid "Wh-what do you think, lady?"
+msgstr "Qu-qu'est ce que tu en penses, petite?"
+
+msgid "(What do I think...?)"
+msgstr "(Ce que j'en pense?)"
+
+msgid "The world is really unfair"
+msgstr "Le monde est vraiment injuste"
+
+msgid "Hard work pays off"
+msgstr "Le travail paye"
+
+msgid "S-s-s-such pessimistic views..."
+msgstr "V-v-v-vous êtes tellement pessimistes..."
+
+msgid "It's wise to be realistic."
+msgstr "Mais ça à le mérite d'être réaliste."
+
+msgid "W-w-w-well said!"
+msgstr "B-b-b-bien dit!"
+
+msgid "I envy your naivety."
+msgstr "J’envie ta naïveté."
+
+msgid "Just like this warm flame, your innocence too will soon be extinguished."
+msgstr "Tout comme cette belle flamme, ton innocence aussi finira par s’éteindre."
+
+msgid "A moth, if you really care for such simplifications."
+msgstr "Une mite, si tu tiens tant à simplifier."
+
+msgid "I see..."
+msgstr "Compris..."
+
+msgid "I have a question."
+msgstr "J'ai une question."
+
+msgid "Do you happen to know where I could lift a curse?"
+msgstr "Saviez-vous où je pourrais lever une malédiction?"
+
+msgid "You must seek Red."
+msgstr "Tu devrais trouver Red."
+
+msgid "Yeah... This isn't the first time I've heard that name."
+msgstr "Ouais… Ce n’est pas la première fois que j’entends ce nom."
+
+msgid "Everyone has heard that name."
+msgstr "Tout le monde connaît son nom."
+
+msgid "Red cures all sorts of ailments... For a hefty price."
+msgstr "Red peut soigner toutes sortes de choses… Pour un prix élevé."
+
+msgid "..?"
+msgstr "...?"
+
+msgid "That one doesn't do anything for free."
+msgstr "Il ne fait rien gratuitement."
+
+msgid "The moth is entranced by the fire pit."
+msgstr "La mite est fascinée par le feu de camp."
+
+msgid "So after I find 8 more moths I'll get rewarded?"
+msgstr "Alors si je trouve 8 autres mites, j'aurais une récompense?"
+
+msgid "As I stated, it's nothing but a myth."
+msgstr "C'est rien d'autre que des mythes. Je l'ai déjà dit."
+
+msgid "So... What kind of reward would it be?"
+msgstr "Mais... Ça serait quoi comme genre de récompense?"
+
+msgid "I'll discuss no further with you."
+msgstr "Je ne veux plus discuter avec toi."
+
+msgid "Milion is ignoring you."
+msgstr "Milion t'ignore."
+
+msgid "This is quite amusing."
+msgstr "C'est plutôt amusant."
+
+msgid "It's been a while since anything interesting happened around here."
+msgstr "Ça fait un moment qu'il ne sait rien passé d'intéressant par ici."
+
+msgid "Milion is smiling."
+msgstr "Million sourit."
+
+msgid "(I've only been here for a little while and I already have a lead.)"
+msgstr "(Je viens à peine d’arriver et j’ai déjà une piste..)"
+
+msgid "(I really didn't think this would be where I might find my answers...)"
+msgstr "(Je ne pensais vraiment pas que j'allais trouver des réponses ici…)"
+
+msgid "Finally..."
+msgstr "Enfin..."
+
+msgid "A curse, huh?"
+msgstr "Une malédiction, hein?"
+
+msgid "It sounds probable, but how did it happen?"
+msgstr "C'est possible, mais comment ça s'est produit?"
+
+msgid "And who... or what, cursed me?"
+msgstr "Et qui… ou quoi, m'a maudite?"
+
+msgid "And why?"
+msgstr "Et pourquoi?"
+
+msgid "There's too many questions."
+msgstr "J'ai trop de questions."
+
+msgid "(I wonder if I can call Hiro from here.)"
+msgstr "(Je me demande si je peux appeler Hiro d'ici.)"
+
+msgid "(Looks like I have no reception... Should I try anyways?)"
+msgstr "(Aahh… Pas de réseau.. Je devrais essayer quand même?)"
+
+msgid "(It works?!)"
+msgstr "(Ça fonctionne?!)"
+
+msgid "LACIE?!"
+msgstr "LACIE?!"
+
+msgid "Hiro!"
+msgstr "Hiro!"
+
+msgid "Are you okay? How are you calling me? Are you back? Did you find out-"
+msgstr "Ça va? Pourquoi tu m'appelles? Tu reviens? Tu as trouver un moyen de-"
+
+msgid "Wait-"
+msgstr "Attends-"
+
+msgid "ARE YOU HURT?! DO YOU NEED ME TO COME THERE? ARE YOU IN DANGER?"
+msgstr "TU T'ES FAIT MAL?! TU AS BESOIN DE MOI? TU ES EN DANGER?"
+
+msgid "I swear I'll get one of those letters and meet you in a jiffy! A jiffy!!-"
+msgstr "Je te promets que je vais choper une de ces lettres et je vais débarquer en un clin d'œil! Un seul!!-"
+
+msgid "I'm fine."
+msgstr "Je vais bien."
+
+msgid "Oh, thank goodness."
+msgstr "Oh, dieu merci."
+
+msgid "It seems to be safe where I am right now, so I just.. tried calling you."
+msgstr "Je n'ai pas l'air d'être en danger là où je suis, alors j'ai juste essayer de t'appeler."
+
+msgid "...and it worked."
+msgstr "...et ça a fonctionné même sans réseau."
+
+msgid "Huh... that doesn't make much sense."
+msgstr "Euh… C'est pas logique."
+
+msgid "It doesn't, does it..."
+msgstr "Vraiment pas logique..."
+
+msgid "Tell me everything, where are you?!"
+msgstr "Dis moi tout, tu es où?!"
+
+msgid "I'm... in a forest."
+msgstr "Dans… une forêt."
+
+msgid "A forest?! You didn't pack bug spray!"
+msgstr "Une forêt? Et, tu n'as pas pris de spray-anti insectes!"
+
+msgid "There's more dangerous things here than bugs."
+msgstr "Il y a des choses beaucoup plus dangereuses ici que des insectes."
+
+msgid "But don't worry, I've got it handled."
+msgstr "Mais ne t’inquiète pas, je gère."
+
+msgid "I just need to find a light..."
+msgstr "Je dois juste trouver une lumière..."
+
+msgid "I just needed to find a light and..."
+msgstr "Je devais juste trouver une lumière et..."
+
+msgid "Lacie no! Lights ATTRACT bugs!"
+msgstr "Lacie, non! La lumière ATTIRE les insectes!"
+
+msgid "Hiro, I don't care about tiny bugs."
+msgstr "Hiro, je m'en fiche des petits insectes."
+
+msgid "Just trying to lighten the mood~"
+msgstr "J'essaye juste de détendre un peu l’atmosphère~"
+
+msgid "That's my job."
+msgstr "C'est mon rôle après tout."
+
+msgid "Mhm."
+msgstr "Mhm."
+
+msgid "Don't use up all your battery now."
+msgstr "N'utilise pas toute ta batterie."
+
+msgid "Remember you can use the flashlight from your phone if you need a light."
+msgstr "Puis si tu as besoin d'une lumière tu peux utiliser celle de ton téléphone."
+
+msgid "That's true. How could I forget?"
+msgstr "Mais oui. Comment j'ai pu oublier?"
+
+msgid "But it will use up my battery... I might not be able to call you again if that's the case."
+msgstr "Mais si j'use toute ma batterie...Je pourrais peut-être plus t'appeler, c'est ça le problème."
+
+msgid "It's up to you to decide if you need it."
+msgstr "C'est toi qui décide si tu l'utilises ou non."
+
+msgid "Alright, I'll go now."
+msgstr "Bon, j’y vais."
+
+msgid "You've got this!"
+msgstr "Tu vas gérer!"
+
+msgid "Cellphone"
+msgstr "Téléphone portable"
+
+msgid "My personal phone. Hiro bought it for me. It may be used as a flashlight."
+msgstr "Mon téléphone perso. C’est Hiro qui me l’a offert. Il peut servir de lampe torche."
+
+msgid "I-I-I wouldn't do that if I were you. Fairy demons are vile, the worst."
+msgstr "J-j-je ferais pas ça si j’étais toi. Les démons-fées sont ignobles, c'est les pires."
+
+msgid "(I was too late.)"
+msgstr "(J'ai été trop lente.)"
+
+msgid "Um..."
+msgstr "Mh..."
+
+msgid "Is he..."
+msgstr "Il est..."
+
+msgid "Hm?"
+msgstr "Hm?"
+
+msgid "Shouldn't you know? You're the sole cause of that."
+msgstr "Tu ne devrais pas déjà le savoir? C’est entièrement de ta faute."
+
+msgid "....."
+msgstr "....."
+
+msgid "That tree... is massive..."
+msgstr "Cet arbre… est immense…"
+
+msgid "This probably marks the center of this place. Which means..."
+msgstr "C’est sûrement le centre de cet endroit. Ce qui veut dire…"
+
+msgid "This is where the search really begins."
+msgstr "Que c'est ici que je peux commencer à chercher des réponses."
+
+msgid "(She's not a bug...)"
+msgstr "(Ce n'est pas un insecte...)"
+
+msgid "U-um... It's nothing..."
+msgstr "M-mh… C'est rien..."
+
+msgid "(The bug net is not large enough.)"
+msgstr "(Le filet à insectes n’est pas assez grand.)"
+
+msgid "This is..."
+msgstr "C'est..."
+
+msgid "I know this craftsmanship."
+msgstr "Je reconnais ce savoir-faire."
+
+msgid "I could recognize it anywhere."
+msgstr "Je pourrais le reconnaître partout."
+
+msgid "What do you mean?"
+msgstr "Qu'est-ce que tu veux dire?"
+
+msgid "It's nothing."
+msgstr "Rien."
+
+msgid "That didn't sound like nothing."
+msgstr "Ton \"Rien\" ne sonnait pas comme un vrai \"Rien\"."
+
+msgid "The candle is already lit."
+msgstr "La bougie est déjà allumée."
+
+msgid "A candle is not enough to light this campfire."
+msgstr "Une bougie, ce n'est pas assez pour allumer ce feu de camp."
+
+msgid "There's no fire here."
+msgstr "Il n'y a pas de feu ici."
+
+msgid "Is this a gift?"
+msgstr "C'est un cadeau?"
+
+msgid "No."
+msgstr "Non."
+
+msgid "Pity."
+msgstr "Dommage."
+
+msgid "What do you want?"
+msgstr "Qu’est-ce que tu veux?"
+
+msgid "Can I get a refund?"
+msgstr "Je pourrais être remboursé?"
+
+msgid "Absolutely not."
+msgstr "Absolument pas."
+
+msgid "That is one stinky fish."
+msgstr "Ce poisson pue énormément."
+
+msgid "You didn't stutter?"
+msgstr "Mais… Tu bégaies plus?"
+
+msgid "Is it a magic fish?!"
+msgstr "C'est un poisson magique?!"
+
+msgid "Ah, you bought that from Alba's shop?"
+msgstr "Ah, tu l'as acheté à la boutique de Alba?"
+
+msgid "Yes."
+msgstr "Oui."
+
+msgid "Alba's merchandise is always top tier."
+msgstr "Ce que vend Alba c'est toujours de très bonne qualité."
+
+msgid "Lovely gal."
+msgstr "Une fille adorable."
+
+msgid "Flattery isn't going to get you anything, Milion."
+msgstr "La flatterie ne t’apportera rien, Milion."
+
+msgid "What a shame."
+msgstr "Quel dommage."
+
+msgid "(I seem to be interrupting something...)"
+msgstr "(J’ai l’impression d’interrompre quelque chose…)"
+
+msgid "This tree has had enough fish for today."
+msgstr "Cet arbre a eu assez de poissons pour aujourd’hui."
+
+msgid "You're not doing that again."
+msgstr "Tu ne vas pas recommencer?..."
+
+msgid "You hold out the fish in front of the mirror, like you just caught it."
+msgstr "Tu tends le poisson devant le miroir, comme si tu venais de l’attraper."
+
+msgid "You feel silly, so you stop."
+msgstr "Tu te sens un peu idiote, alors tu arrêtes..."
+
+msgid "Throw it down the hole?"
+msgstr "Le jeter dans le trou?"
+
+msgid "You listen for a while, but no impact sound can be heard this time."
+msgstr "Tu écoutes un moment, mais aucun bruit d’impact ne se fait entendre cette fois."
+
+msgid "After six or so seconds, you hear the faint impact of the fish against something."
+msgstr "Au bout de six secondes un peu près, tu entends le léger bruit du poisson qui a touché un truc."
+
+msgid "Throw all your fish into the hole?"
+msgstr "Jeter tout les poissons dans le trou?"
+
+msgid "Throw all of them"
+msgstr "Jeter tout les poissons"
+
+msgid "Just throw one"
+msgstr "Jeter qu'un seul poisson"
+
+msgid "Don't"
+msgstr "Ne rien faire"
+
+msgid "You throw each and every fish into the hole."
+msgstr "Tu lances chacun son tour, chaque poisson dans le trou."
+
+msgid "Some of them make sounds when they hit the bottom, but many don't."
+msgstr "Certains font du bruit lorsqu'ils arrivent au sol, et certains non."
+
+msgid "After a while, you run out of fish."
+msgstr "Puis à un moment, tu n'as plus de poissons."
+
+msgid "Your hands smell terrible, and you feel like you accomplished nothing."
+msgstr "Tes mains puent le poissons, et tu te dis que ça n’a servi à rien."
+
+msgid "No. You're not my type."
+msgstr "Non. T'es pas mon type."
+
+msgid "(You're not her type.)"
+msgstr "(Je ne suis pas son type.)"
+
+msgid "T-thanks! Y-you're a good person!"
+msgstr "M-Merci! T-tu es une personne géniale!"
+
+msgid "Is this head OK?"
+msgstr "Cette tête est OK?"
+
+msgid "T-t-this is... pretty good..."
+msgstr "C-c-c’est… plutôt bien…"
+
+msgid "Glad that's solved."
+msgstr "Contente que ce soit réglé."
+
+msgid "Ju-just wondering though... where exactly did you get this?"
+msgstr "Ju-juste pour savoir… tu l'as eu où?"
+
+msgid "I... I don't think the previous owner needs it anymore..."
+msgstr "Je...je ne pense pas que l'ancien propriétaire en avait encore besoin..."
+
+msgid "O-oh......."
+msgstr "O-oh......."
+
+msgid ".........."
+msgstr ".........."
+
+msgid "An empty lamp that fell from that post."
+msgstr "Une lampe vide tombée du lampadaire."
+
+msgid "Whatever was inside is gone."
+msgstr "Ce qu'il y avait à l'intérieur a disparu."
+
+msgid "Can I find a use for this?"
+msgstr "Je pourrais y trouver une utilité?"
+
+msgid "Take ${item:ch1.forest_lamp_empty}?"
+msgstr "Prendre la ${item:ch1.forest_lamp_empty}?"
+
+msgid "I can't reach up there."
+msgstr "Je n'arrive pas à l'atteindre."
+
+msgid "And even if I could, I can't see the point in fixing the lamp."
+msgstr "Et même si je le pouvais, je ne vois pas l’intérêt de réparer cette lampe."
+
+msgid "I still can't reach..."
+msgstr "Je n'y arrive toujours pas..."
+
+msgid "Besides, it's not like a secret door will open just because I fixed this particular lamp."
+msgstr "Et ce n’est pas comme si une porte secrète allait s’ouvrir juste parce que j’ai réparé cette lampe en particulier..."
+
+msgid "There's seriously no point in that."
+msgstr "Non vraiment aucun intérêt à ça."
+
+msgid "Fascinating creatures."
+msgstr "Des créatures fascinantes."
+
+msgid "Naturally emitting light can be a great asset to one's value."
+msgstr "Avoir une lampe qui émet une lumière naturel peut être vraiment très utile."
+
+msgid "Is this OK?"
+msgstr "C'est BON comme ça?"
+
+msgid "I-I-I guess it could be worse..."
+msgstr "Ç-ç-ça pourrait être pire…"
+
+msgid "Thank you! I didn't think you would come back!"
+msgstr "Merci! Je croyais pas que tu allais revenir!"
+
+msgid "...It was my fault after all..."
+msgstr "...C'est de ma faute alors..."
+
+msgid "You're welcome, I suppose."
+msgstr "De rien, j'imagine."
+
+msgid "(Alba's eyes dart to your rune, so you quickly put it away.)"
+msgstr "(Les yeux d'Alba fixent ta rune, alors tu la ranges au plus vite.)"
+
+msgid "Ooh! I-I-I also have a rock just like that. I b-b-buried it to keep it safe."
+msgstr "Ooh! J-j-j’ai aussi une pierre comme ça. Je l’ai e-e-enterrée pour la garder en sécurité."
+
+msgid "Do you have nothing better to do than collecting rocks?"
+msgstr "Tu n’as rien de mieux à faire que de collectionner des cailloux?"
+
+msgid "Do you have nothing better to do than staring at a fire?"
+msgstr "Tu n’as rien de mieux à faire que de fixer le feu de camp?"
+
+msgid "You don't need that. My fish already taste great without it."
+msgstr "Tu n’en as pas besoin. Mon poisson a déjà un goût délicieux sans ça."
+
+msgid "I-i-is that for me...?!"
+msgstr "C-c-c'est pour moi…?!"
+
+msgid "...No."
+msgstr "...Non."
+
+msgid "O-oh."
+msgstr "O-oh."
+
+msgid "Let's not provoke her."
+msgstr "Ne la dérangeons pas."
+
+msgid "Don't threaten me, kid."
+msgstr "Ne me cherche pas, gamine."
+
+msgid "I will shred you."
+msgstr "Je vais te réduire en poussières."
+
+msgid "I'd rather not go around cutting random cables."
+msgstr "J’préfère pas couper des câbles au hasard."
+
+msgid "P-p-please don't...! I'm fragile..."
+msgstr "S-s-s’il te plaît, non…! Je suis fragile…"
+
+msgid "I would advise you not to challenge me."
+msgstr "Je te déconseille de me tester."
+
+msgid "There's no need to break it."
+msgstr "Pas besoin de le casser."
+
+msgid "You could probably smash the mirror with this."
+msgstr "Tu pourrais sûrement briser le miroir avec ça."
+
+msgid "Break the mirror?"
+msgstr "Casser le miroir?"
+
+msgid "You prepare to break the mirror..."
+msgstr "Tu te prépares à casser le miroir..."
+
+msgid "But you notice there's a door handle on it."
+msgstr "Mais tu remarques qu’il y a une poignée de porte dessus."
+
+msgid "It doesn't seem to be locked."
+msgstr "On dirait que c'est ouvert."
+
+msgid "I don't do barter."
+msgstr "Je ne fais pas de troc."
+
+msgid "N-n-no thank you."
+msgstr "N-n-non, merci."
+
+msgid "I don't need it."
+msgstr "Je n’en ai pas besoin."
+
+msgid "You may give it to someone who does."
+msgstr "Tu peux le donner à quelqu’un d’autre qui en a vraiment besoin."
+
+msgid "Is this OK? I'm sorry, it's the only thing I could find..."
+msgstr "Ça va? Je suis désolée, c’est tout ce que j’ai pu trouver…"
+
+msgid "W-Wow!! T-t-this is amazing...!!!"
+msgstr "W-Wow!! C-c-c'est génial…!!!"
+
+msgid "Thank you s-s-s-so much!"
+msgstr "Merci b-b-b-beaucoup!"
+
+msgid "...You're... welcome...?"
+msgstr "...Y'a pas...de quoi...?"
+
+msgid "(To each their own, I suppose)"
+msgstr "(Chacun ses goûts, j’imagine)"
+
+msgid "A bucket full of bones and other terrible-smelling organic garbage."
+msgstr "Un seau rempli d’os et d’autres déchets organiques malodorants."
+
+msgid "A cable runs through here."
+msgstr "Un câble passe par ici."
+
+msgid "The cable runs into the woods, against the cliff."
+msgstr "Le câble passe dans les bois, le long de la falaise."
+
+msgid "The cable runs into the woods."
+msgstr "Le câble passe dans les bois."
+
+msgid "A campfire."
+msgstr "Un feu de camp."
+
+msgid "There's no fire, so right now it's just a camp."
+msgstr "Bon il n'y a plus de feu, donc là c'est plutôt un camp."
+
+msgid "A camp."
+msgstr "Un camp."
+
+msgid "The fire is on. It seems to produce heat too."
+msgstr "Le feu est allumé. Il semble dégager de la chaleur."
+
+msgid "A crow standing on a stump."
+msgstr "Un corbeau est perché sur une souche."
+
+msgid "They're everywhere, huh?"
+msgstr "Ils sont partout, hein?"
+
+msgid "Now is not the time for that."
+msgstr "Là, j'ai pas le temps pour ça."
+
+msgid "Small mushrooms surround a patch of dead grass."
+msgstr "De petits champignons entourent une parcelle d’herbe morte."
+
+msgid "W-what..."
+msgstr "Q-quoi..."
+
+msgid "What happened? It was so sudden..."
+msgstr "Qu’est-ce qui vient de se passer? Je ne m’y attendais pas du tout…"
+
+msgid "Am I trapped inside of something?"
+msgstr "Est-ce que je suis coincée dans quelque chose?"
+
+msgid "I can barely move..."
+msgstr "Je n'arrive même pas à bouger..."
+
+msgid "Ugh... it's all soggy and... squishy..."
+msgstr "Beurk...C’est tout humide et... ça colle..."
+
+msgid "This is suffocating... I don't like closed spaces..."
+msgstr "J’étouffe là-dedans… Je n'aime pas les endroits trop serrés..."
+
+msgid "Aahh... I hate this... I'm going to be sick...!"
+msgstr "Aahh... Je déteste ça... Je ne me sens pas bien...!"
+
+msgid "Wait... calm down."
+msgstr "… Je dois me calmer."
+
+msgid "I can move my arms, somewhat."
+msgstr "Je peux un peu bouger les bras."
+
+msgid "Think."
+msgstr "Réfléchis."
+
+msgid "Let's see... do I have anything that could help me?"
+msgstr "J'ai peut-être quelque chose qui peut m'aider?"
+
+msgid "Maybe something sharp..."
+msgstr "Peut-être un truc coupant…"
+
+msgid "Oh, scissors...!"
+msgstr "Oh, les ciseaux...!"
+
+msgid "Sorry, but I don't feel like being eaten today."
+msgstr "Désolée, mais j’ai pas trop envie de me faire dévorer aujourd’hui."
+
+msgid "I can cross off \"being digested alive\" from my to-do list."
+msgstr "Au moins je peux rayer “être digérée vivant” de ma liste."
+
+msgid "Good thing I had those scissors... ugh..."
+msgstr "Heureusement que j'avais les ciseaux... pff..."
+
+msgid "Now... where am I?"
+msgstr "Je suis où, maintenant?"
+
+msgid "It's no good... I can't do anything..."
+msgstr "Ça ne va pas le faire… Je ne peux rien faire…"
+
+msgid "Am I going to die... inside this thing?"
+msgstr "Je vais mourir... À l'intérieur de ce truc?"
+
+msgid "Nobody will even find my body..."
+msgstr "Personne va retrouver mon corps..."
+
+msgid "Sigh... what a pointless way to go."
+msgstr "Pfff… Quelle mort nulle."
+
+msgid "What is this smell... it's making me want to puke..."
+msgstr "Cette odeur… elle me donne envie de vomir…"
+
+msgid "My legs... are also itching..."
+msgstr "Mes jambes… elles me grattent…"
+
+msgid "Wait, could it be...?"
+msgstr "Non attends, ne me dis pas que...?"
+
+msgid "Oh god... is this thing digesting me!?"
+msgstr "Oh non… Ce truc est en train de me digérer!?"
+
+msgid "Nononono.... I don't want to die like that!!!"
+msgstr "Nonnonnonnon... Je ne veux pas mourir comme ça!!!"
+
+msgid "I tried kicking around and fighting it as much as I could."
+msgstr "J’ai essayé de me débattre autant que possible."
+
+msgid "But soon enough, my skin started burning, confirming my fears."
+msgstr "Mais très vite, ma peau a commencé à me brûler, ce qui confirmait mes craintes."
+
+msgid "The more I squirmed, the more the digestive juices got all over me."
+msgstr "Plus je bougeais, plus je me faisais digérer en me faisant recouvrir par des sucs digestifs."
+
+msgid "The more I screamed, the more the gas burned my nose and throat from inside."
+msgstr "Plus je criais, plus le gaz me brûlait l’intérieur du nez et de la gorge."
+
+msgid "It seems that the moment I stepped into that circle, my fate had been sealed."
+msgstr "On dirait que dès que j’ai mis un pied dans ce cercle, mon destin était scellé."
+
+msgid "A lamppost that's missing its lamp."
+msgstr "Un lampadaire sans sa lampe."
+
+msgid "Now it's just a post."
+msgstr "Maintenant c'est juste un poteau."
+
+msgid "A post."
+msgstr "Un poteau."
+
+msgid "A wooden log."
+msgstr "Une bûche en bois."
+
+msgid "This is not the time to sit around."
+msgstr "Ce n'est pas le moment de se reposer."
+
+msgid "A big mirror is embedded in the tree trunk."
+msgstr "Un grand miroir est incrusté dans le tronc."
+
+msgid "A door handle can be seen."
+msgstr "On peut voir une poignée de porte."
+
+msgid "Your reflection stares anxiously back at you."
+msgstr "Ton reflet a l’air inquiet."
+
+msgid "On a closer inspection, there's a door handle on the mirror."
+msgstr "En y regardant de plus près, il y a bien une poignée sur le miroir."
+
+msgid "Check behind the mirror?"
+msgstr "Vérifier derrière le miroir?"
+
+msgid "The tree... is hollow...?"
+msgstr "L'arbre... il est creux...?"
+
+msgid "Has anything changed now that I threw all those fish in?"
+msgstr "J'ai changé quelque chose en jetant tous ces poissons?"
+
+msgid "I can't see the bottom, but it's really deep."
+msgstr "Impossible de voir ce qu’il y a en bas, mais c’est vraiment très profond."
+
+msgid "Why is the inside of the tree like this?"
+msgstr "Pourquoi l’intérieur de l’arbre est comme ça?"
+
+msgid "Doesn't seem like it."
+msgstr "On dirait que non."
+
+msgid "The roots of a massive tree. There's blue mushrooms everywhere."
+msgstr "Les racines d’un arbre gigantesque. Il y a des champignons bleus partout."
+
+msgid "It reads: \"STOP! Do not walk inside the fairy ring.\""
+msgstr "Il est écrit : \"STOP! N’entrez pas dans le cercle des fées.\""
+
+msgid "\"But if you do, please ask them to take their business elsewhere.\""
+msgstr "\"Si vous le faites, demandez-leur de déplacer leurs affaires ailleurs.\""
+
+msgid ""
+"South-West: Sculptor's House.\n"
+"West: Red's Treehouse."
+msgstr ""
+"Sud-Ouest : Maison du Sculpteur.\n"
+"Ouest : La Cabane dans les Arbres de Red."
+
+msgid ""
+"South: Train Station.\n"
+"East: Locked Site."
+msgstr ""
+"Sud : Gare.\n"
+"Est : Zone Verrouillée."
+
+msgid "The sign says \"Alba's Shop\""
+msgstr "Il est écrit \"Boutique d’Alba\""
+
+msgid "A curtain covers the stand."
+msgstr "Un rideau cache l'intérieur du stand."
+
+msgid "Peek behind curtain?"
+msgstr "Jeter un œil derrière le rideau?"
+
+msgid "There's some trays aligned for display, but there's nothing on them."
+msgstr "Il y a quelques plateaux alignés, mais rien n'y est exposé."
+
+msgid "You decided to save your curiosity for later."
+msgstr "Tu décides de garder ta curiosité pour plus tard."
+
+msgid "A stand lined up with fish of various sizes."
+msgstr "Un stand rempli de poissons de différentes tailles."
+
+msgid "The shop is closed for today."
+msgstr "La boutique est fermée pour aujourd'hui."
+
+msgid "A massive crater that you caused."
+msgstr "Un énorme cratère que tu as causé."
+
+msgid "I don't think there's anything this way that will help Kozmo..."
+msgstr "Je pense que rien ici puisse aider Kozmo."
+
+msgid "I need to get this to Kozmo as soon as possible..."
+msgstr "Je dois le ramener à Kozmo le plus rapidement possible..."
+
+msgid "Continue down this path?"
+msgstr "Continuer sur ce chemin?"

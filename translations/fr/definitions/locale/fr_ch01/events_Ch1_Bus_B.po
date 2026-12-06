@@ -1,0 +1,114 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "A creature with a huge mouth."
+msgstr "Une créature avec une énorme bouche."
+
+msgid "hhhhaaaaaa....."
+msgstr "aaahhhhhh....."
+
+msgid "(It might be best to keep my distance...)"
+msgstr "(Je ferais mieux de garder mes distances.)"
+
+msgid "A scary-looking monster."
+msgstr "Un monstre à l’apparence effrayante."
+
+msgid "It's looking at me..."
+msgstr "Il me regarde..."
+
+msgid "A person holding what seems like a lamp with fish inside."
+msgstr "Une personne tenant une sorte de lampe avec des poissons à l’intérieur."
+
+msgid "A hooded young man is lying down here."
+msgstr "Un jeune homme à capuche est allongé là."
+
+msgid "Pardon me..."
+msgstr "Excusez moi..."
+
+msgid "..."
+msgstr "..."
+
+msgid "I need some help."
+msgstr "J'ai besoin d'un peu d'aide."
+
+msgid "Yeah, I wouldn't talk to me either."
+msgstr "Ouais, je me parlerais pas non plus si j'étais à ta place."
+
+msgid "Sigh..."
+msgstr "Pff..."
+
+msgid "An odd green man."
+msgstr "Un homme vert bizarre."
+
+msgid "zzzzz"
+msgstr "zzzzz"
+
+msgid "Uh... excuse me?"
+msgstr "Euh... excusez-moi?"
+
+msgid "zzzzzZZZZZ"
+msgstr "zzzzzZZZZZ"
+
+msgid "Looks like he's trying to sleep..."
+msgstr "On dirait qu’il essaie de dormir..."
+
+msgid "Some purple blobs with ...faces?"
+msgstr "Des blobs violets avec... des visages ?"
+
+msgid "If I push them together, will they disappear?"
+msgstr "Si je les mets ensemble, ils vont disparaître?"
+
+msgid "The bus driver must be behind these curtains."
+msgstr "Le chauffeur de bus doit être derrière ces rideaux."
+
+msgid "Take a look behind the curtains?"
+msgstr "Jeter un œil derrière les rideaux?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "Some colorful goop is dripping from the ceiling."
+msgstr "Un liquide coloré dégouline du plafond."
+
+msgid "An empty seat."
+msgstr "Un siège vide."
+
+msgid "My seat. I didn't forget anything."
+msgstr "Mon siège. Je n’ai rien oublié."
+
+msgid "Should I sit back down?"
+msgstr "Je devrais m’y rasseoir?"
+
+msgid "A list of rules for the bus."
+msgstr "Une liste sur les règles à adopter dans le bus."
+
+msgid "\"No eating on the bus.\""
+msgstr "\"Ne pas manger dans le bus.\""
+
+msgid "Seems pretty reasonable."
+msgstr "Ça me semble plutôt raisonnable."
+
+msgid "The ticketing machine."
+msgstr "La machine à tickets."
+
+msgid "You can see the bus stop and some trees out the window."
+msgstr "On voit l’arrêt de bus et quelques arbres à travers la fenêtre."
+
+msgid "...She actually got off?"
+msgstr "…Elle est vraiment descendue?"
+
+msgid "...Huh."
+msgstr "...Pff."

@@ -1,0 +1,300 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "Psst..."
+msgstr "Psst..."
+
+msgid "Over here."
+msgstr "Par ici."
+
+msgid "Oh. A human."
+msgstr "Oh. Un humain."
+
+msgid "I see."
+msgstr "Mhmh."
+
+msgid "Strange."
+msgstr "Bizarre."
+
+msgid "How did you make it all the way here?"
+msgstr "Comment as-tu réussi à arriver jusqu'ici?"
+
+msgid "Um..."
+msgstr "Hum..."
+
+msgid "Well, no matter."
+msgstr "Bon, tant pis."
+
+msgid "This isn't ideal but..."
+msgstr "Ce n’est pas l’idéal mais…"
+
+msgid "...It'll do, I suppose."
+msgstr "Ça fera l’affaire, je pense."
+
+msgid "Who are you?"
+msgstr "Qui es-tu?"
+
+msgid "I do not have a name."
+msgstr "Je n'ai pas de nom."
+
+msgid "(What was that..?)"
+msgstr "(C'était quoi ça…?)"
+
+msgid "Miss Knives is roaming around."
+msgstr "Miss Knives est quelque part par ici."
+
+msgid "Miss Knives..."
+msgstr "Miss Knives..."
+
+msgid "I think I met her."
+msgstr "Je crois que je l’ai déjà vu."
+
+msgid "Yes, I saw that."
+msgstr "Oui, j'ai vu ça."
+
+msgid "You really brought out the \"crazy\" in her."
+msgstr "Tu as vraiment fais ressortir une certaine \"folie\" en elle."
+
+msgid "..."
+msgstr "..."
+
+msgid "(I didn't exactly do anything...)"
+msgstr "(Je n'ai rien fait mais bon...)"
+
+msgid "I need to find a way out of this place."
+msgstr "Je dois trouver un moyen de sortir d'ici."
+
+msgid "I'm looking for a cursed door."
+msgstr "Je cherche une porte maudite."
+
+msgid "Of course."
+msgstr "Je vois."
+
+msgid "We have a common goal."
+msgstr "Nous avons un objectif commun."
+
+msgid "To avoid you wandering aimlessly until you get killed..."
+msgstr "Pour éviter que tu erres sans but jusqu’à ce que tu te fasses tuer…"
+
+msgid "...I'll help you."
+msgstr "...Je vais t'aider."
+
+msgid "Alright."
+msgstr "D'accord."
+
+msgid "So..."
+msgstr "Mmh..."
+
+msgid "Why don't you have a name?"
+msgstr "Pourquoi tu n'as pas de nom?"
+
+msgid "How do I get out of here?"
+msgstr "Comment je peux sortir d’ici?"
+
+msgid "My items are gone"
+msgstr "Je n'ai plus mes affaires"
+
+msgid "You don't have a name?"
+msgstr "Tu n'as pas de prénom?"
+
+msgid "I wasn't given one."
+msgstr "Je ne m'en ai pas donné un."
+
+msgid "But when you live a solitary life, you don't need a name."
+msgstr "Mais quand on mène une vie solitaire, on n’a pas besoin de nom."
+
+msgid "You're free to call me what you wish."
+msgstr "Tu es libre de m’appeler comme tu veux."
+
+msgid "You humans seem to want to name everything."
+msgstr "Vous, les humains, vous voulez toujours donner un nom à tout."
+
+msgid "I'll call you Spider."
+msgstr "Mhh, je vais t'appeler Spider."
+
+msgid "That's a terrible name."
+msgstr "C'est un nom vraiment affreux."
+
+msgid "Do you call other humans \"Human\"?"
+msgstr "Tu appelles les autres humains simplement “Humain”?"
+
+msgid "There are several strange objects scattered around this place."
+msgstr "Il y a plusieurs objets étranges éparpillés ici et là."
+
+msgid "After you find them, you'll need to figure out how to unseal them."
+msgstr "Une fois que tu les auras trouvés, il te faudra comprendre comment les desceller."
+
+msgid "How will I know what I'm looking for?"
+msgstr "Comment je peux savoir à quoi ressemble ces fameux objets?"
+
+msgid "You'll know it when you see it."
+msgstr "Tu le sauras quand tu les verras."
+
+msgid "...Okay."
+msgstr "...Okay."
+
+msgid "By the way..."
+msgstr "Au fait..."
+
+msgid "I came in here with a lot of things but... they're all gone."
+msgstr "Je suis arrivée ici avec plein de choses mais... tout a disparu."
+
+msgid "If I don't get them back..."
+msgstr "Si je ne peux pas les récupérer..."
+
+msgid "Don't worry. You'll have them if you get out of here."
+msgstr "Ne t’en fais pas. Tu les retrouveras si tu sors d’ici."
+
+msgid "I hear her coming."
+msgstr "Elle arrive."
+
+msgid "You need to hide."
+msgstr "Cache-toi."
+
+msgid "Huh?"
+msgstr "Hein?"
+
+msgid "Go, now!"
+msgstr "Pars, maintenant!"
+
+msgid "Oh..."
+msgstr "Oh..."
+
+msgid "The door is gone.."
+msgstr "La porte a disparu..."
+
+msgid "The door has no keyhole."
+msgstr "La porte n’a pas de serrure."
+
+msgid "Looks like a guest book. It has no signatures."
+msgstr "On dirait un livre d’or. Il n’y a aucune signature."
+
+msgid "A large couch."
+msgstr "Un grand canapé."
+
+msgid "An empty flower vase."
+msgstr "Un vase vide."
+
+msgid "Purple flowers in a vase."
+msgstr "Des fleurs violettes dans un vase."
+
+msgid "I could use these flowers..."
+msgstr "Je peux utiliser ces fleurs…."
+
+msgid "Bring the flowers to the plant?"
+msgstr "Ramener les fleurs à la plante?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "\"Thank you.\""
+msgstr "\"Merci.\""
+
+msgid "A coat hanger."
+msgstr "Un porte-manteau."
+
+msgid "I'm keeping mine on."
+msgstr "Je garde le mien."
+
+msgid "A floor lamp."
+msgstr "Une lampe de salon."
+
+msgid "A portrait of a person with tentacles for a head."
+msgstr "Un portrait d’une personne avec des tentacules à la place de sa tête."
+
+msgid "A portrait of a girl with very long nails."
+msgstr "Un portrait d’une fille avec des ongles très longs."
+
+msgid "A portrait of a person with horns."
+msgstr "Un portrait d’une personne avec des cornes."
+
+msgid "A portrait of a person with a flower pot for a head."
+msgstr "Un portrait d’une personne avec un pot de fleurs à la place de la tête."
+
+msgid "They must smell really nice."
+msgstr "Ils doivent sentir vraiment bon."
+
+msgid "A portrait of a person with a butterfly on their face."
+msgstr "Un portrait d’une personne avec un papillon sur le visage."
+
+msgid "Is the butterfly a part of their face? Or just resting on it?"
+msgstr "Le papillon fait partie de son visage? Ou il est simplement posé dessus?"
+
+msgid "A portrait of a person with one eye."
+msgstr "Un portrait d'une personne avec un œil."
+
+msgid "A portrait of a person with blood running down their face."
+msgstr "Un portrait d’une personne avec du sang coulant sur son visage."
+
+msgid "Can they see properly?"
+msgstr "Il arrive à voir correctement?"
+
+msgid "A portrait of a person with flowers for eyes."
+msgstr "Un portrait d’une personne avec des fleurs à la place des yeux."
+
+msgid "A portrait of several characters with big eyes."
+msgstr "Un portrait de plusieurs personnages aux grands yeux."
+
+msgid "A portrait of a person with an octopus plush for a head."
+msgstr "Un portrait d’une personne avec une peluche pieuvre à la place de la tête."
+
+msgid "A portrait of a scary lady. There's a grinning person above it."
+msgstr "Un portrait d’une dame effrayante. Il y a une personne souriante au-dessus."
+
+msgid "Both look unsettling..."
+msgstr "Les deux ont l’air inquiétants…"
+
+msgid "A painting that's mostly just blue."
+msgstr "Une peinture peinte entièrement bleue."
+
+msgid "Touch it?"
+msgstr "La toucher?"
+
+msgid "A bunch of blue powder sticks to your finger."
+msgstr "Un tas de poudre bleu est collé à ton doigt."
+
+msgid "It should be easy to scrap off and collect more, as long as you have something to carry it with."
+msgstr "Ça devrait être facile à gratter pour en récupérer plus, si tu aurais quelque chose pour le transporter."
+
+msgid "(You wipe it off.)"
+msgstr "(Tu l’essuies.)"
+
+msgid "Creepy portraits adorn the walls."
+msgstr "Des portraits inquiétants ornent les murs."
+
+msgid "A broken pot where Spider was."
+msgstr "Un pot cassé. C'est là où se trouvait Spider."
+
+msgid "There's something here..."
+msgstr "Il y a quelque chose ici…"
+
+msgid "Take ${item:ch1.rainbow_potion_tmp}?"
+msgstr "Prendre la ${item:ch1.rainbow_potion_tmp}?"
+
+msgid "A vase with a single flower."
+msgstr "Un vase avec une seule fleur."
+
+msgid "There's nothing here."
+msgstr "Il n’y a rien ici."
+
+msgid "It's no use... It's just a wall now."
+msgstr "Ça ne sert à rien… Ce n’est qu’un simple mur maintenant."
+
+msgid "You can hear someone crying inside."
+msgstr "Tu entends quelqu’un pleurer à l’intérieur."
+
+msgid "You can hear someone singing on the other side."
+msgstr "Tu entends quelqu’un chanter de l’autre côté."

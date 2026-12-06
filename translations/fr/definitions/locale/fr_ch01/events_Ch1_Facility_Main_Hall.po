@@ -1,0 +1,597 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "So..."
+msgstr "Alors..."
+
+msgid "What is this place?"
+msgstr "C’est quoi cet endroit?"
+
+msgid "What do I do about the primals?"
+msgstr "Que dois-je faire pour les primitifs?"
+
+msgid "How do you know Sai?"
+msgstr "Comment tu connais Sai?"
+
+msgid "Never mind"
+msgstr "Laisse tomber."
+
+msgid "What exactly is this place?"
+msgstr "On est où ici?"
+
+msgid "Dunno!"
+msgstr "Aucune idée!"
+
+msgid "Nobody's been here for hundreds of years though."
+msgstr "Mais personne est venu ici depuis des siècles."
+
+msgid "Interesting."
+msgstr "Ah ouais?..."
+
+msgid "There's... shadowy-looking demons roaming around this place."
+msgstr "Y'a des sortes de démons sombres qui rôdent dans le coin."
+
+msgid "Indeed!"
+msgstr "Ouaip!"
+
+msgid "They are called primals."
+msgstr "Ils sont appelées les primordiaux."
+
+msgid "Best not to approach them."
+msgstr "Mieux vaut ne pas s'approcher d'eux."
+
+msgid "Told you so."
+msgstr "Je te l'avais dit."
+
+msgid "You two said you've had several encounters with each other?"
+msgstr "Vous deux, vous vous êtes croisés plusieurs fois, c’est ça?"
+
+msgid "I do a lot of rituals."
+msgstr "Je fais beaucoup de rituels."
+
+msgid "A lot of rituals?"
+msgstr "Beaucoup de rituels?"
+
+msgid "And... you've survived?"
+msgstr "Et… tu as survécu à tout ça?"
+
+msgid "You almost look disappointed."
+msgstr "On dirait que t'es presque déçue."
+
+msgid "Rune bounces up and down."
+msgstr "Rune saute sur place."
+
+msgid "By the way..."
+msgstr "D'ailleurs..."
+
+msgid "The way to go \"deeper\" seems to be flooded."
+msgstr "Le chemin pour aller plus loin a l’air inondé."
+
+msgid "Do I have to swim...?"
+msgstr "Ça veut dire que je dois nager?"
+
+msgid "Do you? I wonder!"
+msgstr "Qui sait? Peut-être bien que oui!"
+
+msgid "Sigh..."
+msgstr "Ahh..."
+
+msgid "Miss Lacie!"
+msgstr "Mademoiselle Lacie!"
+
+msgid "Have you misplaced Mr. Sai?"
+msgstr "Vous auriez perdu Monsieur Sai?"
+
+msgid "Uh..."
+msgstr "Euh..."
+
+msgid "Something like that."
+msgstr "C'est un peu près ça."
+
+msgid "How come?"
+msgstr "Pourquoi?"
+
+msgid "..."
+msgstr "..."
+
+msgid "I'm just more comfortable being alone."
+msgstr "Je suis juste plus à l’aise toute seule."
+
+msgid "Ooh! I feel the same!"
+msgstr "Ohh! C'est pareil pour moi!"
+
+msgid "Anyway..."
+msgstr "Bref..."
+
+msgid "How did I miss the lighthouse?"
+msgstr "Comment j'ai pu rater le phare?"
+
+msgid "How will you get out of here?"
+msgstr "Comment tu comptes sortir d’ici?"
+
+msgid "Tell me more about Sai."
+msgstr "Dis moi en plus sur Sai."
+
+msgid "So... I went north, but somehow I didn't come across the lighthouse."
+msgstr "Alors… je suis partie vers le nord, mais je ne suis pas tombée sur le phare."
+
+msgid "Where did I go wrong?"
+msgstr "Qu'est-ce que j'ai fait de mal?"
+
+msgid "Hmm..."
+msgstr "Mhh..."
+
+msgid "Did you reach the lake?"
+msgstr "Tu as atteint le lac?"
+
+msgid "Yes."
+msgstr "Oui."
+
+msgid "Did you cross the lake?"
+msgstr "Tu l'as traversé?"
+
+msgid "Yes, I took a boat."
+msgstr "Ouip, avec le bateau."
+
+msgid "You should have been able to spot it from there!"
+msgstr "Tu aurais dû pouvoir le voir de là!"
+
+msgid "Oh, I couldn't see much because of the fog, so I just tried to keep rowing in the same direction."
+msgstr "Oh, je ne voyais pas grand-chose à cause du brouillard, alors j’ai juste continué à ramer dans la même direction."
+
+msgid "I must have taken a wrong turn somewhere..."
+msgstr "J’ai dû me tromper de chemin..."
+
+msgid "That's too bad."
+msgstr "Ça ne m'arrange pas du tout."
+
+msgid "If this place is a dead end, how do you intend to leave?"
+msgstr "Si cet endroit est une impasse, comment tu comptes partir?"
+
+msgid "I will stick around here for a bit longer!"
+msgstr "Je vais rester encore un peu ici!"
+
+msgid "But after that?"
+msgstr "Et après?"
+
+msgid "After that what?"
+msgstr "Après quoi?"
+
+msgid "How do you plan to get out?"
+msgstr "Comment tu comptes partir?"
+
+msgid "I don't plan to get out for the moment! I will stick around for a bit longer!"
+msgstr "Je n’ai pas l’intention de partir pour le moment! Je vais rester ici encore un peu!"
+
+msgid "But..."
+msgstr "Mais..."
+
+msgid "Miss Lacie, I will stick around here for a bit longer!"
+msgstr "Mademoiselle Lacie, je vais rester ici encore un peu!"
+
+msgid "I see..."
+msgstr "Je vois..."
+
+msgid "Do you know anything else about Sai? What kind of person is he?"
+msgstr "Tu sais quelque chose sur Sai? Sur le genre de personne qu'il est?"
+
+msgid "Hmmm..."
+msgstr "Hmmm..."
+
+msgid "I don't know."
+msgstr "Non."
+
+msgid "He never talks about himself."
+msgstr "Il ne parle jamais de lui."
+
+msgid "And he never gives me runes."
+msgstr "Et il ne me donne jamais de runes."
+
+msgid "Is he a demon?"
+msgstr "C'est un démon?"
+
+msgid "He's not!"
+msgstr "Pas du tout!"
+
+msgid "Oh... really?"
+msgstr "Oh sérieux?"
+
+msgid "Although there is something different about him."
+msgstr "Même s’il y a quelque chose de différent chez lui."
+
+msgid "Much like you, Miss Lacie, I couldn't tell right away that he's human."
+msgstr "Un peu comme vous, Mademoiselle Lacie, je n’ai pas vu tout de suite que c'était un humain."
+
+msgid "Normally I can smell it from quite far!"
+msgstr "Alors que normalement, je le sens venir de très loin!"
+
+msgid "Oh."
+msgstr "Oh."
+
+msgid "Strange."
+msgstr "Bizarre."
+
+msgid "The way forward is blocked by some sort of door."
+msgstr "Le passage est bloqué par une sorte de porte."
+
+msgid "This wasn't here before..."
+msgstr "Elle n’était pas là avant…"
+
+msgid "(It's dead...?)"
+msgstr "(Il est… mort ?)"
+
+msgid "Good riddance."
+msgstr "Bon débarras."
+
+msgid "Another one..?"
+msgstr "Encore un…?"
+
+msgid "That makes two."
+msgstr "Ça en fait deux."
+
+msgid "(What killed it...?)"
+msgstr "(Qu’est-ce qui l’a tué..?)"
+
+msgid "Are you sensing a pattern here or is it just me?"
+msgstr "J'ai une impression de déjà vu ou c'est juste moi…?"
+
+msgid "(Really... what happened here?)"
+msgstr "Sérieusement… qu’est-ce qui s’est passé ici?)"
+
+msgid "Must be my imagination."
+msgstr "Ça doit juste être mon imagination."
+
+msgid "Ooh!"
+msgstr "Ooh!"
+
+msgid "Miss L-"
+msgstr "Mademoiselle L-"
+
+msgid "Shh!"
+msgstr "Chuut!"
+
+msgid "...?"
+msgstr "...?"
+
+msgid "I don't give my name to just anyone, Rune."
+msgstr "Je ne donne pas mon nom à n’importe qui, Rune."
+
+msgid "Very wise!"
+msgstr "Très sage de ta part!"
+
+msgid "What?!"
+msgstr "Quoi?!"
+
+msgid "You told this goblin your name but not me?"
+msgstr "Tu as donné ton nom à ce gobelin mais pas à moi?"
+
+msgid "You're still suspicious."
+msgstr "Je me méfie encore de toi."
+
+msgid "Suspicious?"
+msgstr "Tu te méfies?"
+
+msgid "What can I even do with your name? This is ridiculous."
+msgstr "Qu'est-ce que je vais faire de ton nom dans tout les cas? C'est stupide."
+
+msgid "I read of a curse that can kill someone just by writing their name in a notebook."
+msgstr "J'ai lu que l'on pouvait tuer des gens juste en écrivant leur nom dans un carnet."
+
+msgid "Is that the same place you read about the salt?"
+msgstr "C'est là que tu as lu l'effet du sel sur les démons?"
+
+msgid "Hello Mr. Sai!"
+msgstr "Bonjour Monsieur Sai!"
+
+msgid "Yo."
+msgstr "Yo."
+
+msgid "Rune, you know him?"
+msgstr "Rune, tu le connais?"
+
+msgid "Yes! Though my encounters with Mr. Sai are often brief, as he does not provide me with runes."
+msgstr "Oui! Même si mes rencontres avec Monsieur Sai sont souvent brèves, puisqu’il ne me fournit pas de runes."
+
+msgid "Give me a break man, it's not like those things are just lying around."
+msgstr "Oh, ça va hein, ce n'est pas comme si ces trucs étaient partout."
+
+msgid "(I guess that's true...)"
+msgstr "(J'imagine qu'il dit la vérité…)"
+
+msgid "(Well, I did find one...)"
+msgstr "(J'en ai déjà trouvé une, moi…)"
+
+msgid "(They kind of are, though...)"
+msgstr "(Il faut avouer que c’est un peu vrai…)"
+
+msgid "How did you get here?"
+msgstr "Comment tu es arrivé ici?"
+
+msgid "I walked."
+msgstr "À pied."
+
+msgid "I see."
+msgstr "Okay."
+
+msgid "Unfortunately, I'm still looking for the lighthouse."
+msgstr "Aussi, je cherche toujours ce fameux phare."
+
+msgid "Ooh."
+msgstr "Ooh."
+
+msgid "The lighthouse isn't here! You must have taken a wrong turn somewhere."
+msgstr "Le phare n'est pas par là! Tu as dû te tromper d'endroit à un moment."
+
+msgid "And there's no way to go back outside from here."
+msgstr "Et on ne peut plus ressortir d’ici."
+
+msgid "What?"
+msgstr "Quoi?"
+
+msgid "We're stuck here?"
+msgstr "On est coincés ici?"
+
+msgid "Possibly. Some doorknobs are one-way only."
+msgstr "C'est possible. Certaines poignées ne fonctionnent que dans un sens."
+
+msgid "Rune, do you have any idea where I could go from here to reach the lighthouse?"
+msgstr "Rune, tu aurais une idée de où je pourrais passer pour aller au phare?"
+
+msgid "The only way forward is by going deeper down."
+msgstr "Il faudrait descendre pour pouvoir sortir."
+
+msgid "The stairs are right there, in fact!"
+msgstr "Les escaliers sont juste là, d’ailleurs!"
+
+msgid "That looks like a dead end."
+msgstr "On dirait que ma mort arrive."
+
+msgid "Yes, death is highly probable at all times!"
+msgstr "Oui, la mort est toujours une possibilité!"
+
+msgid "But, I heard there's a cursed door down there somewhere."
+msgstr "Mais j’ai entendu dire qu’il y avait une porte maudite là-dessous."
+
+msgid "If you're lucky, it might lead you somewhere!"
+msgstr "Avec un peu de chance, elle pourrait t’emmener quelque part!"
+
+msgid "Or if you're unlucky, it might not!"
+msgstr "Et si tu n’as pas de chance… peut-être pas!"
+
+msgid "(Another cursed door huh...)"
+msgstr "(Une autre porte maudite…?)"
+
+msgid "(If there's a cursed door, then maybe there's a way out of here.)"
+msgstr "(S’il y a une autre porte maudite, c'est qu'il y a un autre moyen de sortir d'ici?...)"
+
+msgid "(Or at the very least, I could still go home if I'm stuck.)"
+msgstr "(Ou au pire, je pourrais peut-être rentrer chez moi si je suis coincée.)"
+
+msgid "(I have the doorknob, after all.)"
+msgstr "(J'ai encore la poignée de porte, en plus.)"
+
+msgid "(That doorknob... When I got it in the mail, it came with instructions. Almost like a ritual.)"
+msgstr "(Cette poignée… Quand je l’ai reçu par la poste, il y avait des instructions avec. Presque comme un rituel.)"
+
+msgid "(It involved folding my ritual letter into an origami lily, and placing it in some vase.)"
+msgstr "(Il fallait plier ma lettre en un lys en origami, et la placer dans un vase.)"
+
+msgid "(I thought it was a joke, but...)"
+msgstr "(Je pensais que c'était une blague mais..)"
+
+msgid "\"It's imperative that you learn how to fold it, if you don't, you'll regret it.\""
+msgstr "\"Il est impératif que tu saches le plier. Sinon, tu le regretteras.\""
+
+msgid "(Anyways, I brought the folding instructions with me, just in case.)"
+msgstr "(De toute façon, j’ai pris les instructions de pliage avec moi, au cas où.)"
+
+msgid "Yo, you there? You're spacing out."
+msgstr "Yo, t'es là? T'as l'air dans la lune."
+
+msgid "Ah... yeah."
+msgstr "Ah... ouais."
+
+msgid "Good luck on your quest!"
+msgstr "Bonne chance pour ta quête!"
+
+msgid "I have just the thing for you!"
+msgstr "J'ai justement quelque chose pour toi!"
+
+msgid "It's a map!"
+msgstr "C'est une carte!"
+
+msgid "A map...?"
+msgstr "Une carte...?"
+
+msgid "Let's see, here you go!"
+msgstr "Tiens, la voilà!"
+
+msgid "I love runes!"
+msgstr "J'adore les runes!"
+
+msgid "Yay! Today is my lucky day!"
+msgstr "Yay! C’est mon jour de chance!"
+
+msgid "Are we doing my idea?!"
+msgstr "Est-ce que tu veux enfin faire mon idée?!"
+
+msgid "No."
+msgstr "Non."
+
+msgid "But it might work!"
+msgstr "Mais ça peut marcher!"
+
+msgid "We just have to pick up water from here and empty it somewhere."
+msgstr "On doit juste prendre de l’eau ici et la vider ailleurs."
+
+msgid "And just repeat that a couple of times."
+msgstr "Et le refaire plusieurs fois."
+
+msgid "Or, a lot of times."
+msgstr "Ou, énormément de fois."
+
+msgid "Right?"
+msgstr "Ok?"
+
+msgid "We just need, like..."
+msgstr "Il nous faut juste…"
+
+msgid "A bathtub or a sink or something."
+msgstr "Une baignoire, un évier ou un truc du genre."
+
+msgid "Eventually, the water level will be lower."
+msgstr "À force, le niveau de l'eau va baisser."
+
+msgid "This is ridiculous."
+msgstr "C'est ridicule."
+
+msgid "Here, I can carry that for you."
+msgstr "Je peux porter ça pour toi."
+
+msgid "I can do it."
+msgstr "Je peux le faire toute seule."
+
+msgid "Alriiight."
+msgstr "D'accooord."
+
+msgid "What are you doing?"
+msgstr "Qu'est-ce que vous faites?"
+
+msgid "Nothing."
+msgstr "Rien."
+
+msgid "We're lowering the water level."
+msgstr "On baisse le niveau de l’eau."
+
+msgid "Oooh..."
+msgstr "Oooh..."
+
+msgid "This looks highly inefficient!"
+msgstr "Ça a l’air vraiment inutile!"
+
+msgid "Yeah, well, why don't you help then?"
+msgstr "Ouais, alors, aide un peu, non ?"
+
+msgid "It'll go faster."
+msgstr "Ça irait plus vite."
+
+msgid "That's okay!"
+msgstr "Non merci!"
+
+msgid "I'm satisfied over here."
+msgstr "Moi je suis bien ici."
+
+msgid "Hey!"
+msgstr "Hé!"
+
+msgid "I think the water level already went down a bit!"
+msgstr "Je crois que le niveau de l'eau a déjà un peu baissé!"
+
+msgid "(It hasn't moved at all...)"
+msgstr "(Il n’a pas du tout bougé…)"
+
+msgid "Oh, you can keep it!"
+msgstr "Oh, tu peux le garder!"
+
+msgid "Rune doesn't need it back."
+msgstr "Rune n’en a pas besoin."
+
+msgid "A cursed artifact from the depths, best left forgotten."
+msgstr "Un artefact maudit venu des profondeurs, qu’il vaut mieux oublier."
+
+msgid "Please, I don't want to see this thing ever again."
+msgstr "S’il te plaît, je ne veux plus jamais revoir ce truc."
+
+msgid "It's a button. It probably controls the gate."
+msgstr "C’est un bouton. Il contrôle sûrement la porte."
+
+msgid "Press the button?"
+msgstr "Appuyer sur le bouton?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "Nothing happens."
+msgstr "Rien ne se passe."
+
+msgid "A large gate blocks your path."
+msgstr "Une grande porte bloque le passage."
+
+msgid "A crow standing on a white tree stump."
+msgstr "Un corbeau est perché sur une souche blanche."
+
+msgid "I can't tell if it's the same one... but I'm glad to see it."
+msgstr "Je ne sais pas si c’est le même… mais je suis contente de le revoir."
+
+msgid "Are you friends with the crows?"
+msgstr "Tu es amie avec les corbeaux?"
+
+msgid "Sorta. They appear here and there like save points."
+msgstr "Un peu. Ils apparaissent un peu partout, comme des points de sauvegarde."
+
+msgid "?????"
+msgstr "?????"
+
+msgid "The crow isn't here right now."
+msgstr "Le corbeau n’est pas là pour l’instant."
+
+msgid "A tree that seems to be growing out of the concrete floor."
+msgstr "Un arbre qui pousse directement depuis le sol en béton."
+
+msgid "(Unusual place for a tree.)"
+msgstr "(C'est un endroit étrange pour un arbre.)"
+
+msgid "The path forward is flooded."
+msgstr "Le chemin de devant est inondé."
+
+msgid "(Deeper down... do we have to go this way?)"
+msgstr "(C'est vraiment profond… on est obligés de passer par là?)"
+
+msgid "(That's impossible... does Rune expect us to swim?)"
+msgstr "(C’est impossible… Rune s’attend à ce qu’on nage?)"
+
+msgid "Hear me out."
+msgstr "Attends, écoute moi."
+
+msgid "What if we took all this water..."
+msgstr "Et si on prenait toute cette eau…"
+
+msgid "And put it somewhere else?"
+msgstr "Et qu’on la mettait autre part?"
+
+msgid "Do you have a screw loose?"
+msgstr "Tu as une case en moins?"
+
+msgid "Look, I know it sounds crazy!"
+msgstr "Écoute, je sais que ça a l’air fou!"
+
+msgid "And we'd need a bucket..."
+msgstr "Et puis, il faudrait avoir un seau..."
+
+msgid "It's impossible."
+msgstr "On y arrivera pas."
+
+msgid "And it would take a lot of trips..."
+msgstr "Et il faudrait faire beaucoup trop de voyages..."
+
+msgid "I can't believe I'm hearing this."
+msgstr "Je n'arrive pas à croire que tu peux penser qu'on peut y arriver comme ça."
+
+msgid "(But maybe... we can lower the water level somehow?)"
+msgstr "(Mais peut-être… qu’on peut faire baisser le niveau de l’eau, non?)"
+
+msgid "It's locked."
+msgstr "C'est bloqué."

@@ -1,0 +1,261 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "It's... a dead end?"
+msgstr "Il n'y a pas… d'issue?"
+
+msgid "..."
+msgstr "..."
+
+msgid "What now?"
+msgstr "On fait quoi maintenant?"
+
+msgid "We're gonna die here, aren't we?"
+msgstr "On va mourir ici, tu crois?"
+
+msgid "I don't know."
+msgstr "Aucune idée."
+
+msgid "Oh god... I really hoped I wouldn't be right."
+msgstr "Oh non... J’espérais ne pas avoir raison cette fois."
+
+msgid "I should have known. Of course it's a dead end."
+msgstr "J’aurais dû m'en douter. C'était sûr qu'il n'y avait pas d'issue."
+
+msgid "But I felt more confident walking around with you... so I thought..."
+msgstr "Mais je me sentais plus en confiance en marchant avec toi… alors j’ai pensé…"
+
+msgid "Please, let me think."
+msgstr "S'il te plaît, laisse moi réfléchir."
+
+msgid "(Think Lacie...)"
+msgstr "(Réfléchis Lacie...)"
+
+msgid "(Is there really no way out..?)"
+msgstr "(Il y a vraiment aucun moyen de sortir d'ici..?)"
+
+msgid "Can't we break the ground above us and just climb out?"
+msgstr "On ne peut pas briser le plafond et grimper?"
+
+msgid "How?"
+msgstr "Comment?"
+
+msgid "Well...."
+msgstr "Bah..."
+
+msgid "...I don't know."
+msgstr "...J'en sais rien."
+
+msgid "Sorry, that was stupid."
+msgstr "Pardon, je n'aurais pas dû dire ça c'est stupide."
+
+msgid "(Can I call someone?)"
+msgstr "(Je peux appeler quelqu'un?)"
+
+msgid "(There's no signal though...)"
+msgstr "(Il y a pas de signal par contre..)"
+
+msgid "(But... it worked before...)"
+msgstr "(Mais la dernière fois, ça n'avait rien changé...)"
+
+msgid "(It doesn't work...)"
+msgstr "(Ça ne marche pas...)"
+
+msgid "Say..."
+msgstr "Dis..."
+
+msgid "...?"
+msgstr "...?"
+
+msgid "Will you tell me your name? Since we might be dying anyway..."
+msgstr "Comment tu t'appelles? Je peux le savoir avant de mourir?.."
+
+msgid "It's Lacie."
+msgstr "C'est Lacie."
+
+msgid "Oh... that's such a nice name."
+msgstr "Oh... c'est un très joli prénom."
+
+msgid "...Thanks."
+msgstr "...Merci."
+
+msgid "After that, we stayed in silence for a few minutes."
+msgstr "Après ça, on a plus parlé pendant quelques temps."
+
+msgid "I tried thinking of options at first, but quickly ran out of alternatives."
+msgstr "Au début, j’ai essayé de trouver des solutions, mais j’ai vite été à court d’idées."
+
+msgid "Maybe there really was no way out this time."
+msgstr "Peut-être qu'il y a vraiment aucun moyen de s'en sortir cette fois."
+
+msgid "Through all of this, Aoi was awfully quiet."
+msgstr "Pendant tout ce temps, Aoi gardait un silence étrange."
+
+msgid "Um... hey."
+msgstr "Mhh...hey."
+
+msgid "Mhm..?"
+msgstr "Mhm..?"
+
+msgid "Don't panic. It won't solve anything."
+msgstr "Ne panique pas. Ça ne résoudra rien."
+
+msgid "What makes you think I'm panicking?"
+msgstr "Qu'est-ce qui te fait croire que je panique?"
+
+msgid "You're melting."
+msgstr "Tu es en train de fondre."
+
+msgid "O-Oh right..."
+msgstr "O-Oh t'as raison..."
+
+msgid "No panic... no panic..."
+msgstr "Je ne dois pas paniquer...Je ne dois pas paniquer..."
+
+msgid "Wait... you're melting."
+msgstr "Hein...Tu es en train de fondre?..."
+
+msgid "YES, I KNOW!"
+msgstr "OUI JE SAIS!"
+
+msgid "I can't stop!!!"
+msgstr "Je n'arrive pas à arrêter ça!!!"
+
+msgid "No, Aoi!"
+msgstr "Non, Aoi!"
+
+msgid "I have an idea."
+msgstr "J'ai une idée."
+
+msgid "Huh!?"
+msgstr "Hein!?"
+
+msgid "There's a drain."
+msgstr "C'est un conduit."
+
+msgid "...AND!?"
+msgstr "...ET?"
+
+msgid "Where do you think it leads?"
+msgstr "Tu penses que ça mène où?"
+
+msgid "You want me..."
+msgstr "Tu veux que..."
+
+msgid "You want me to go through the drain!?"
+msgstr "Tu veux que je passe par la canalisation!?"
+
+msgid "Even if I do... you can't come with me."
+msgstr "Mais si je fais ça… tu ne pourras pas venir avec moi."
+
+msgid "...Yeah."
+msgstr "...Ouais."
+
+msgid "I-I got it, don't worry! If this leads anywhere, I'll find a way to get you out!"
+msgstr "J-je m’en occupe, t’inquiète pas! Si ça mène quelque part, je trouverai un moyen de te sortir de là!"
+
+msgid "Just stay put!"
+msgstr "Ne bouge pas!"
+
+msgid "Really?"
+msgstr "Vraiment?"
+
+msgid "YEAH!"
+msgstr "OUAIS!"
+
+msgid "Well, let's hope there's a way."
+msgstr "Bon, espérons qu’il y ait un passage."
+
+msgid "There's gotta be a way!"
+msgstr "On va pouvoir sortir!"
+
+msgid "Okay... well... Here goes."
+msgstr "Okay… bon… C’est parti."
+
+msgid "(Was that a good idea...?)"
+msgstr "(C’était une bonne idée…?)"
+
+msgid "How long has it been..."
+msgstr "Ça fait combien de temps que je suis là..."
+
+msgid "Did I seriously just trust a demon with my life?"
+msgstr "J'ai vraiment pu faire confiance à un démon une fois dans ma vie?"
+
+msgid "Did I seriously just trust a spirit with my life?"
+msgstr "J'ai vraiment pu faire confiance à un esprit une fois dans ma vie?"
+
+msgid "Aoi might not even come back."
+msgstr "Aoi ne reviendra peut-être même pas."
+
+msgid "Wait, Aoi could have died for all I know..."
+msgstr "Attends, Aoi pourrait même ne plus être en vie, qu'est-ce que j'en sais..."
+
+msgid "What did I do..."
+msgstr "Qu'est-ce que j'ai fais..."
+
+msgid "Did I seriously just send Aoi down the drain to die..."
+msgstr "Est-ce que je viens sérieusement d’envoyer Aoi dans le conduit pour mourir…"
+
+msgid "I should have said goodbye to Hiro when I had the chance..."
+msgstr "Je devrais dire au revoir à Hiro tant que je le peux encore."
+
+msgid "It felt like days have gone by."
+msgstr "J'ai l'impression que ça fait des jours que je suis ici."
+
+msgid "I don't know exactly how long it's been."
+msgstr "Je ne sais pas vraiment depuis combien de temps je suis ici."
+
+msgid "But my phone battery died a long time ago..."
+msgstr "Mais je n'ai plus de batterie sur mon téléphone depuis longtemps."
+
+msgid "...And I fell asleep for a while too."
+msgstr "...Et je me suis endormie un moment aussi."
+
+msgid "Despite this... I don't feel hungry or thirsty..."
+msgstr "Mais j'ai toujours pas faim ou soif..."
+
+msgid "I don't have hope that Aoi will come back anymore."
+msgstr "Je ne crois pas qu’Aoi va revenir."
+
+msgid "I don't think anyone will come."
+msgstr "Je ne pense pas que quelqu'un va arriver."
+
+msgid "I can't believe it... I threw in everything I had..."
+msgstr "Ce n'est pas possible… J’ai fais du mieux que j'ai pu."
+
+msgid "I even threw in the fish that was here, I have nothing else I can use..."
+msgstr "J’ai même lancé le poisson qui était là, je n’ai plus rien à utiliser…"
+
+msgid "Is there really nothing I can feed this thing...? Is there nothing I can do to save Lacie?"
+msgstr "Il n'y a vraiment rien que je puisse donner à manger à ce truc…? Je peux rien faire pour sauver Lacie?"
+
+msgid "There's always a way..."
+msgstr "Il y a toujours un moyen..."
+
+msgid "Think... think..."
+msgstr "Réfléchis… réfléchis..."
+
+msgid "Oh... oh god..."
+msgstr "Oh... oh, mon dieu..."
+
+msgid "A bath tub."
+msgstr "Une baignoire."
+
+msgid "Why is there a bathtub in a place like this?"
+msgstr "Pourquoi il y a une baignoire dans un endroit pareil?"
+
+msgid "Maybe the faeries take baths here?"
+msgstr "Peut-être que les fées prennent des bains ici?"
+
+msgid "At least it's not full of blood or something."
+msgstr "Au moins elle n’est pas remplie de sang ou quoi."

@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "These flowers seem to belong here... but..."
+msgstr "Ces fleurs ont l’air d’être à leur place… mais…"
+
+msgid "It would serve no purpose to plant them."
+msgstr "Ça ne servirait à rien de les planter."
+
+msgid "That would be terrible."
+msgstr "Ça serait horrible."
+
+msgid "A large pile of rubble."
+msgstr "Un gros tas de gravats."
+
+msgid "What is this material? Clay?"
+msgstr "C’est quoi ça? De l'argile?"
+
+msgid "There's nothing else of interest."
+msgstr "Il n'y a rien d'autre d'intéressant."
+
+msgid "Seems like someone has dug here recently."
+msgstr "On dirait que quelqu’un a creusé ici récemment."
+
+msgid "Check it out?"
+msgstr "Vérifier?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "A set of colorful flowers."
+msgstr "Beaucoup de fleurs colorées."
+
+msgid "A cactus among a set of colorful flowers."
+msgstr "Un cactus au milieu de fleurs colorées."
+
+msgid "There seems to be something hidden inside the pot."
+msgstr "On dirait que quelque chose est caché dans le pot."
+
+msgid "Take ${item:ch1.forest_lockedsite_key}?"
+msgstr "Prendre la ${item:ch1.forest_lockedsite_key}?"
+
+msgid "(You don't need that key, so it was discarded.)"
+msgstr "(Tu n’as pas besoin de cette clé, alors elle a été jetée.)"
+
+msgid "There's also a note under the pot."
+msgstr "Il y a aussi une note sous le pot."
+
+msgid "An artistic pot."
+msgstr "Un pot artistique."
+
+msgid "This could work for Kozmo."
+msgstr "Ça pourrait plaire à Kozmo."
+
+msgid "Take ${item:ch1.forest_pot}?"
+msgstr "Prendre le ${item:ch1.forest_pot}?"
+
+msgid "A strange looking... vase? In the shape of a... hand?"
+msgstr "Un vase... étrange? En forme de… main?"
+
+msgid "A pile of rubble."
+msgstr "Beaucoup de gravats."

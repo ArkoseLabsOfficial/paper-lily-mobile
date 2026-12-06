@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "A little cactus."
+msgstr "Un petit cactus."
+
+msgid "An empty flower vase."
+msgstr "Un vase vide."
+
+msgid "Pink flowers in a vase."
+msgstr "Des fleurs roses dans un vase."
+
+msgid "I could use these flowers..."
+msgstr "Je pourrais utiliser ces fleurs..."
+
+msgid "Bring the flowers to the plant?"
+msgstr "Apporter les fleurs à la plante?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "\"Thank you.\""
+msgstr "\"Merci.\""
+
+msgid "A shelf. Nothing of interest."
+msgstr "Une étagère. Rien d’intéressant."
+
+msgid "A bathtub filled with a black liquid."
+msgstr "Une baignoire remplie d’un liquide noir."
+
+msgid "It's so big... you could fit like... four of me in there."
+msgstr "C’est tellement grand… on pourrait y mettre… quatre moi dedans."
+
+msgid "Check if there's anything useful inside?"
+msgstr "Vérifier s’il y a quelque chose d’utile à l’intérieur?"
+
+msgid "A beautiful night sky."
+msgstr "Un magnifique ciel nocturne."
+
+msgid "Three moons... ?"
+msgstr "Trois lunes…?"

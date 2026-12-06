@@ -1,0 +1,225 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "Please hurry, or my sister will kill us both."
+msgstr "Dépêche-toi, sinon ma sœur nous tuera tous les deux."
+
+msgid "Here or outside is fine."
+msgstr "Ici ou dehors, peu importe."
+
+msgid "We really appreciate it."
+msgstr "On serait vraiment reconnaissants."
+
+msgid "Hurry the hell up already!"
+msgstr "Magne-toi un peu!"
+
+msgid "What are you doing?"
+msgstr "Qu'est-ce que tu fais?"
+
+msgid "Don't babysit him, KILL HIM!"
+msgstr "Ne t'occupe pas de lui, TUE-LE!"
+
+msgid "Oh my god. The silence. It's so damn good."
+msgstr "Oh mon dieu. Ce silence. C’est vraiment génial."
+
+msgid "Here you go, you earned it."
+msgstr "Tiens, tu l’as mérité."
+
+msgid "Not sure why you'd want this though."
+msgstr "Je ne vois pas trop pourquoi tu en aurais besoin, par contre."
+
+msgid "Thanks."
+msgstr "Merci."
+
+msgid "Thank the cursed heavens it's gone."
+msgstr "Merci aux cieux maudits, c’est terminé."
+
+msgid "Alright, I guess I'll just..."
+msgstr "Bon, je suppose que je vais juste…"
+
+msgid "Yes, kill it. Do it."
+msgstr "Oui, tue-le. Vas-y."
+
+msgid "Quickly."
+msgstr "Rapidement."
+
+msgid "HUZZAH!!!!!"
+msgstr "HOURRA!!!!!"
+
+msgid "Finally."
+msgstr "Enfin."
+
+msgid "Dead dead dead!"
+msgstr "Meurs meurs meurs!"
+
+msgid "You'll kill him???"
+msgstr "Tu l'as tué???"
+
+msgid "I guess so."
+msgstr "Je pense."
+
+msgid "THANK THE HEAVENS."
+msgstr "MON DIEU MERCI."
+
+msgid "..."
+msgstr "..."
+
+msgid "You shut the hell up. You're dead meat, jerk."
+msgstr "Tu fermes ta gueule. T'es de la viande morte, crétin."
+
+msgid "Farewell, little brother. It has been a displeasure."
+msgstr "Adieu, petit frère. Ce fut un déplaisir."
+
+msgid "(What now...?)"
+msgstr "(Et maintenant... ?)"
+
+msgid "Kill it here"
+msgstr "Le tuer ici"
+
+msgid "Do not"
+msgstr "Rien faire"
+
+msgid "Why're you carrying a bucket?"
+msgstr "Pourquoi tu gardes un seau?"
+
+msgid "(To be honest, I'm not so sure myself.)"
+msgstr "(Pour être honnête, Je ne le sais même pas moi même.)"
+
+msgid "(Um...)"
+msgstr "(Mh...)"
+
+msgid "What's taking so long?!"
+msgstr "Qu’est-ce que tu fiches?!"
+
+msgid "...Damn. That was pretty metal."
+msgstr "..Purée. C’était plutôt badass."
+
+msgid "It stinks though."
+msgstr "Mais qu’est-ce que ça pue."
+
+msgid "No take backs!"
+msgstr "Pas de retour en arrière!"
+
+msgid "Dang."
+msgstr "Mince."
+
+msgid "Huh... he's a lot quieter when he's with you."
+msgstr "Euh… il est bien plus silencieux quand il est avec toi."
+
+msgid "Maybe he's anticipating his demise!?"
+msgstr "Il attend peut-être d'en finir!?"
+
+msgid "Oh man, can't wait!!!"
+msgstr "Oh, j’ai trop hâte!!!"
+
+msgid "I don't need to see him anymore."
+msgstr "Je n'ai plus besoin de le voir."
+
+msgid "Not ALIVE, at least."
+msgstr "Du moins, pas VIVANT."
+
+msgid "Do you know where this leads?"
+msgstr "Tu sais où ça mène?"
+
+msgid "No. We found that lying around when we were setting up camp."
+msgstr "Non. Il traînait quand on montait le camp."
+
+msgid "I see..."
+msgstr "Je vois..."
+
+msgid "No idea."
+msgstr "Aucune idée."
+
+msgid "Please, we already gave you the doorknob."
+msgstr "S’il te plaît, on t’a déjà donné la poignée de porte."
+
+msgid "What more do you want?"
+msgstr "Qu’est-ce que tu veux de plus?"
+
+msgid "Oh god..."
+msgstr "Oh mon dieu…"
+
+msgid "Please stop, I seriously can't stand that."
+msgstr "S’il te plaît, arrête, je ne supporte vraiment pas ça."
+
+msgid "Get that shit away from me."
+msgstr "Éloigne cette merde de moi."
+
+msgid "Hate that crap."
+msgstr "Je déteste cette saloperie."
+
+msgid "Alright alright geez!"
+msgstr "D’accord, d’accord, bon sang!"
+
+msgid "Just take the stupid doorknob and leave!"
+msgstr "Prends juste cette fichue poignée de porte et fiche le camp!"
+
+msgid "That smells putrid..."
+msgstr "Ça pue le cadavre..."
+
+msgid "I guess I get to keep him...?"
+msgstr "Je suppose que je vais le garder…?"
+
+msgid "No thanks, I don't care for stones."
+msgstr "Non merci, les cailloux, très peu pour moi."
+
+msgid "The heck would I need that for?"
+msgstr "Pourquoi j’aurais besoin de ça, sérieusement?"
+
+msgid "I don't know."
+msgstr "Je ne sais pas."
+
+msgid "To give to Rune..?"
+msgstr "Pour le donner à Rune…?"
+
+msgid "Who the heck is Rune?"
+msgstr "C’est qui, Rune, bordel?"
+
+msgid "What in the world are you doing!?"
+msgstr "Mais qu’est-ce que tu fous!?"
+
+msgid "Maybe she's deranged."
+msgstr "Elle est peut-être cinglée."
+
+msgid "You said to kill it."
+msgstr "T’as dit de le tuer."
+
+msgid "Yeah, so do it already!"
+msgstr "Ouais, alors vas-y, fais-le!"
+
+msgid "(Hmmm...)"
+msgstr "(Hmmm...)"
+
+msgid "(I guess salt doesn't work on moths.)"
+msgstr "(Le sel ne marche pas contre les mites apparemment.)"
+
+msgid "What. The. FUCK."
+msgstr "C’est. Une. PUTAIN. De. Blague."
+
+msgid "...Oh man..."
+msgstr "…Oh bordel…"
+
+msgid "A fireplace."
+msgstr "Une cheminée."
+
+msgid "(There's no smoke...?)"
+msgstr "(Il n'y a pas de fumée…?)"
+
+msgid "Take ${item:ch1.forest_caterpillar}?"
+msgstr "Prendre ${item:ch1.forest_caterpillar}?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"

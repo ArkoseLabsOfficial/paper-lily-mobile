@@ -1,0 +1,423 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "Oh great, I needed something to kill time."
+msgstr "Oh super, j’avais justement besoin de tuer le temps."
+
+msgid "You got a crayon too?"
+msgstr "Toi aussi tu as un crayon?"
+
+msgid "It's not for you."
+msgstr "Ce n'est pas pour toi."
+
+msgid "What!?"
+msgstr "Quoi!?"
+
+msgid "You about to start cleaning in here?"
+msgstr "Tu vas commencer à faire le ménage ici?"
+
+msgid "What the hell are you waving that foot around for!?"
+msgstr "C’est quoi ce délire avec ton pied que tu balances partout!?"
+
+msgid "Did you cut it..?"
+msgstr "Tu l'as coupé..?"
+
+msgid "..."
+msgstr "..."
+
+msgid "I had to."
+msgstr "Je devais le faire."
+
+msgid "Mhmmm..."
+msgstr "Mhmmm..."
+
+msgid "It's true."
+msgstr "C'est la vérité."
+
+msgid "Yeah..."
+msgstr "Ouais..."
+
+msgid "It's a jar."
+msgstr "C’est un bocal."
+
+msgid "Yes."
+msgstr "Ouip."
+
+msgid "It's empty."
+msgstr "Il est vide."
+
+msgid "...Yes."
+msgstr "...Et?..."
+
+msgid "Why are you showing it to me?"
+msgstr "Pourquoi tu me montres ça?"
+
+msgid "Just wanted to see if you had any wise comments to make."
+msgstr "Je voulais juste voir si tu avais une remarque à faire."
+
+msgid "It seems you don't."
+msgstr "Mais on dirait que non."
+
+msgid "H-Hey!"
+msgstr "H-Hé!"
+
+msgid "The key fits!"
+msgstr "La clé rentre!"
+
+msgid "Thanks!"
+msgstr "Merci!"
+
+msgid "(Sai joined your party.)"
+msgstr "(Sai a rejoint l'équipe.)"
+
+msgid "This cage doesn't have a keyhole."
+msgstr "Cette cage n’a pas de serrure."
+
+msgid "The key does not fit."
+msgstr "La clé ne rentre pas."
+
+msgid "Um... could you..."
+msgstr "Euh… tu pourrais…"
+
+msgid "What? You didn't even help me out of here and you want me to cut myself?"
+msgstr "Quoi? Tu ne m’as même pas aidé à sortir d’ici et tu veux que je me coupe?"
+
+msgid "Is this how you make friends?"
+msgstr "C’est comme ça que tu te fais des amis?"
+
+msgid "(Joke's on you... I don't make friends.)"
+msgstr "(Raté pour toi… je ne me fais pas d’amis.)"
+
+msgid "That's not gonna cut through this cage."
+msgstr "Ça ne coupera jamais cette cage."
+
+msgid "Are you sure you're not a pyromaniac?"
+msgstr "Tu es sûre que tu n'es pas une pyromane?"
+
+msgid "I won't judge, really."
+msgstr "Je ne juge pas, promis."
+
+msgid "...I'm not."
+msgstr "...Non."
+
+msgid "I found this, but I don't know how to use it."
+msgstr "J’ai trouvé ça, mais je ne sais pas à quoi ça peut servir."
+
+msgid "Can you pick your own lock or something?"
+msgstr "Tu ne peux pas essayer de forcer ta propre serrure?"
+
+msgid "Sure can!"
+msgstr "Bien sûr que si!"
+
+msgid "I still look pretty good, all things considered."
+msgstr "Franchement, je ne m’en sors pas trop mal."
+
+msgid "So you had time to manually craft paint, but not to get me out of here?"
+msgstr "Donc tu as eu le temps de fabriquer de la peinture à la main, mais pas de me libérer?"
+
+msgid "Correct."
+msgstr "Exactement."
+
+msgid "A large cage."
+msgstr "Une grande cage."
+
+msgid "A large cage hangs from the ceiling."
+msgstr "Une grande cage suspendue au plafond."
+
+msgid "A small cage housing a crow."
+msgstr "Une petite cage avec un corbeau à l’intérieur."
+
+msgid "How cruel, locking up a bird like this."
+msgstr "C’est cruel d'enfermer un oiseau comme ça."
+
+msgid "...Or is it just a regular pet?"
+msgstr "…Ou alors c’est juste un animal de compagnie?"
+
+msgid "(There doesn't seem to be any way to free the bird.)"
+msgstr "(Il n’y a apparemment aucun moyen de libérer cet oiseau.)"
+
+msgid "The crow is dead."
+msgstr "Le corbeau est mort."
+
+msgid "Aw crap. The knives lady must have been in here."
+msgstr "Oh merde. La fille aux couteaux a dû passer par ici."
+
+msgid "How do you know?"
+msgstr "Comment tu peux le savoir?"
+
+msgid "Well, in my experience, birds don't just combust."
+msgstr "Bah, d'après moi, les oiseaux ne finissent pas en bouillie comme ça, sans raison."
+
+msgid "A small cage. It's empty."
+msgstr "Une petite cage vide."
+
+msgid "The cage you were trapped in."
+msgstr "La cage dans laquelle tu étais enfermée."
+
+msgid "It's closed from all sides, so it's impossible to get inside."
+msgstr "Elle est fermée de tous les côtés, donc impossible d’y entrer."
+
+msgid "Let's be careful so I don't end up back in there."
+msgstr "J'ai vraiment besoin d'y retourner? Je n'ai pas envie de me retrouver là-dedans."
+
+msgid "So how'd you... get out?"
+msgstr "Alors, comment tu as… réussi à sortir?"
+
+msgid "I'm not sure."
+msgstr "Je ne sais même pas moi même."
+
+msgid "You were here, didn't you see it?"
+msgstr "Tu étais à côté, tu ne l’as pas vu?"
+
+msgid "I wasn't paying attention."
+msgstr "Je faisais pas attention."
+
+msgid "Good job getting out of that."
+msgstr "Bien joué pour t'en être sortie."
+
+msgid "I didn't get to see what you did, but you must be really good at passing through solid steel bars."
+msgstr "Je n'ai rien vu, mais tu as l’air super forte pour traverser les bars en métal."
+
+msgid "Thanks."
+msgstr "Merci."
+
+msgid "Looks like you're in a bind yourself."
+msgstr "On dirait que tu es coincé aussi."
+
+msgid "(If he was a demon, he could've just used his powers to escape... right?)"
+msgstr "(Si il était un démon, il aurait pu utiliser ses pouvoirs pour s’échapper… non?)"
+
+msgid "(Or maybe he just doesn't care...?)"
+msgstr "(Ou alors peut-être qu'il s’en fiche complètement…?)"
+
+msgid "Listen, you probably shouldn't stay here."
+msgstr "Écoute, tu ne devrais probablement pas rester ici."
+
+msgid "If that monster lady heard the noise you made and comes to check, you'll be in trouble, you know?"
+msgstr "Si la dame-monstre a entendu le bruit que tu as fait et vient vérifier, tu es mal. T'en es consciente?"
+
+msgid "Hmm... you're right."
+msgstr "Mhh… Mouais tu as raison."
+
+msgid "Well, see you."
+msgstr "Bon, à plus."
+
+msgid "Where are you going?"
+msgstr "Tu vas où?"
+
+msgid "I'm going to look around a bit."
+msgstr "Je vais vérifier les alentours."
+
+msgid "...and...?"
+msgstr "...et...?"
+
+msgid "I should try to find an exit too."
+msgstr "Je vais essayer de trouver la sortie aussi."
+
+msgid "...And nothing else...?"
+msgstr "...Et rien d'autre...?"
+
+msgid "...?"
+msgstr "...?"
+
+msgid "Are you serious? Get me out of here!"
+msgstr "T'es sérieuse? Aide moi à sortir!"
+
+msgid "Ah, of course."
+msgstr "Ah, oui ça marche."
+
+msgid "Sure, I'll try."
+msgstr "Ouais, je vais essayer."
+
+msgid "...Alright."
+msgstr "...Okay."
+
+msgid "I lost all my items..."
+msgstr "J’ai perdu tout ce que j'avais sur moi..."
+
+msgid "Do you still have your belongings?"
+msgstr "Tu as encore tes affaires?"
+
+msgid "My stuff? It's all gone."
+msgstr "Mes affaires? Non, elles aussi ont disparu."
+
+msgid "I guess the demon lady took it."
+msgstr "Je pense que c'est la dame démon qui les a prises."
+
+msgid "I see..."
+msgstr "D'accord..."
+
+msgid "(That's really bad. I can't go back home without my things.)"
+msgstr "(C’est embêtant. Je ne peux pas rentrer chez moi sans mes affaires.)"
+
+msgid "You're back."
+msgstr "Tu es de retour."
+
+msgid "Any clues?"
+msgstr "Des indices?"
+
+msgid "Yeah, I spoke to a spider."
+msgstr "Ouais, j’ai parlé à une araignée."
+
+msgid "You spoke to a spider...?"
+msgstr "Tu as parlé à une araignée…?"
+
+msgid "And did the spider speak back?"
+msgstr "Et l’araignée t’a répondu?"
+
+msgid "Ok, that's kinda intriguing."
+msgstr "Ah ouais, pas mal."
+
+msgid "He told me what to do to get out of here."
+msgstr "Il m’a dit quoi faire pour sortir d’ici."
+
+msgid "Really?"
+msgstr "Sérieux?"
+
+msgid "Yes. I'll take care of it."
+msgstr "Oui. Je vais m’en occuper."
+
+msgid "Aaaalright."
+msgstr "D’aacooord."
+
+msgid "I'll just... be here."
+msgstr "Je vais juste… rester ici."
+
+msgid "Well, see you later."
+msgstr "À tout à l'heure."
+
+msgid "Got it."
+msgstr "À toute."
+
+msgid "If you want a lollipop I have more."
+msgstr "Si tu veux une sucette, j’en ai d’autres."
+
+msgid "No thank you."
+msgstr "Non merci."
+
+msgid "Be careful out there."
+msgstr "Fais attention dehors."
+
+msgid "The cage Sai was in."
+msgstr "La cage dans laquelle Sai était."
+
+msgid "Sai isn't here anymore."
+msgstr "Sai n’est plus là."
+
+msgid "Hey hey... are you just gonna leave...?"
+msgstr "Hey euh… tu vas juste partir comme ça…?"
+
+msgid "Wait."
+msgstr "Attends."
+
+msgid "Hm?"
+msgstr "Mh?"
+
+msgid "What did you try to buy?"
+msgstr "Qu’est-ce que tu as essayé d’acheter?"
+
+msgid "...What?"
+msgstr "...De quoi?"
+
+msgid "You said you tried to buy something at the store today."
+msgstr "Tu as dit que tu avais essayé d’acheter un truc dans un magasin."
+
+msgid "...Why are you asking this now, of all times?"
+msgstr "…Pourquoi tu me demandes ça maintenant, sérieusement?"
+
+msgid "Just curious."
+msgstr "Juste comme ça."
+
+msgid "...It was just a flan."
+msgstr "...J'ai essayé de prendre un flan."
+
+msgid "...It was just some macarons."
+msgstr "...J'ai essayé de prendre des macarons."
+
+msgid "...It was just a chocolate eclair."
+msgstr "...J'ai essayé de prendre un éclair au chocolat."
+
+msgid "Huh."
+msgstr "Ah."
+
+msgid "So you like flan?"
+msgstr "Donc t’aimes le flan?"
+
+msgid "So you like macarons?"
+msgstr "Donc t’aimes les macarons?"
+
+msgid "Do you like eclairs? Chocolate only?"
+msgstr "Donc tu aimes les éclairs? Seulement au chocolat?"
+
+msgid "Is this really the time to have this discussion?"
+msgstr "C'est vraiment le moment pour parler de ça?"
+
+msgid "When else? I'm bored now, not later."
+msgstr "Si ce n'est pas maintenant, ça sera trop tard. Je m’ennuie là."
+
+msgid "It's not like I have much to think about in this cage."
+msgstr "Ce n'est pas comme si j’avais grand-chose à faire dans cette cage."
+
+msgid "...I'm leaving."
+msgstr "...Je m'en vais."
+
+msgid "Wait, at least tell me your name, and I'll leave you in peace!"
+msgstr "Attends, dis-moi au moins ton nom, et je te laisse tranquille!"
+
+msgid "...Sigh."
+msgstr "...Ahh."
+
+msgid "It's Lacie."
+msgstr "C'est Lacie."
+
+msgid "Will that be all?"
+msgstr "Ce sera tout?"
+
+msgid "Yeah!"
+msgstr "Ouais!"
+
+msgid "I'll be going then."
+msgstr "Je vais y aller alors."
+
+msgid "Good luck, try not to get killed."
+msgstr "Bonne chance, essaie de pas te faire tuer."
+
+msgid "...Mhm."
+msgstr "...Mhm."
+
+msgid "I'm not sure where I am right now..."
+msgstr "Je ne sais pas trop où je suis, là."
+
+msgid "But, all I have to do is find the exit without running into that monster."
+msgstr "Mais tout ce que j’ai à faire, c’est de trouver la sortie sans tomber sur ce monstre."
+
+msgid "...Or should I help that guy first?"
+msgstr "…Ou alors je devrais aider ce gars d'abord?"
+
+msgid "Um, so..."
+msgstr "Euh, alors…"
+
+msgid "The knives lady was here."
+msgstr "La fille aux couteaux est venue ici."
+
+msgid "She pulverized that bird."
+msgstr "Elle a pulvérisé cet oiseau."
+
+msgid "It was crazy, I thought I was toast."
+msgstr "C'était fou, j'ai cru que j'allais y passer."
+
+msgid "Where did she go after?"
+msgstr "Où est-ce qu’elle est allée après?"
+
+msgid "No clue."
+msgstr "Aucune idée."

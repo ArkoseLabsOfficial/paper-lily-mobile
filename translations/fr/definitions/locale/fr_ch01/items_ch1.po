@@ -1,0 +1,624 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "Cellphone"
+msgstr "Téléphone"
+
+msgid "My personal phone. Hiro bought it for me."
+msgstr "Mon téléphone. C'est Hiro qui me l'a acheté."
+
+msgid "To-Do List"
+msgstr "Choses à Faire"
+
+msgid "A list of things I want to do before I die."
+msgstr "Une liste de choses que je veux faire avant de mourir."
+
+msgid "Red Ribbon"
+msgstr "Ruban Rouge"
+
+msgid "A soft and silky red ribbon."
+msgstr "Un ruban rouge doux et soyeux."
+
+msgid "Red Thread"
+msgstr "Fil rouge"
+
+msgid "Some red thread from mother's sewing kit. The color matches my scarf."
+msgstr "Un peu de fil rouge du kit de couture de ma mère. La couleur va bien avec mon écharpe."
+
+msgid "Red Shoelaces"
+msgstr "Lacets rouges"
+
+msgid "From the shoe rack. Does something like this count?"
+msgstr "Pris dans le meuble à chaussures. Ça compte, ce genre de truc?"
+
+msgid "Red Paint"
+msgstr "Peinture Rouge"
+
+msgid "A can of red paint. It's dusty."
+msgstr "Un pot de peinture rouge. Il est couvert de poussière."
+
+msgid "Bird Food"
+msgstr "Nourriture pour Oiseaux"
+
+msgid "All-Natural Non-GMO Certified Organic Bird Food. It's as expensive as it sounds."
+msgstr "Nourriture pour oiseaux totalement naturelle, non OGM et certifiée bio. Aussi chère que ça en a l’air."
+
+msgid "Red Marker"
+msgstr "Marqueur rouge"
+
+msgid "A non-erasable alcohol-based red marker."
+msgstr "Un marqueur rouge indélébile."
+
+msgid "Lipstick"
+msgstr "Rouge à Lèvres"
+
+msgid "Some red lipstick from mother's makeup set. It says \"Crimson Passion\"."
+msgstr "Le rouge à lèvres du maquillage de maman. Il s’appelle \"Crimson Passion\"."
+
+msgid "Ritual Letter"
+msgstr "Lettre du Rituel"
+
+msgid "The ritual instructions I received."
+msgstr "Les instructions du rituel que j'ai reçu."
+
+msgid "Table Salt"
+msgstr "Sel de Table"
+
+msgid "\"For cooking and baking\". Salt can supposedly ward off spirits and such."
+msgstr "“Pour cuisiner et pâtisser”. Le sel est censé repousser les esprits et tout le reste."
+
+msgid "Notebook"
+msgstr "Carnet de Notes"
+
+msgid "I keep my personal notes and papers I find here."
+msgstr "C'est où j'ai laissé mes notes et mes papiers."
+
+msgid "Rune"
+msgstr "Rune"
+
+msgid "A rune stone I bought from a shady online merchant."
+msgstr "Une rune achetée à un vendeur louche en ligne."
+
+msgid "A rune stone I found."
+msgstr "Une rune en pierre que j'ai trouvé."
+
+msgid "Blue Sign"
+msgstr "Panneau bleu"
+
+msgid "It says \"Daylight Gate\"."
+msgstr "C'est écrit \"Portail du Jour\"."
+
+msgid "Pack of Chips"
+msgstr "Paquet de Chips"
+
+msgid "Looks like regular potato chips. The brand is literally called \"Harmless Snack\"."
+msgstr "Chips totalement ordinaires. La marque s’appelle littéralement \" En-cas sans danger\"."
+
+msgid "Chocolate Bar"
+msgstr "Chocolat"
+
+msgid "Looks like a bar of chocolate. The brand is literally called \"Harmless Snack\"."
+msgstr "Une barre de chocolat. La marque s’appelle littéralement \"En-cas sans danger\"."
+
+msgid "Bug Net"
+msgstr "Filet à Insectes"
+
+msgid "A bug net Rune gave me. I don't know what I'll do with it."
+msgstr "Un filet à insectes que Rune m'a donné. Je ne sais pas quoi faire avec."
+
+msgid "Empty Lamp"
+msgstr "Lampe Vide"
+
+msgid "The case of a street lamp. It has nothing inside."
+msgstr "Le boîtier d’un lampadaire vide."
+
+msgid "Lamp with Fireflies"
+msgstr "Lampe avec Lucioles"
+
+msgid "A street lamp full of fireflies."
+msgstr "Une lampe lumineuse pleine de lucioles."
+
+msgid "Empty Jar"
+msgstr "Vase Vide"
+
+msgid "A jar with nothing inside."
+msgstr "Un vase avec rien à l'intérieur."
+
+msgid "Jar of Fireflies"
+msgstr "Vase avec des Lucioles"
+
+msgid "A jar full of fireflies."
+msgstr "Un vase rempli de lucioles."
+
+msgid "Bolt Cutter"
+msgstr "Coupe-Boulons"
+
+msgid "A bolt cutter Rune gave me. Looks strong."
+msgstr "Un coupe-boulons que Rune m’a donné. Il a l’air solide."
+
+msgid "Fish"
+msgstr "Poisson"
+
+msgid "A fish thing I purchased from a merchant. I don't think I should eat this."
+msgstr "Un poisson acheté à un marchand. Je ne devrais probablement pas manger ça."
+
+msgid "Jar of Slugs"
+msgstr "Bocal de Limaces"
+
+msgid "A jar of slugs. Heavy."
+msgstr "Un bocal rempli de limaces. C'est très lourd."
+
+msgid "Stone Curse Notes"
+msgstr "Notes sur la Malédiction de Pierre"
+
+msgid "Notes explaining a ritual to remove a \"Stone Curse\"."
+msgstr "Des notes expliquant un rituel pour lever une \"Malédiction de Pierre\"."
+
+msgid "Artistic Pot"
+msgstr "Pot Artistique"
+
+msgid "A pot I found. Hopefully it works as a new head for Kozmo."
+msgstr "Un pot que j'ai trouvé. J'espère que ça fera une jolie tête à Kozmo."
+
+msgid "Stone Curse Cure"
+msgstr "Remède contre la Malédiction de Pierre"
+
+msgid "A sort of potion I made. It should cure a simple stone curse."
+msgstr "Une sorte de potion que j’ai fabriquée. Elle devrait guérir une simple malédiction de pierre."
+
+msgid "Weird Sculpture"
+msgstr "Sculpture Bizarre"
+
+msgid "A thing I found. I'm almost a bit ashamed of having to give this to Kozmo."
+msgstr "Un truc que j'ai trouvé. C'est trop dommage que je dois le donner à Kozmo."
+
+msgid "Teapot-Shaped Head"
+msgstr "Tête en Forme de Théière"
+
+msgid "It came off the sculptor. It's empty inside."
+msgstr "Elle s’est détachée du sculpteur. Elle est creuse."
+
+msgid "Artist's Flower"
+msgstr "Fleur d'Artiste"
+
+msgid "It came off the sculptor. It smells good."
+msgstr "Elle vient du sculpteur. Elle sent bon."
+
+msgid "Cursed Tree Bark"
+msgstr "Écorce d’Arbre Maudit"
+
+msgid "A piece I tore off a tree. Allegedly cursed."
+msgstr "Un morceau soit disant \"maudit\", arraché à un arbre."
+
+msgid "Ink Mushrooms"
+msgstr "Champignons à l'Encre"
+
+msgid "Black mushrooms."
+msgstr "Champignons Noirs."
+
+msgid "Lit Candle"
+msgstr "Bougie Allumée"
+
+msgid "A candle I took from a statue at the sculptor's house."
+msgstr "Une bougie que j'ai prise d'une statue de la maison du sculpteur."
+
+msgid "Unlit Candle"
+msgstr "Bougie Éteinte"
+
+msgid "Blue Candle"
+msgstr "Bougie Bleu"
+
+msgid "A candle that the candle person gave to me."
+msgstr "Une bougie donnée par l'homme-bougie."
+
+msgid "AC Adapter"
+msgstr "Adaptateur Secteur"
+
+msgid "A power plug adapter. It converts a 3-prong plug for a 2-prong socket."
+msgstr "Un adaptateur de prise permettant de brancher une prise à trois broches dans une prise à deux."
+
+msgid "Scissors"
+msgstr "Ciseaux"
+
+msgid "A pair of scissors. Pointy!"
+msgstr "Une paire de ciseaux. Pointues!"
+
+msgid "Padlock Key"
+msgstr "Clé de Cadenas"
+
+msgid "A key that should open the gate with the warning sign."
+msgstr "Une clé pour ouvrir une grille avec un panneau d'avertissement."
+
+msgid "Caterpillar"
+msgstr "Chenille"
+
+msgid "The moths asked me to get rid of him for a reward."
+msgstr "Obtenu auprès des mites en échange d’une récompense."
+
+msgid "Treasure Hunter's Letter"
+msgstr "Lettre du Chasseur de Trésors"
+
+msgid "A letter I found under a statue."
+msgstr "Une lettre trouvée sous une statue."
+
+msgid "Treasure Hunter's Note 1"
+msgstr "Lettre du Chasseur de Trésors 1"
+
+msgid "A note I found. It talks about the Locked Site."
+msgstr "Une note que j'ai trouvé. Elle parle de la Zone Verrouillée."
+
+msgid "Treasure Hunter's Note 2"
+msgstr "Lettre du Chasseur de Trésors 2"
+
+msgid "Treasure Hunter's Note 3"
+msgstr "Lettre du Chasseur de Trésors 3"
+
+msgid "Treasure Hunter's Note 4"
+msgstr "Lettre du Chasseur de Trésors 4"
+
+msgid "Secret Passage Code"
+msgstr "Code du Passage Secret"
+
+msgid "Contains the code to open the secret passage under Red's house."
+msgstr "Dedans il y a le code qui ouvre le passage secret sous la maison de Red."
+
+msgid "Boat Paddle"
+msgstr "Pagaie"
+
+msgid "Perfect for rowing a boat."
+msgstr "Parfait pour faire avancer un bateau."
+
+msgid "Injured Bunny"
+msgstr "Lapin blessé"
+
+msgid "It couldn't run away, so now it's in my inventory. Looks like it has a broken leg."
+msgstr "Il ne pouvait pas courir, donc je l'ai pris avec moi. J'ai l'impression que sa patte est cassée."
+
+msgid "Lavender Flower"
+msgstr "Lavande"
+
+msgid "Smells like laundry."
+msgstr "Ça sent la lessive..."
+
+msgid "Goldfish"
+msgstr "Poisson Dorée"
+
+msgid "Dead Goldfish"
+msgstr "Poisson Dorée Mort"
+
+msgid "Might have been better off where it was."
+msgstr "Il aurait peut-être été mieux là où il était."
+
+msgid "Black Algae"
+msgstr "Algue Noir"
+
+msgid "Some algae I fished from the bottom of the lake."
+msgstr "Quelques algues pêchées au fond du lac."
+
+msgid "Blue Algae"
+msgstr "Algue Bleu"
+
+msgid "Green Algae"
+msgstr "Algue Verte"
+
+msgid "Pink Petals"
+msgstr "Pétales Roses"
+
+msgid "Some flower petals I found."
+msgstr "Quelques pétales de fleurs que j'ai trouvé."
+
+msgid "Purple Petals"
+msgstr "Pétales Violettes"
+
+msgid "White Petals"
+msgstr "Pétales Blanches"
+
+msgid "Handle (Square)"
+msgstr "Poignée (Carré)"
+
+msgid "A purple handle for a valve mechanism. The protrusion is square-shaped."
+msgstr "Une poignée violette pour un mécanisme de vanne. Le bout est en forme de carré."
+
+msgid "Handle (Pentagon)"
+msgstr "Poignée (Pentagone)"
+
+msgid "A red handle for a valve mechanism. The protrusion is pentagon-shaped."
+msgstr "Une poignée rouge pour un mécanisme de vanne. Le bout est en forme de pentagone."
+
+msgid "Handle (Star)"
+msgstr "Poignée (Étoile)"
+
+msgid "A yellow handle for a valve mechanism. The protrusion is shaped like a 5-point star."
+msgstr "Une poignée jaune pour un mécanisme de vanne. Le bout est en forme d’étoile à 5 branches."
+
+msgid "Handle (Diamond)"
+msgstr "Poignée (Losange)"
+
+msgid "A white handle for a valve mechanism. The protrusion is diamond-shaped."
+msgstr "Une poignée blanche pour un mécanisme de vanne. Le bout est en forme de losange."
+
+msgid "Fuse (5)"
+msgstr "Fusible (5)"
+
+msgid "Fuse (10)"
+msgstr "Fusible (10)"
+
+msgid "Fuse (15)"
+msgstr "Fusible (15)"
+
+msgid "Fuse (20)"
+msgstr "Fusible (20)"
+
+msgid "Fuse (25)"
+msgstr "Fusible (25)"
+
+msgid "Fuse (40)"
+msgstr "Fusible (40)"
+
+msgid "_____"
+msgstr "_____"
+
+msgid "It's sharp."
+msgstr "C’est coupant."
+
+msgid "Iron Key"
+msgstr "Clé en Fer"
+
+msgid "A fairly large metallic key."
+msgstr "Une grande clé en métal."
+
+msgid "Copper Key"
+msgstr "Clé en cuivre"
+
+msgid "A regular key. It probably opens a door somewhere."
+msgstr "C'est une clé normal. ça doit ouvrir une porte quelque part."
+
+msgid "Bucket"
+msgstr "Seau"
+
+msgid "A metallic bucket. It can transport various liquid substances."
+msgstr "Un seau métallique. Il peut transporter pleins de choses liquides."
+
+msgid "Bucket of Water"
+msgstr "Seau d'Eau"
+
+msgid "A bucket full of water. It's heavy."
+msgstr "Un seau rempli d'eau. Qu'est-ce qu'il est lourd!..."
+
+msgid "Bucket of Special Water"
+msgstr "Seau avec de l'Eau Spécial"
+
+msgid "A bucket full of water. It comes from a special faucet in the forest."
+msgstr "Un seau plein d’eau. elle vient d’un robinet spécial dans la forêt."
+
+msgid "Flat Screwdriver"
+msgstr "Tournevis Plat"
+
+msgid "A simple screwdriver."
+msgstr "Juste un tournevis."
+
+msgid "Coin"
+msgstr "Pièce"
+
+msgid "A coin that's not quite like the ones back home."
+msgstr "Une pièce de monnaie qui ne ressemble pas à celles de chez moi."
+
+msgid "Return Doorknob"
+msgstr "Poignée du Retour"
+
+msgid "Apparently, this is my ticket back home. I purchased it online."
+msgstr "De ce que j'ai compris, c'est mon billet de retour pour la maison. Je l’ai acheté en ligne."
+
+msgid "Doorknob With Flower"
+msgstr "Poignée Floral"
+
+msgid "A doorknob. I found this lying around."
+msgstr "Une poignée. Je l'ai trouvé quelque part par terre."
+
+msgid "Doorknob Fragment"
+msgstr "Parties de Poignée"
+
+msgid "Pieces of a doorknob. I can't put them back together on my own."
+msgstr "Des parties de poignée de porte. Je ne peux pas les remettre ensemble toute seule."
+
+msgid "Gray Doorknob"
+msgstr "Poignée Grise"
+
+msgid "A doorknob. It has the same symbol as my letter."
+msgstr "Une poignée de porte. Elle a le même symbole que sur ma lettre."
+
+msgid "White Doorknob"
+msgstr "Poignée Blanche"
+
+msgid "A doorknob. It looks like a white lily."
+msgstr "Une poignée de porte. Elle ressemble à un lys blanc."
+
+msgid "Doorknob With Eye"
+msgstr "Poignée avec un Œil"
+
+msgid "A doorknob I got from the moths. Can probably be used at that door with the slots."
+msgstr "Une poignée de porte que j’ai obtenu auprès des mites. Elle peut servir pour la porte à encoches."
+
+msgid "Paper Lily Folding Steps"
+msgstr "Instructions pour faire un Lys de Papier"
+
+msgid "Instructions detailing how to fold a piece of paper to look like a lily flower."
+msgstr "Des instructions détaillées sur comment plier une feuille de papier pour qu'elle ressemble à une fleur de lys."
+
+msgid "Facility Map"
+msgstr "Carte de la Station"
+
+msgid "A map of the facility, drawn by someone."
+msgstr "Une carte de la station, dessiné par quelqu'un."
+
+msgid "Black Knife"
+msgstr "Couteau Noir"
+
+msgid "A fully black knife. It's still very sharp."
+msgstr "Un couteau entièrement noir et très tranchant."
+
+msgid "Knife"
+msgstr "Couteau"
+
+msgid "A knife."
+msgstr "Un couteau."
+
+msgid "Human Foot"
+msgstr "Pied Humain"
+
+msgid "A foot that used to belong to someone."
+msgstr "Un pied qui a bien dû servir à quelqu'un."
+
+msgid "Sketchbook"
+msgstr "Un carnet"
+
+msgid "A sketchbook full of colors you splattered all over it."
+msgstr "Un carnet de dessin rempli de couleurs que tu as éclaboussées partout."
+
+msgid "Black Object"
+msgstr "Un Objet Noir"
+
+msgid "An unknown circular object that's fully black. Feels like wood and glass."
+msgstr "Un objet circulaire inconnu, entièrement noir. Il donne une sensation de bois et de verre au toucher."
+
+msgid "Hand Mirror"
+msgstr "Un Miroir de Poche"
+
+msgid "A wooden hand mirror."
+msgstr "Un miroir de poche en bois."
+
+msgid "An unknown object that's fully black. Feels like a piece of fabric."
+msgstr "Un objet entièrement noir. On dirait un morceau de tissu."
+
+msgid "Cold Compress"
+msgstr "Compresse Froide"
+
+msgid "A wet rag."
+msgstr "Un chiffon mouillé."
+
+msgid "Eyeball"
+msgstr "Un Globe Oculaire"
+
+msgid "An eyeball. The owner seems to have had golden eyes."
+msgstr "Un œil. Son ancien propriétaire semblait avoir les yeux dorés."
+
+msgid "Small Key"
+msgstr "Petite Clé"
+
+msgid "A small key. Looks like it could belong to a padlock or something similar."
+msgstr "Une petite clé. plutôt pour un cadenas ou un truc du genre."
+
+msgid "Key"
+msgstr "Clé"
+
+msgid "A key for something."
+msgstr "Une clé qui doit bien servir à quelque chose."
+
+msgid "Glass Jar"
+msgstr "Bocal en Verre"
+
+msgid "A small glass jar. I found 3 of them."
+msgstr "Petit bocal en verre. J’en ai trouvé trois."
+
+msgid "Jar of Water"
+msgstr "Bocal d’Eau"
+
+msgid "A small glass jar full of water."
+msgstr "Un petit bocal rempli d’eau."
+
+msgid "Jar of Red Pigment"
+msgstr "Bocal de Pigment Rouge"
+
+msgid "A small glass jar with red pigment. Needs water."
+msgstr "Un petit bocal avec des pigments rouges. Il a besoin d’eau."
+
+msgid "Jar of Yellow Pigment"
+msgstr "Bocal de Pigment Jaune"
+
+msgid "A small glass jar with yellow pigment. Needs water."
+msgstr "Petit bocal avec des pigments jaunes. Il a besoin d’eau."
+
+msgid "Jar of Blue Pigment"
+msgstr "Bocal de Pigment Bleu"
+
+msgid "A small glass jar with blue pigment. Needs water."
+msgstr "Un petit bocal avec des pigments bleus. Il a besoin d’eau."
+
+msgid "Jar of Red Paint"
+msgstr "Bocal de Peinture Rouge"
+
+msgid "A small glass jar with red paint."
+msgstr "Un petit bocal avec de la peinture rouge."
+
+msgid "Jar of Yellow Paint"
+msgstr "Bocal de Peinture Jaune"
+
+msgid "A small glass jar with yellow paint."
+msgstr "Un petit bocal avec de la peinture jaune."
+
+msgid "Jar of Blue Paint"
+msgstr "Bocal de Peinture Bleue"
+
+msgid "A small glass jar with blue paint."
+msgstr "Un petit bocal avec de la peinture bleue."
+
+msgid "Lighter"
+msgstr "Briquet"
+
+msgid "A lighter."
+msgstr "Un briquet."
+
+msgid "Lock Pick"
+msgstr "Crochet de Serrure"
+
+msgid "A lock pick. I don't know how to use this..."
+msgstr "Un crochet pour forcer une serrure. Je ne sais pas comment on s’en sert…"
+
+msgid "Rainbow Potion"
+msgstr "Potion Arc-en-ciel"
+
+msgid "A strange potion. I wonder what it does..."
+msgstr "Une potion étrange. Je me demande bien ce qu'elle fait..."
+
+msgid "Temp. Rainbow Potion"
+msgstr "Potion Arc-en-ciel Temp"
+
+msgid "A strange potion that Spider directed me to. It has a shorter duration than the original one."
+msgstr "Une potion étrange que Spider m'a donné. Il a une durée plus courte que l’original."
+
+msgid "Lily"
+msgstr "Lys"
+
+msgid "A lily. I'm supposed to bring it home with me."
+msgstr "Un lys. Je devrais la ramener à la maison avec moi."
+
+msgid "Flower"
+msgstr "Fleur"
+
+msgid "Sewing Kit"
+msgstr "Kit de Couture"
+
+msgid "Cabbage"
+msgstr "Chou"
+
+msgid "Red Item I"
+msgstr "Objet Rouge I"
+
+msgid "A red item. I can't tell what it is."
+msgstr "Un objet rouge. Je ne peux vraiment pas dire ce que c'est."
+
+msgid "Red Item II"
+msgstr "Objet Rouge II"
+
+msgid "Red Item III"
+msgstr "Objet Rouge III"

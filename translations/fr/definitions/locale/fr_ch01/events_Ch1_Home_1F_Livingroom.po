@@ -1,0 +1,189 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "There's a pair of white shoes with red shoelaces."
+msgstr "C'est une paire de chaussures blanches avec des lacets rouges."
+
+msgid "The shoelaces could be useful."
+msgstr "Les lacets peuvent être utiles."
+
+msgid "Take ${item:ch1.shoelaces}?"
+msgstr "Prendre les ${item:ch1.shoelaces}?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "It's already done."
+msgstr "C’est déjà fait."
+
+msgid "(You scattered salt on the entrance.)"
+msgstr "(Tu as dispersé du sel à l’entrée.)"
+
+msgid "Something is written here:"
+msgstr "Quelque chose est écrit là:"
+
+msgid "\"When was the last time you ate here? Have you forgotten?\""
+msgstr "\"Depuis quand as-tu mangé ici depuis la dernière fois? Tu as oublié?\""
+
+msgid "A bookshelf with random decorative books."
+msgstr "Une étagère avec des livres décoratifs."
+
+msgid "There's also a few neatly-aligned office supplies."
+msgstr "Il y a aussi des fournitures de bureau bien alignées."
+
+msgid "Red marker. Perfect."
+msgstr "Un marqueur rouge. Parfait."
+
+msgid "Take ${item:ch1.marker}?"
+msgstr "Prendre le ${item:ch1.marker}?"
+
+msgid "A large sofa. Hiro often falls asleep here."
+msgstr "Un grand canapé. Hiro s’endort souvent ici."
+
+msgid "A small couch that used to be your favorite."
+msgstr "Un petit canapé c'était ton préféré."
+
+msgid "A box and a plant sit on top of the cupboard."
+msgstr "Une boîte et une plante posées sur le placard."
+
+msgid "A large cupboard that could fit a person."
+msgstr "Un grand placard dans lequel une personne pourrait s'y faufiler."
+
+msgid "Some decorative plates."
+msgstr "Quelques assiettes décoratives."
+
+msgid "A painting of a sleeping cat."
+msgstr "Une peinture d’un chat endormi."
+
+msgid "A painting of..."
+msgstr "Une peinture d'..."
+
+msgid "Huh? Wasn't this cat sleeping...?"
+msgstr "Hein? Ce chat ne dormait pas…?"
+
+msgid "A painting of a cat stares you down."
+msgstr "Une peinture d’un chat te fixant."
+
+msgid "Some bills."
+msgstr "Quelques factures."
+
+msgid "Some pictures of places around the world."
+msgstr "Des photos de lieux autour du monde."
+
+msgid "Mother and father go on trips a lot..."
+msgstr "Maman et papa voyagent souvent…"
+
+msgid "I don't even know where they are right now."
+msgstr "Je ne sais même pas où ils sont en ce moment."
+
+msgid "A tall plant."
+msgstr "Une grande plante."
+
+msgid "A pretty plant."
+msgstr "Une jolie plante."
+
+msgid "A pink plant."
+msgstr "Une plante rose."
+
+msgid "The TV remote."
+msgstr "La télécommande."
+
+msgid "Turn the TV on?"
+msgstr "Allumer la télé?"
+
+msgid "Turn the TV off?"
+msgstr "Éteindre la télé?"
+
+msgid "A shelf containing mainly glassware."
+msgstr "Une étagère contenant principalement de la verrerie."
+
+msgid "It would definitely hurt if this fell on top of somebody."
+msgstr "Ça ferait vraiment mal si ça tombait sur quelqu’un."
+
+msgid "Some books on gardening."
+msgstr "Quelques livres sur le jardinage."
+
+msgid "A shoe rack, full of shoes of various colors."
+msgstr "Un meuble à chaussures, rempli de chaussures de toutes les couleurs."
+
+msgid "Slippers to change into."
+msgstr "Des chaussons."
+
+msgid "The footprints come from under the table..."
+msgstr "Les empreintes viennent de sous la table…"
+
+msgid "But there's nothing there."
+msgstr "Mais il n’y a absolument rien."
+
+msgid "The family dining table."
+msgstr "La table à manger familiale."
+
+msgid "We don't eat here as much anymore."
+msgstr "On ne mange plus trop ici."
+
+msgid "A coffee table. The plants get in the way sometimes."
+msgstr "Une table basse. Les plantes gênent parfois."
+
+msgid "Footprints leading outside. They don't look like normal feet..."
+msgstr "Des empreintes mènent vers l’extérieur. Elles ne ressemblent pas à des pieds normaux…"
+
+msgid "A TV."
+msgstr "Une télé."
+
+msgid "It's a program about cars... Or is it a trailer for a video game?"
+msgstr "C’est une émission sur les voitures… Ou une bande-annonce de jeu vidéo?"
+
+msgid "Just animal videos, I guess."
+msgstr "C'est des vidéos d’animaux, je crois."
+
+msgid "\"Give them bread and cats and they will never revolt.\""
+msgstr "\"Qu'on leur donne de la brioche... et des chats!\""
+
+msgid "There's an anime about magical girls I recently started watching."
+msgstr "Il y a un anime de magical girls que j’ai commencé récemment."
+
+msgid "People on the net say it gets dark... but I haven't seen anything bad so far."
+msgstr "Les gens sur internet disent que ça devenait sombre… mais je n'ai encore rien vu de choquant."
+
+msgid "This is unsettling... Let's turn it off."
+msgstr "C’est un peu flippant… Je coupe."
+
+msgid "..."
+msgstr "..."
+
+msgid "An umbrella basket."
+msgstr "Un porte parapluies."
+
+msgid "An umbrella basket. It often gets kicked around by accident."
+msgstr "Un porte parapluies. On se cogne souvent dessus sans faire exprès."
+
+msgid "I've been outside enough for now."
+msgstr "Je suis assez sortie pour aujourd’hui."
+
+msgid "This is the laundry room."
+msgstr "C’est la buanderie."
+
+msgid "I'll never understand why doors around the house need to be locked."
+msgstr "Je ne comprendrai jamais pourquoi il faut verrouiller les portes de cette maison."
+
+msgid "Maybe Hiro has the key..."
+msgstr "Hiro a peut-être la clé..."
+
+msgid "...but I don't need anything from there."
+msgstr "...mais je n'ai besoin de rien à l'intérieur."
+
+msgid "The laundry room. It's locked."
+msgstr "La buanderie. Elle est verrouillée."

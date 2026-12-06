@@ -1,0 +1,57 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "Ah... here it is."
+msgstr "Ah… la voilà."
+
+msgid "I suppose these cursed doors must be fairly common."
+msgstr "J'imagine que voir des portes maudites n'est pas si rare que ça ici."
+
+msgid "Not that common. And they kinda suck."
+msgstr "Pas tant que ça. Elles sont justes chiantes."
+
+msgid "Sometimes you get stuck with no way to go back."
+msgstr "Parfois, tu restes coincé dedans et tu peux plus en sortir."
+
+msgid "I see."
+msgstr "Je vois ce que tu veux dire."
+
+msgid "So it's a dead end after all."
+msgstr "C'est juste une impasse alors."
+
+msgid "Since there's no doorknobs here..."
+msgstr "Vu qu'il n'y a pas de poignée de porte."
+
+msgid "Looks like it."
+msgstr "On dirait bien."
+
+msgid "An empty slot."
+msgstr "Un emplacement vide."
+
+msgid "Place a doorknob?"
+msgstr "Placer une poignée?"
+
+msgid "Gray Doorknob"
+msgstr "Poignée Grise"
+
+msgid "White Doorknob"
+msgstr "Poignée Blanche"
+
+msgid "Return Doorknob"
+msgstr "Poignée du Retour"
+
+msgid "Do not"
+msgstr "Ne rien faire"
+
+msgid "I guess it's finally time to use this."
+msgstr "On dirait que c’est enfin le moment de l'utiliser."

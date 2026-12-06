@@ -1,0 +1,57 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "Prologue: School"
+msgstr "Prologue: École"
+
+msgid "Prologue: Occult Club"
+msgstr "Prologue: Club Occulte"
+
+msgid "Prologue: Hallway of Doors"
+msgstr "Prologue: Hall d'Entrée"
+
+msgid "Prologue: Into the Door"
+msgstr "Prologue: À la Porte"
+
+msgid "Paper Lily: Chapter 1"
+msgstr "Paper Lily: Chapitre 1"
+
+msgid "Chapter 1: Home"
+msgstr "Chapitre 1: Maison"
+
+msgid "Chapter 1: Home (Night)"
+msgstr "Chapitre 1: Maison (Nuit)"
+
+msgid "Chapter 1: Bus Stop"
+msgstr "Chapitre 1: Arrêt de Bus"
+
+msgid "Chapter 1: Forest"
+msgstr "Chapitre 1: Forêt"
+
+msgid "Chapter 1: Red's Treehouse"
+msgstr "Chapitre 1: Cabane dans les Arbres de Red"
+
+msgid "Chapter 1: Lakeside"
+msgstr "Chapitre 1: Bord du Lac"
+
+msgid "Chapter 1: Lavender Area"
+msgstr "Chapitre 1: Zone des Lavandes"
+
+msgid "Chapter 1: Facility"
+msgstr "Chapitre 1: Station"
+
+msgid "Chapter 1: Miss Knives' Home"
+msgstr "Chapitre 1: Maison de Miss Knives"
+
+msgid "Paper Lily: Chapter 2"
+msgstr "Paper Lily: Chapitre 2"

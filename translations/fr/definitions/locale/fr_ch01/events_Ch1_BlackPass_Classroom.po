@@ -1,0 +1,243 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "Hey, where do you think you're going?"
+msgstr "Eh, tu crois aller où comme ça?"
+
+msgid "..."
+msgstr "..."
+
+msgid "There she is."
+msgstr "La voilà."
+
+msgid "That's her?"
+msgstr "C’est elle?"
+
+msgid "She's so cursed that the bird dropped dead."
+msgstr "L’oiseau est mort rien qu’en croisant son regard."
+
+msgid "If she can make a bird die, I wonder what she could do to people."
+msgstr "Si elle peut faire mourir un oiseau, imagine ce qu’elle pourrait faire aux gens."
+
+msgid "What a freak."
+msgstr "Quelle tarée."
+
+msgid "Hey, you killed that poor bird."
+msgstr "Hé, t’as tué ce pauvre petit oiseau."
+
+msgid "...N-no..."
+msgstr "Quoi...N-non..."
+
+msgid "It flew into the window next to YOUR seat."
+msgstr "Il s’est écrasé contre la vitre à côté de TA place."
+
+msgid "...but.. I didn't..."
+msgstr "...mais… je n’ai pas..."
+
+msgid "It died because of you."
+msgstr "Il est mort à cause de toi."
+
+msgid "This is your fault."
+msgstr "C’est de ta faute."
+
+msgid "Aargh!"
+msgstr "Aaahh!"
+
+msgid "........"
+msgstr "........"
+
+msgid "What the hell!?"
+msgstr "C’est quoi ce bordel!?"
+
+msgid "Did she kill him?"
+msgstr "Elle l’a tué?"
+
+msgid "Is he dead?"
+msgstr "Il est mort?"
+
+msgid "MURDERER!"
+msgstr "MEURTRIÈRE!"
+
+msgid "MURDERER! MURDERER! MURDERER!"
+msgstr "MEURTRIÈRE! MEURTRIÈRE! MEURTRIÈRE!"
+
+msgid "....."
+msgstr "....."
+
+msgid "Wait... what are you doing!?"
+msgstr "Attends… qu’est-ce que tu fais!?"
+
+msgid "I'm doing something, unlike you."
+msgstr "Je fais quelque chose, contrairement à toi."
+
+msgid "AAAAH!"
+msgstr "AAAAH!"
+
+msgid "She killed him!"
+msgstr "Elle l'a tué!"
+
+msgid "Oh my god! She's crazy!"
+msgstr "Oh mon dieu! Elle est folle!"
+
+msgid "Pick up ${item:global.reditem_3}?"
+msgstr "Prendre ${item:global.reditem_3}?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "This isn't my fault..."
+msgstr "Ce n'est pas de ma faute..."
+
+msgid "Can't believe you're still acting innocent."
+msgstr "J’n'arrive pas à croire que tu te fais passer pour la gentille."
+
+msgid "You disgust me."
+msgstr "Tu me dégoûtes."
+
+msgid "You cause nothing but ruin everywhere you go!"
+msgstr "T’as beau rien faire, t’apportes que des problèmes!"
+
+msgid "I-I'm sorry... I'm really sorry... I don't do it on purpose... I didn't do anything..."
+msgstr "J-Je suis désolée… Vraiment désolée… Je n'ai pas fais exprès… Je n'ai rien fait…"
+
+msgid "Maybe you SHOULD do something..."
+msgstr "Tu DEVRAIS peut-être faire quelque chose…"
+
+msgid "...Huh?"
+msgstr "...Hein?"
+
+msgid "...To make it up to us. Why don't you take responsibility for messing up everything?"
+msgstr "…Pour réparer tout ça. Pourquoi tu n'en prendrais pas la responsabilité?"
+
+msgid "...H-How...?"
+msgstr "…C-Comment…?"
+
+msgid "Hmmm."
+msgstr "Hmmm."
+
+msgid "Make her eat it!"
+msgstr "Qu’elle le mange!"
+
+msgid "Yeah! Eat the bird!"
+msgstr "Ouais! Mange l’oiseau!"
+
+msgid "...What..?!"
+msgstr "...Quoi..?!"
+
+msgid "You heard them."
+msgstr "Tu les as entendus."
+
+msgid "Eat it, witch."
+msgstr "Mange le, sorcière."
+
+msgid "If you eat it, maybe we'll forgive you."
+msgstr "Si tu le manges, peut-être qu'on te pardonnera."
+
+msgid "Eat the bird, murderer."
+msgstr "Mange le, meurtrière."
+
+msgid "(This isn't real...)"
+msgstr "(C’est pas vrai…)"
+
+msgid "(Do I really have to do this...?)"
+msgstr "(Je dois vraiment faire ça… ?)"
+
+msgid "Eat the bird"
+msgstr "Manger l'oiseau"
+
+msgid "Do not"
+msgstr "Ne pas le faire"
+
+msgid "Take the _____"
+msgstr "Prendre le _____"
+
+msgid "(Will this get them to stop...?)"
+msgstr "(Ils vont vraiment arrêter après ça…?)"
+
+msgid "(Ugh... I feel sick...)"
+msgstr "(Beurk… je me sens pas bien…)"
+
+msgid "She actually did it! She's insane!"
+msgstr "Elle l’a vraiment fait! Elle est totalement folle!"
+
+msgid "She's such a freak! HAHAHAHA!"
+msgstr "Quelle tarée! HAHAHAHA!"
+
+msgid "HAHAHAHA It's all bloody now!"
+msgstr "HAHAHAHA Y'a plein de sang maintenant!"
+
+msgid "HAHAHAHAHA"
+msgstr "HAHAHAHAHA"
+
+msgid "HAHAHAHAHAHAHAHAHAHAHA"
+msgstr "HAHAHAHAHAHAHAHAHAHAHA"
+
+msgid "Stab self"
+msgstr "Se poignarder"
+
+msgid "(This dream...)"
+msgstr "(Ce rêve...)"
+
+msgid "(The easiest way to get out...)"
+msgstr "(La sortie la plus simple...)"
+
+msgid "(It's obvious, isn't it?)"
+msgstr "(C’est évident, non?)"
+
+msgid "...Ah! It hurts! ...it hurts..."
+msgstr "…Ah! Ça fait mal! …j'ai mal…"
+
+msgid "...When am I waking up..."
+msgstr "…Quand est-ce que je me réveille…"
+
+msgid "...Let this stupid... nightmare... end..."
+msgstr "…Que ce cauchemar… débile... se termine…"
+
+msgid "...Why..."
+msgstr "...Pourquoi..."
+
+msgid "...It's just a dream... so why..."
+msgstr "…Ce n'est qu'un rêve… alors pourquoi…"
+
+msgid "...It hurts..."
+msgstr "…Ça fait mal…"
+
+msgid "Do nothing"
+msgstr "Ne rien faire"
+
+msgid "There's nothing else to do here."
+msgstr "Il n'y a plus rien à faire ici."
+
+msgid "Sorry, I can't let you pass."
+msgstr "Désolé, mais je ne vais pas te laisser passer."
+
+msgid "Please?"
+msgstr "S'il te plaît?"
+
+msgid "Just do what they say."
+msgstr "Fais juste ce qu’ils te demandent."
+
+msgid "(A strong force prevents you from entering the wardrobe.)"
+msgstr "(Une force puissante t’empêche d’entrer dans l'armoire.)"
+
+msgid "(Push through?)"
+msgstr "(Forcer le passage?)"
+
+msgid "\"MURDERER\""
+msgstr "\"MEURTRIÈRE\""
+
+msgid "The passageway has closed behind you."
+msgstr "Le passage s’est refermé derrière toi."

@@ -1,0 +1,81 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "(You left a flower.)"
+msgstr "(Tu as déposé une fleur.)"
+
+msgid "Some building blocks."
+msgstr "Des blocs de construction."
+
+msgid "A sand bucket."
+msgstr "Un seau de sable."
+
+msgid "A stack of playing cards. They look handmade."
+msgstr "Une pile de jeu de cartes. Elles ont l’air faites à la main."
+
+msgid "A gravestone lies here. You can't make out the name on it."
+msgstr "Une pierre tombale. Tu n’arrives pas à lire le nom gravé dessus."
+
+msgid "There's a neatly written note taped to the back of the gravestone."
+msgstr "Une note soigneusement écrite est scotchée à l’arrière de la tombe."
+
+msgid "Read it?"
+msgstr "La lire?"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "No"
+msgstr "Non"
+
+msgid "It's been 5 years since your passing."
+msgstr "Ça fait cinq ans que tu es parti."
+
+msgid "I often wonder if things would have been different, had I been with you."
+msgstr "Je me demande souvent si les choses auraient été différentes si j’avais été avec toi."
+
+msgid "Would I have been able to protect you?"
+msgstr "Est-ce que j’aurais pu te protéger?"
+
+msgid "Would I have died in your place?"
+msgstr "Est-ce que j’aurais pris ta place?"
+
+msgid "I would have gladly accepted that resolution."
+msgstr "J'aurais accepté ce destin sans hésiter."
+
+msgid "I wish I was strong and brave enough to fight for you."
+msgstr "J’aurais voulu être assez forte et courageuse pour me battre pour toi."
+
+msgid "But vengeance won't bring you back."
+msgstr "Mais la vengeance ne te ramènera pas."
+
+msgid "I can only continue to warn everyone, and hope the locked site doesn't take another victim."
+msgstr "Je ne peux que continuer à prévenir les autres, et espérer que la zone verrouillée ne fasse pas d'autres victimes."
+
+msgid "It's been quiet in the forest for the past few years."
+msgstr "La forêt est silencieuse depuis quelques années."
+
+msgid "But I know you always hated quiet."
+msgstr "Mais je sais que tu détestais le silence."
+
+msgid "Please rest well."
+msgstr "Repose en paix."
+
+msgid "I'll visit you again soon."
+msgstr "Je reviendrais te voir bientôt."
+
+msgid "- Marzie"
+msgstr "-Marzie"
+
+msgid "A vase with fresh cut flowers."
+msgstr "Un vase avec des fleurs fraîchement coupées."
