@@ -57,7 +57,13 @@ namespace LacieEngine.Core
 
 		public void Quit()
 		{
-			Game.Tree.Notification(1006);
+			if (OS.GetName() == "iOS")
+			{
+				Log.Info("Quitting game on iOS...");
+				System.Environment.Exit(0);
+				return;
+			}
+			Game.Tree.Quit();
 		}
 
 		public void PauseGame()

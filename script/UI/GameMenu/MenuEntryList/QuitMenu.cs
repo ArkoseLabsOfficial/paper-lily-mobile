@@ -85,7 +85,7 @@ namespace LacieEngine.UI
 		private void ReallyQuitToDesktop()
 		{
 			GameState.Delete("retrysave");
-			Game.Tree.Quit();
+			Game.Core.Quit();
 		}
 	}
 }

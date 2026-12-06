@@ -102,7 +102,7 @@ namespace LacieEngine.UI
 		{
 			Game.Audio.PlaySystemSound("res://assets/sfx/ui_navigation2.ogg");
 			Game.InputProcessor = Inputs.Processor.None;
-			Game.Tree.Quit();
+			Game.Core.Quit();
 		}
 
 		public override Control DrawContent()
