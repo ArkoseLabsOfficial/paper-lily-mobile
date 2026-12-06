@@ -45,7 +45,16 @@ namespace LacieEngine.UI
 
 		public override void _Input(InputEvent @event)
 		{
-			if (!NoSkip && Inputs.Handle(@event, Inputs.Processor.Menu, HandledInputs) == "input_action")
+			if (NoSkip)
+			{
+				return;
+			}
+			bool advance = Inputs.Handle(@event, Inputs.Processor.Menu, HandledInputs) == "input_action";
+			if (!advance && @event is InputEventScreenTouch touch && touch.Pressed)
+			{
+				advance = true;
+			}
+			if (advance)
 			{
 				nTimer?.Stop();
 				GoToNextScreen();

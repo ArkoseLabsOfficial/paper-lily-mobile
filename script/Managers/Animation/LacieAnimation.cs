@@ -1,5 +1,4 @@
 using System;
-using System.Threading;
 using System.Threading.Tasks;
 using Godot;
 using LacieEngine.Core;
@@ -8,8 +7,6 @@ namespace LacieEngine.Animation
 {
 	public abstract class LacieAnimation
 	{
-		private object _waitUntilFinishedLock = new object();
-
 		public Node Node { get; protected set; }
 
 		public bool Playing { get; protected set; }
@@ -52,10 +49,7 @@ namespace LacieEngine.Animation
 			{
 				UpdateToFinalFrame();
 			}
-			Monitor.Enter(_waitUntilFinishedLock);
 			Finished = true;
-			Monitor.PulseAll(_waitUntilFinishedLock);
-			Monitor.Exit(_waitUntilFinishedLock);
 			Callback?.Invoke();
 		}
 
@@ -71,17 +65,10 @@ namespace LacieEngine.Animation
 
 		public async Task WaitUntilFinished()
 		{
-			await Task.Run((Action)WaitUntilFinishedProc);
-		}
-
-		private void WaitUntilFinishedProc()
-		{
-			Monitor.Enter(_waitUntilFinishedLock);
 			while (!Finished)
 			{
-				Monitor.Wait(_waitUntilFinishedLock);
+				await GDUtil.DelayOneFrame();
 			}
-			Monitor.Exit(_waitUntilFinishedLock);
 		}
 	}
 }

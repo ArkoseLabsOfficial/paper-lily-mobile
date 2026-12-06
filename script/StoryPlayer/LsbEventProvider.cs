@@ -95,25 +95,18 @@ namespace LacieEngine.StoryPlayer
 			foreach (StoryPlayerCommand obj in dialogue)
 			{
 				Injector.Resolve(obj);
-				OverrideCaptions(@event);
 				obj.Event = @event;
 			}
+			OverrideCaptions(@event);
 		}
 
 		private void OverrideCaptions(StoryPlayerEvent @event)
 		{
-			if (!Game.Language.TranslationEnabled)
+			ICaptionSet captions = (Game.Language.TranslationEnabled ? Game.Language.GetStoryCaptions(@event.Room) : null);
+			StoryPlayerCommand[] dialogue = @event.Dialogue;
+			for (int i = 0; i < dialogue.Length; i++)
 			{
-				return;
-			}
-			ICaptionSet captions = Game.Language.GetStoryCaptions(@event.Room);
-			if (captions != null)
-			{
-				StoryPlayerCommand[] dialogue = @event.Dialogue;
-				for (int i = 0; i < dialogue.Length; i++)
-				{
-					dialogue[i].OverrideCaptions(captions);
-				}
+				dialogue[i].OverrideCaptions(captions);
 			}
 		}
 	}

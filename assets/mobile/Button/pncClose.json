@@ -1,0 +1,16 @@
+{
+  "buttons": [
+    {
+      "name": "cancel",
+      "id": "cancel",
+      "texture": "button_bg",
+      "position": [575, 295],
+      "scale": 0.12,
+      "color": null,
+      "subgraphic": {
+        "texture": "icon_b",
+        "scale": 4
+      }
+    }
+  ]
+}

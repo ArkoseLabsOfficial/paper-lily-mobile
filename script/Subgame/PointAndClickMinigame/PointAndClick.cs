@@ -98,6 +98,10 @@ namespace LacieEngine.Minigames
 
 		public override void _Input(InputEvent @event)
 		{
+			if (GetTree().IsInputHandled())
+			{
+				return;
+			}
 			if (@event is InputEventScreenTouch touch && touch.Pressed && Game.InputProcessor == Inputs.Processor.Minigame)
 			{
 				Control touched = GetTargetAtGlobalPosition(touch.Position);
@@ -268,8 +272,20 @@ namespace LacieEngine.Minigames
 		{
 			foreach (Control target in _targets)
 			{
+				if (!target.Visible)
+				{
+					continue;
+				}
 				Rect2 rect = target.GetGlobalRect();
-				if (!target.Visible || !rect.HasPoint(position))
+				if (target is PointAndClickSnapTarget)
+				{
+					if (rect.Grow(8f).HasPoint(position))
+					{
+						return target;
+					}
+					continue;
+				}
+				if (!rect.HasPoint(position))
 				{
 					continue;
 				}

@@ -49,6 +49,9 @@ msgstr "Cho những người đã gửi thư động viên"
 msgid "And to You!"
 msgstr "Và cho Bạn!"
 
+msgid "Unofficial Mobile Version"
+msgstr "Phiên bản di động không chính thức"
+
 msgid "Thank you for playing..."
 msgstr "Cảm ơn bạn đã chơi..."
 

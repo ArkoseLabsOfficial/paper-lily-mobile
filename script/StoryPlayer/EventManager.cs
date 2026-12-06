@@ -32,8 +32,6 @@ namespace LacieEngine.StoryPlayer
 
 		private EventBundle curEvents;
 
-		private Task _bannedEventsUpdateTask;
-
 		public StoryPlayer StoryPlayer { get; private set; }
 
 		private IEventProvider EventProvider => _lazyEventProvider.Value;
@@ -205,10 +203,7 @@ namespace LacieEngine.StoryPlayer
 
 		public void UpdateBannedEvents()
 		{
-			if (_bannedEventsUpdateTask == null || _bannedEventsUpdateTask.IsCompleted)
-			{
-				_bannedEventsUpdateTask = Task.Run((Action)UpdateBannedEventsProc);
-			}
+			UpdateBannedEventsProc();
 		}
 
 		private void UpdateBannedEventsProc()

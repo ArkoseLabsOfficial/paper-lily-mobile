@@ -49,6 +49,9 @@ msgstr "Тим, хто надсилав підбадьорливі листи"
 msgid "And to You!"
 msgstr "Та Вам!"
 
+msgid "Unofficial Mobile Version"
+msgstr "Неофіційна мобільна версія"
+
 msgid "Thank you for playing..."
 msgstr "Дякуємо за гру..."
 

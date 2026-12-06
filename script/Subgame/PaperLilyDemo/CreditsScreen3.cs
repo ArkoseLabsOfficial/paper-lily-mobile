@@ -14,6 +14,9 @@ namespace LacieEngine.Rooms
 		[GetNode("Container/Section2")]
 		private Control nPart2;
 
+		[GetNode("Container/SectionMobileVersion")]
+		private Control nMobileVersion;
+
 		[GetNode("Container/Section3")]
 		private Control nPart3;
 
@@ -32,6 +35,8 @@ namespace LacieEngine.Rooms
 			await this.DelaySeconds(4.5);
 			ShowCredits2();
 			await this.DelaySeconds(5.0);
+			ShowMobileVersion();
+			await this.DelaySeconds(4.5);
 			ShowCredits3();
 			await this.DelaySeconds(4.0);
 			ShowCredits4();
@@ -47,9 +52,17 @@ namespace LacieEngine.Rooms
 			Game.Animations.Play(new FadeInAnimation(nPart2, 1f));
 		}
 
-		private async void ShowCredits3()
+		private async void ShowMobileVersion()
 		{
 			Game.Animations.Play(new FadeOutAnimation(nPart2, 1f));
+			await this.DelaySeconds(1.0);
+			nMobileVersion.Visible = true;
+			Game.Animations.Play(new FadeInAnimation(nMobileVersion, 1f));
+		}
+
+		private async void ShowCredits3()
+		{
+			Game.Animations.Play(new FadeOutAnimation(nMobileVersion, 1f));
 			await this.DelaySeconds(1.0);
 			nPart3.Visible = true;
 			Game.Animations.Play(new FadeInAnimation(nPart3, 1f));

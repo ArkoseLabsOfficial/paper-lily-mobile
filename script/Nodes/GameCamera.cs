@@ -76,11 +76,40 @@ namespace LacieEngine.Nodes
 
 		public void ApplyRoomSettings()
 		{
-			LimitLeft = Game.CurrentRoom.CameraLimitLeft;
-			LimitTop = Game.CurrentRoom.CameraLimitTop;
-			LimitRight = Game.CurrentRoom.CameraLimitRight;
-			LimitBottom = Game.CurrentRoom.CameraLimitBottom;
+			int left = Game.CurrentRoom.CameraLimitLeft;
+			int top = Game.CurrentRoom.CameraLimitTop;
+			int right = Game.CurrentRoom.CameraLimitRight;
+			int bottom = Game.CurrentRoom.CameraLimitBottom;
 			ZoomLevel = Game.CurrentRoom.CameraZoom;
+
+			if (Game.Settings.MobileFullscreen)
+			{
+				Vector2 view = GDUtil.RenderBaseSize() * Zoom;
+				if (left > -10000000 && right < 10000000)
+				{
+					ExpandToViewport(ref left, ref right, view.x);
+				}
+				if (top > -10000000 && bottom < 10000000)
+				{
+					ExpandToViewport(ref top, ref bottom, view.y);
+				}
+			}
+
+			LimitLeft = left;
+			LimitTop = top;
+			LimitRight = right;
+			LimitBottom = bottom;
+		}
+
+		private static void ExpandToViewport(ref int min, ref int max, float view)
+		{
+			float size = max - min;
+			if (size > 0f && view > size)
+			{
+				int extra = Mathf.CeilToInt((view - size) / 2f);
+				min -= extra;
+				max += extra;
+			}
 		}
 
 		public void TrackNode(Node2D node)

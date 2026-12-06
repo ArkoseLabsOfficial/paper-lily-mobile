@@ -119,7 +119,7 @@ jobs:
           set -e
           BASE="https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}-${GODOT_CHANNEL}"
           TPZ="Godot_v${GODOT_VERSION}-${GODOT_CHANNEL}_mono_export_templates.tpz"
-          wget -q "$TPZ"
+          wget -q "$BASE/$TPZ"
           mkdir -p "$HOME/.local/share/godot/templates"
           unzip -q "$TPZ" -d "$HOME/.local/share/godot/templates"
           mv "$HOME/.local/share/godot/templates/templates" \

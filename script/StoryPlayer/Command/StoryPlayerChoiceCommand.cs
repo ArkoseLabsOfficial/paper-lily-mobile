@@ -17,9 +17,21 @@ namespace LacieEngine.StoryPlayer
 			public int GotoLine;
 
 			public LogicStatement Condition;
+
+			[NonSerialized]
+			public string BaseChoiceText;
+
+			[NonSerialized]
+			public bool HasBaseChoiceText;
 		}
 
 		public string Text { get; set; }
+
+		[NonSerialized]
+		private string _baseText;
+
+		[NonSerialized]
+		private bool _hasBaseText;
 
 		public List<Choice> Choices { get; set; } = new List<Choice>();
 
@@ -73,16 +85,20 @@ namespace LacieEngine.StoryPlayer
 		{
 			string context = ChoiceTextContext();
 			string choiceContext = ChoiceOptionContext();
-			if (captions.ContainsKey(Text))
+			if (!_hasBaseText)
 			{
-				Text = captions.Get(Text, context);
+				_baseText = Text;
+				_hasBaseText = true;
 			}
+			Text = ((captions != null && captions.ContainsKey(_baseText)) ? captions.Get(_baseText, context) : _baseText);
 			foreach (Choice choice in Choices)
 			{
-				if (captions.ContainsKey(choice.ChoiceText))
+				if (!choice.HasBaseChoiceText)
 				{
-					choice.ChoiceText = captions.Get(choice.ChoiceText, choiceContext);
+					choice.BaseChoiceText = choice.ChoiceText;
+					choice.HasBaseChoiceText = true;
 				}
+				choice.ChoiceText = ((captions != null && captions.ContainsKey(choice.BaseChoiceText)) ? captions.Get(choice.BaseChoiceText, choiceContext) : choice.BaseChoiceText);
 			}
 		}
 

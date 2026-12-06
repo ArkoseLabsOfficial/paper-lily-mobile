@@ -37,10 +37,22 @@
       }
     },
     {
+      "name": "special",
+      "id": "special",
+      "texture": "button_bg",
+      "position": [380, 295],
+      "scale": 0.12,
+      "color": null,
+      "subgraphic": {
+        "texture": "icon_star",
+        "scale": 4
+      }
+    },
+    {
       "name": "menu",
       "id": "menu",
       "texture": "button_bg",
-      "position": [380, 295],
+      "position": [315, 295],
       "scale": 0.12,
       "color": null,
       "subgraphic": {

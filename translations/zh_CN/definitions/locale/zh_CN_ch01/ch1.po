@@ -49,6 +49,9 @@ msgstr "致送来电子邮件助兴的各位"
 msgid "And to You!"
 msgstr "也致您！"
 
+msgid "Unofficial Mobile Version"
+msgstr "非官方手机版"
+
 msgid "Thank you for playing..."
 msgstr "感谢您的游玩..."
 

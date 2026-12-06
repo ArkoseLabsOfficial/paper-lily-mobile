@@ -49,6 +49,9 @@ msgstr "Teşvik edici email gönderenlere"
 msgid "And to You!"
 msgstr "Ve sana!"
 
+msgid "Unofficial Mobile Version"
+msgstr "Resmi olmayan mobil sürüm"
+
 msgid "Thank you for playing..."
 msgstr "Oynadığın için teşekkürler..."
 

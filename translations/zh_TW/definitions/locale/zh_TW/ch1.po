@@ -49,6 +49,9 @@ msgstr "向我們發送鼓舞人心的電子郵件的人們"
 msgid "And to You!"
 msgstr "還有你！"
 
+msgid "Unofficial Mobile Version"
+msgstr "非官方手機版"
+
 msgid "Thank you for playing..."
 msgstr "感謝你的遊玩..."
 

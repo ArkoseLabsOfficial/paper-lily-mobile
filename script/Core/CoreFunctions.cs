@@ -1,3 +1,4 @@
+using System;
 using System.Diagnostics;
 using Godot;
 using LacieEngine.API;
@@ -120,14 +121,21 @@ namespace LacieEngine.Core
 
 		public async void SwitchToScreen(PackedScene scene, bool keepState)
 		{
-			Game.InputProcessor = Inputs.Processor.None;
-			await Game.Screen.FadeToBlack();
-			ClearAllGameContent(keepState);
-			Node screen = scene.Instance();
-			screen.InjectNodes();
-			Game.Screen.AddToLayer(IScreenManager.Layer.Screen, screen);
-			await Game.Screen.FadeFromBlack();
-			Game.InputProcessor = Inputs.Processor.Menu;
+			try
+			{
+				Game.InputProcessor = Inputs.Processor.None;
+				await Game.Screen.FadeToBlack();
+				ClearAllGameContent(keepState);
+				Node screen = scene.Instance();
+				screen.InjectNodes();
+				Game.Screen.AddToLayer(IScreenManager.Layer.Screen, screen);
+				await Game.Screen.FadeFromBlack();
+				Game.InputProcessor = Inputs.Processor.Menu;
+			}
+			catch (Exception exception)
+			{
+				Log.Exception(exception, "An error occurred while switching screens.");
+			}
 		}
 
 		public void OpenScreen(PackedScene scene)

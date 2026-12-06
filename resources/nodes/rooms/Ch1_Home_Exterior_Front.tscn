@@ -73,12 +73,12 @@ tracks/0/keys = {
 extents = Vector2( 72, 30 )
 
 [node name="Ch1_Home_Exterior_Front" type="Node2D"]
-
 script = ExtResource( 1 )
 __meta__ = {
 "_edit_lock_": true
 }
 CameraLimitLeft = -64
+CameraLimitRight = 992
 Bgm = ExtResource( 2 )
 lightDay = ExtResource( 3 )
 lightEvening = ExtResource( 4 )
@@ -86,7 +86,6 @@ lightNight = ExtResource( 5 )
 sfxBusIdle = ExtResource( 6 )
 
 [node name="TilesBg" type="TileMap" parent="."]
-
 tile_set = ExtResource( 7 )
 cell_size = Vector2( 32, 32 )
 collision_layer = 2
@@ -98,7 +97,6 @@ __meta__ = {
 }
 
 [node name="TilesBrickFence" type="TileMap" parent="."]
-
 tile_set = ExtResource( 7 )
 cell_size = Vector2( 16, 16 )
 collision_layer = 2
@@ -110,177 +108,142 @@ __meta__ = {
 }
 
 [node name="Background" type="Node2D" parent="."]
-
 __meta__ = {
 "_edit_lock_": true
 }
 
 [node name="floor_stonepath2" type="Sprite" parent="Background"]
-
 position = Vector2( 208, 182 )
 texture = ExtResource( 8 )
 
 [node name="foliage_tree" type="Sprite" parent="Background"]
-
 position = Vector2( 158, 154 )
 texture = ExtResource( 9 )
 
 [node name="foliage_tree2" type="Sprite" parent="Background"]
-
 position = Vector2( 150, 222 )
 texture = ExtResource( 9 )
 
 [node name="foliage_tree_2" type="Sprite" parent="Background"]
-
 position = Vector2( 278, 152 )
 texture = ExtResource( 10 )
 
 [node name="foliage_tree3" type="Sprite" parent="Background"]
-
 position = Vector2( 273, 211 )
 texture = ExtResource( 9 )
 
 [node name="struct_fence" type="Sprite" parent="Background"]
-
 position = Vector2( 208, 273 )
 texture = ExtResource( 11 )
 
 [node name="struct_house" type="Sprite" parent="Background"]
-
 position = Vector2( 368, 330 )
 texture = ExtResource( 12 )
 
 [node name="struct_house_2" type="Sprite" parent="Background"]
-
 position = Vector2( 568, 257 )
 texture = ExtResource( 13 )
 
 [node name="foliage_flowers_3" type="Sprite" parent="Background"]
-
 position = Vector2( 144, 340 )
 texture = ExtResource( 14 )
 
 [node name="foliage_flowers_4" type="Sprite" parent="Background"]
-
 position = Vector2( 273, 343 )
 texture = ExtResource( 15 )
 
 [node name="floor_stonepath" type="Sprite" parent="Background"]
-
 position = Vector2( 211, 361 )
 texture = ExtResource( 8 )
 
 [node name="struct_lamppost_2" type="Sprite" parent="Background"]
-
 position = Vector2( 766.5, 600 )
 texture = ExtResource( 16 )
 
 [node name="struct_lamppost_3" type="Sprite" parent="Background"]
-
 position = Vector2( 767, 364 )
 texture = ExtResource( 16 )
 
 [node name="struct_lamppost_5" type="Sprite" parent="Background"]
-
 position = Vector2( 929, 364 )
 scale = Vector2( -1, 1 )
 texture = ExtResource( 16 )
 
 [node name="struct_lamppost_6" type="Sprite" parent="Background"]
-
 position = Vector2( 929, 600 )
 scale = Vector2( -1, 1 )
 texture = ExtResource( 16 )
 
 [node name="foliage_grass" type="Sprite" parent="Background"]
-
 position = Vector2( 281, 468 )
 texture = ExtResource( 17 )
 
 [node name="foliage_grass2" type="Sprite" parent="Background"]
-
 position = Vector2( 287, 538 )
 texture = ExtResource( 17 )
 
 [node name="foliage_grass3" type="Sprite" parent="Background"]
-
 position = Vector2( 267, 621 )
 texture = ExtResource( 17 )
 
 [node name="foliage_grass4" type="Sprite" parent="Background"]
-
 position = Vector2( 301, 605 )
 texture = ExtResource( 17 )
 
 [node name="foliage_grass5" type="Sprite" parent="Background"]
-
 position = Vector2( 230, 614 )
 texture = ExtResource( 17 )
 
 [node name="foliage_grass6" type="Sprite" parent="Background"]
-
 position = Vector2( 461, 626 )
 texture = ExtResource( 17 )
 
 [node name="foliage_grass7" type="Sprite" parent="Background"]
-
 position = Vector2( 490, 639 )
 texture = ExtResource( 17 )
 
 [node name="foliage_grass8" type="Sprite" parent="Background"]
-
 position = Vector2( 455, 528 )
 texture = ExtResource( 17 )
 
 [node name="foliage_grass9" type="Sprite" parent="Background"]
-
 position = Vector2( 486, 503 )
 texture = ExtResource( 17 )
 
 [node name="foliage_grass10" type="Sprite" parent="Background"]
-
 position = Vector2( 464, 484 )
 texture = ExtResource( 17 )
 
 [node name="struct_house_3" type="Sprite" parent="Background"]
-
 position = Vector2( -32, 257 )
 texture = ExtResource( 18 )
 
 [node name="misc_markings" type="Sprite" parent="Background"]
-
 visible = false
 position = Vector2( 376, 426 )
 texture = ExtResource( 19 )
 
 [node name="Main" type="YSort" parent="."]
-
 __meta__ = {
 "_edit_lock_": true
 }
 
 [node name="foliage_tree" parent="Main" instance=ExtResource( 20 )]
-
 position = Vector2( 173, 604 )
 
 [node name="foliage_tree_2" parent="Main" instance=ExtResource( 21 )]
-
 position = Vector2( 474, 461 )
 
 [node name="foliage_tree_3" parent="Main" instance=ExtResource( 20 )]
-
 position = Vector2( 648, 414 )
 
 [node name="struct_birdhouse" parent="Main" instance=ExtResource( 22 )]
-
 position = Vector2( 202, 615 )
 
 [node name="misc_fence_and_flowers" parent="Main" instance=ExtResource( 23 )]
-
 position = Vector2( 376, 463 )
 
 [node name="TilesFg" type="TileMap" parent="."]
-
 tile_set = ExtResource( 7 )
 cell_size = Vector2( 32, 32 )
 collision_layer = 2
@@ -292,109 +255,89 @@ __meta__ = {
 }
 
 [node name="Foreground" type="Node2D" parent="."]
-
 __meta__ = {
 "_edit_lock_": true
 }
 
 [node name="struct_lamppost" type="Sprite" parent="Foreground"]
-
 position = Vector2( 139, 662 )
 texture = ExtResource( 24 )
 
 [node name="struct_lamppost2" type="Sprite" parent="Foreground"]
-
 position = Vector2( 637, 662 )
 texture = ExtResource( 24 )
 
 [node name="struct_lamp" type="Sprite" parent="Foreground"]
-
 position = Vector2( 329, 624 )
 texture = ExtResource( 25 )
 
 [node name="struct_lamp2" type="Sprite" parent="Foreground"]
-
 position = Vector2( 424, 624 )
 texture = ExtResource( 25 )
 
 [node name="struct_gate_2" type="Sprite" parent="Foreground"]
-
 position = Vector2( 560, 648 )
 texture = ExtResource( 26 )
 
 [node name="struct_gate_3" type="Sprite" parent="Foreground"]
-
 position = Vector2( -48, 648 )
 texture = ExtResource( 26 )
 
 [node name="struct_gate" type="Sprite" parent="Foreground"]
-
 position = Vector2( 376, 635 )
 texture = ExtResource( 27 )
 hframes = 2
 
 [node name="black_patch" type="Sprite" parent="Foreground"]
-
 position = Vector2( 320, 158 )
 scale = Vector2( 112, 65 )
 texture = ExtResource( 28 )
 centered = false
 
 [node name="black_patch_2" type="Sprite" parent="Foreground"]
-
 position = Vector2( -145, 96 )
 scale = Vector2( 193, 63 )
 texture = ExtResource( 28 )
 centered = false
 
 [node name="wall_brickfence_crack_2" type="Sprite" parent="Foreground"]
-
 position = Vector2( 152, 639 )
 texture = ExtResource( 29 )
 
 [node name="wall_brickfence_crack" type="Sprite" parent="Foreground"]
-
 position = Vector2( 171, 640 )
 texture = ExtResource( 30 )
 
 [node name="struct_brickcorner" type="Sprite" parent="Foreground"]
-
 position = Vector2( 680, 648 )
 texture = ExtResource( 31 )
 
 [node name="foliage_tree2" type="Sprite" parent="Foreground"]
-
 position = Vector2( 66, 359 )
 texture = ExtResource( 9 )
 
 [node name="foliage_tree3" type="Sprite" parent="Foreground"]
-
 position = Vector2( 66, 452 )
 texture = ExtResource( 9 )
 
 [node name="foliage_tree4" type="Sprite" parent="Foreground"]
-
 position = Vector2( 66, 550 )
 texture = ExtResource( 9 )
 
 [node name="bus" type="Sprite" parent="Foreground"]
-
 visible = false
 position = Vector2( 399, 758 )
 texture = ExtResource( 32 )
 
 [node name="bus_light" type="Light2D" parent="Foreground/bus"]
-
 position = Vector2( -121, 31 )
 texture = ExtResource( 33 )
 
 [node name="bus_light2" type="Light2D" parent="Foreground/bus"]
-
 position = Vector2( -247, 15 )
 texture = ExtResource( 34 )
 
 [node name="fadeout4" type="Sprite" parent="Foreground"]
-
 position = Vector2( -64, 196 )
 scale = Vector2( 3, -0.5 )
 texture = ExtResource( 35 )
@@ -402,7 +345,6 @@ centered = false
 flip_v = true
 
 [node name="fadeout5" type="Sprite" parent="Foreground"]
-
 position = Vector2( 688, 276 )
 scale = Vector2( 3, -0.5 )
 texture = ExtResource( 35 )
@@ -410,7 +352,6 @@ centered = false
 flip_v = true
 
 [node name="livingroom_door" type="Light2D" parent="Foreground"]
-
 visible = false
 position = Vector2( 376, 395 )
 texture = ExtResource( 36 )
@@ -418,7 +359,6 @@ offset = Vector2( 0, -0.5 )
 energy = 0.7
 
 [node name="hallway_window" type="Light2D" parent="Foreground"]
-
 visible = false
 position = Vector2( 337, 320 )
 texture = ExtResource( 37 )
@@ -426,7 +366,6 @@ offset = Vector2( 0, -0.5 )
 energy = 0.7
 
 [node name="hallway_window_2" type="Light2D" parent="Foreground"]
-
 visible = false
 position = Vector2( 416, 320 )
 texture = ExtResource( 37 )
@@ -434,18 +373,15 @@ offset = Vector2( 0, -0.5 )
 energy = 0.7
 
 [node name="bedroom_a_window" type="Light2D" parent="Foreground"]
-
 visible = false
 position = Vector2( 560, 268 )
 texture = ExtResource( 38 )
 energy = 0.7
 
 [node name="night" type="Node2D" parent="Foreground"]
-
 visible = false
 
 [node name="Light2D5" type="Light2D" parent="Foreground/night"]
-
 position = Vector2( 330, 382 )
 texture = ExtResource( 39 )
 texture_scale = 0.6
@@ -454,7 +390,6 @@ range_item_cull_mask = 3
 script = ExtResource( 40 )
 
 [node name="Light2D6" type="Light2D" parent="Foreground/night"]
-
 position = Vector2( 422, 382 )
 texture = ExtResource( 39 )
 texture_scale = 0.6
@@ -463,7 +398,6 @@ range_item_cull_mask = 3
 script = ExtResource( 40 )
 
 [node name="Light2D7" type="Light2D" parent="Foreground/night"]
-
 position = Vector2( 329, 600 )
 texture = ExtResource( 39 )
 texture_scale = 0.7
@@ -472,7 +406,6 @@ range_item_cull_mask = 3
 script = ExtResource( 40 )
 
 [node name="Light2D8" type="Light2D" parent="Foreground/night"]
-
 position = Vector2( 423, 600 )
 texture = ExtResource( 39 )
 texture_scale = 0.7
@@ -481,7 +414,6 @@ range_item_cull_mask = 3
 script = ExtResource( 40 )
 
 [node name="Light2D9" type="Light2D" parent="Foreground/night"]
-
 position = Vector2( 140, 685 )
 texture = ExtResource( 41 )
 energy = 0.7
@@ -489,7 +421,6 @@ range_item_cull_mask = 3
 script = ExtResource( 40 )
 
 [node name="Light2D10" type="Light2D" parent="Foreground/night"]
-
 position = Vector2( 638, 685 )
 texture = ExtResource( 41 )
 energy = 0.7
@@ -497,7 +428,6 @@ range_item_cull_mask = 3
 script = ExtResource( 40 )
 
 [node name="Light2D11" type="Light2D" parent="Foreground/night"]
-
 position = Vector2( 799, 607 )
 texture = ExtResource( 42 )
 offset = Vector2( 0, 0.5 )
@@ -506,7 +436,6 @@ range_item_cull_mask = 3
 script = ExtResource( 40 )
 
 [node name="Light2D12" type="Light2D" parent="Foreground/night"]
-
 position = Vector2( 799, 371 )
 texture = ExtResource( 42 )
 offset = Vector2( 0, 0.5 )
@@ -515,7 +444,6 @@ range_item_cull_mask = 3
 script = ExtResource( 40 )
 
 [node name="Light2D13" type="Light2D" parent="Foreground/night"]
-
 position = Vector2( 897, 371 )
 rotation = 3.14159
 scale = Vector2( 1, -1 )
@@ -526,7 +454,6 @@ range_item_cull_mask = 3
 script = ExtResource( 40 )
 
 [node name="Light2D14" type="Light2D" parent="Foreground/night"]
-
 position = Vector2( 897, 607 )
 rotation = 3.14159
 scale = Vector2( 1, -1 )
@@ -537,28 +464,23 @@ range_item_cull_mask = 3
 script = ExtResource( 40 )
 
 [node name="Crow" parent="Foreground" instance=ExtResource( 43 )]
-
 position = Vector2( 288, 624 )
 
 [node name="indicator_arrow1" type="Sprite" parent="Foreground/Crow"]
-
 position = Vector2( 0, -17 )
 texture = ExtResource( 44 )
 
 [node name="Animation" type="AnimationPlayer" parent="Foreground/Crow/indicator_arrow1"]
-
 playback_speed = 2.0
 anims/bounce = SubResource( 13 )
 
 [node name="Other" type="Node2D" parent="."]
-
 script = ExtResource( 45 )
 __meta__ = {
 "_edit_lock_": true
 }
 
 [node name="TilesCol" type="TileMap" parent="Other"]
-
 tile_set = ExtResource( 46 )
 cell_size = Vector2( 32, 32 )
 show_collision = true
@@ -571,7 +493,6 @@ __meta__ = {
 }
 
 [node name="Boundary" type="StaticBody2D" parent="Other"]
-
 collision_layer = 2
 collision_mask = 0
 __meta__ = {
@@ -579,18 +500,15 @@ __meta__ = {
 }
 
 [node name="CollisionShape2D4" type="CollisionShape2D" parent="Other/Boundary"]
-
 position = Vector2( 376, 403 )
 shape = SubResource( 8 )
 
 [node name="Events" type="Node2D" parent="Other"]
-
 __meta__ = {
 "_edit_lock_": true
 }
 
 [node name="event_ch1_bus" type="Node2D" parent="Other/Events"]
-
 position = Vector2( 255, 474 )
 script = ExtResource( 47 )
 Event = "ch1_event_busshow"
@@ -599,7 +517,6 @@ Trigger = 1
 Area = Vector2( 288, 16 )
 
 [node name="item_paint_on_door" type="Node" parent="Other/Events"]
-
 script = ExtResource( 48 )
 Items = "ch1.paint
 ch1.marker"
@@ -608,7 +525,6 @@ misc_front_window
 misc_front_window_2"
 
 [node name="item_lipstick_on_door" type="Node" parent="Other/Events"]
-
 script = ExtResource( 48 )
 Items = "ch1.lipstick"
 Nodes = "move_house
@@ -616,215 +532,180 @@ misc_front_window
 misc_front_window_2"
 
 [node name="item_birdfood_on_birdhouse" type="Node" parent="Other/Events"]
-
 script = ExtResource( 48 )
 Items = "ch1.bird_food"
 Nodes = "misc_birdhouse"
 
 [node name="item_salt_on_birdhouse" type="Node" parent="Other/Events"]
-
 script = ExtResource( 48 )
 Items = "ch1.salt"
 Nodes = "misc_birdhouse"
 
 [node name="item_birdfood_on_crow" type="Node" parent="Other/Events"]
-
 script = ExtResource( 48 )
 Items = "ch1.bird_food"
 Nodes = "misc_save"
 
 [node name="item_salt_on_door" type="Node" parent="Other/Events"]
-
 script = ExtResource( 48 )
 Items = "ch1.salt"
 Nodes = "move_house"
 
 [node name="item_salt_on_garage_door" type="Node" parent="Other/Events"]
-
 script = ExtResource( 48 )
 Items = "ch1.salt"
 Nodes = "misc_garage"
 
 [node name="item_salt_on_back_door" type="Node" parent="Other/Events"]
-
 script = ExtResource( 48 )
 Items = "ch1.salt"
 Nodes = "move_backyard"
 
 [node name="item_salt_on_gate" type="Node" parent="Other/Events"]
-
 script = ExtResource( 48 )
 Items = "ch1.salt"
 Nodes = "move_exit
 misc_gate"
 
 [node name="misc_gate" type="Node2D" parent="Other/Events"]
-
 position = Vector2( 560, 672 )
 script = ExtResource( 47 )
 Area = Vector2( 96, 32 )
 
 [node name="misc_lamp_a" type="Node2D" parent="Other/Events"]
-
 position = Vector2( 328, 643 )
 script = ExtResource( 49 )
 Event = "misc_lamp"
 Area = Vector2( 16, 6 )
 
 [node name="misc_lamp_b" type="Node2D" parent="Other/Events"]
-
 position = Vector2( 424, 643 )
 script = ExtResource( 49 )
 Event = "misc_lamp"
 Area = Vector2( 16, 6 )
 
 [node name="misc_flowers_a" type="Node2D" parent="Other/Events"]
-
 modulate = Color( 0, 0, 1, 1 )
 position = Vector2( 138, 326 )
 script = ExtResource( 50 )
 Event = "misc_flowers"
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Other/Events/misc_flowers_a"]
-
 polygon = PoolVector2Array( 30, -22, 13, 34, -10, 62, -26, 62, -26, -22 )
 
 [node name="misc_flowers_b" type="Node2D" parent="Other/Events"]
-
 modulate = Color( 0, 0, 1, 1 )
 position = Vector2( 280, 327 )
 script = ExtResource( 50 )
 Event = "misc_flowers"
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Other/Events/misc_flowers_b"]
-
 polygon = PoolVector2Array( 24, -23, 24, 63, 5, 63, -8, 40, -32, 4, -32, -7, -38, -13, -38, -23 )
 
 [node name="misc_flowers_3" type="Node2D" parent="Other/Events"]
-
 position = Vector2( 328, 477 )
 script = ExtResource( 47 )
 Event = "misc_flowers_2"
 Area = Vector2( 50, 36 )
 
 [node name="misc_flowers_4" type="Node2D" parent="Other/Events"]
-
 position = Vector2( 424, 477 )
 script = ExtResource( 47 )
 Event = "misc_flowers_2"
 Area = Vector2( 50, 36 )
 
 [node name="misc_garage" type="Node2D" parent="Other/Events"]
-
 position = Vector2( 560, 368 )
 script = ExtResource( 47 )
 Area = Vector2( 96, 32 )
 
 [node name="misc_front_window_a" type="Node2D" parent="Other/Events"]
-
 position = Vector2( 347, 425 )
 script = ExtResource( 47 )
 Event = "misc_front_window"
 Area = Vector2( 16, 16 )
 
 [node name="misc_front_window_b" type="Node2D" parent="Other/Events"]
-
 position = Vector2( 405, 425 )
 script = ExtResource( 47 )
 Event = "misc_front_window"
 Area = Vector2( 16, 16 )
 
 [node name="misc_doorbell" type="Node2D" parent="Other/Events"]
-
 position = Vector2( 424, 425 )
 script = ExtResource( 47 )
 Area = Vector2( 16, 16 )
 
 [node name="misc_front_lamp" type="Node2D" parent="Other/Events"]
-
 position = Vector2( 328, 425 )
 script = ExtResource( 47 )
 Area = Vector2( 16, 16 )
 
 [node name="misc_neighborwall" type="Node2D" parent="Other/Events"]
-
 position = Vector2( 104, 466 )
 script = ExtResource( 47 )
 Area = Vector2( 16, 410 )
 
 [node name="misc_birdhouse" type="Node2D" parent="Other/Events"]
-
 position = Vector2( 201, 614 )
 script = ExtResource( 49 )
 Area = Vector2( 12, 6 )
 
 [node name="misc_tree_a" type="Node2D" parent="Other/Events"]
-
 position = Vector2( 173, 599 )
 script = ExtResource( 49 )
 Event = "misc_tree"
 Area = Vector2( 36, 16 )
 
 [node name="misc_tree_b" type="Node2D" parent="Other/Events"]
-
 position = Vector2( 648, 409 )
 script = ExtResource( 49 )
 Event = "misc_tree"
 Area = Vector2( 36, 16 )
 
 [node name="misc_tree_small" type="Node2D" parent="Other/Events"]
-
 position = Vector2( 474, 459 )
 script = ExtResource( 49 )
 Area = Vector2( 14, 8 )
 
 [node name="misc_save" type="Node2D" parent="Other/Events"]
-
 position = Vector2( 288, 656 )
 script = ExtResource( 47 )
 
 [node name="move_house" type="Node2D" parent="Other/Events"]
-
 position = Vector2( 376, 417 )
 script = ExtResource( 47 )
 
 [node name="move_backyard" type="Node2D" parent="Other/Events"]
-
 position = Vector2( 203, 288 )
 script = ExtResource( 47 )
 
 [node name="move_exit" type="Node2D" parent="Other/Events"]
-
 position = Vector2( 376, 672 )
 script = ExtResource( 47 )
 Area = Vector2( 48, 32 )
 
 [node name="Points" type="Node2D" parent="Other"]
-
 __meta__ = {
 "_edit_lock_": true
 }
 
 [node name="front_door" type="Node2D" parent="Other/Points"]
-
 position = Vector2( 376, 449 )
 script = ExtResource( 51 )
 
 [node name="front_gate" type="Node2D" parent="Other/Points"]
-
 position = Vector2( 376, 640 )
 script = ExtResource( 51 )
 Direction = 2
 
 [node name="backyard_gate" type="Node2D" parent="Other/Points"]
-
 position = Vector2( 203, 320 )
 script = ExtResource( 51 )
 
 [node name="Actions" type="Node" parent="Other"]
 
 [node name="open_front_gate" type="Node" parent="Other/Actions"]
-
 script = ExtResource( 52 )
 Node = NodePath("../../../Foreground/struct_gate")
 Frame = 1

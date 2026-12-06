@@ -27,6 +27,12 @@ namespace LacieEngine.Core
 
 		private ColorRect nScreenDarkener;
 
+		private ColorRect nRoomLetterboxL;
+
+		private ColorRect nRoomLetterboxR;
+
+		private bool _roomLetterbox;
+
 		private Control nBlackOverlay;
 
 		private LoadingScreen nLoadingScreen;
@@ -64,6 +70,8 @@ namespace LacieEngine.Core
 				nScreenDarkener.SetAnchorsAndMarginsPreset(LayoutPreset.Wide);
 				nScreenDarkener.Visible = false;
 				nScreenDarkener.Color = UIUtil.ScreenDarkenerColor;
+				nRoomLetterboxL = MakeLetterboxBar("RoomLetterboxLeft");
+				nRoomLetterboxR = MakeLetterboxBar("RoomLetterboxRight");
 				Control nMinigameLayer = GDUtil.MakeNode<Control>("MinigameLayer");
 				nMinigameLayer.SetAnchorsAndMarginsPreset(LayoutPreset.Wide);
 				Control nStoryPlayerLayer = GDUtil.MakeNode<Control>("StoryPlayerLayer");
@@ -89,6 +97,8 @@ namespace LacieEngine.Core
 				layers[IScreenManager.Layer.HUD] = nHudLayer;
 				AddChild(nPixelLayer);
 				AddChild(nPixelLayerDisplay);
+				AddChild(nRoomLetterboxL);
+				AddChild(nRoomLetterboxR);
 				AddChild(nScreenDarkener);
 				AddChild(layers[IScreenManager.Layer.Minigame]);
 				AddChild(layers[IScreenManager.Layer.StoryPlayer]);
@@ -332,6 +342,50 @@ namespace LacieEngine.Core
 			ResizeLayersForViewport(GDUtil.RenderBaseSize());
 		}
 
+		private static ColorRect MakeLetterboxBar(string name)
+		{
+			ColorRect bar = GDUtil.MakeNode<ColorRect>(name);
+			bar.Color = Colors.Black;
+			bar.SetAnchorsAndMarginsPreset(LayoutPreset.TopLeft);
+			bar.MouseFilter = Control.MouseFilterEnum.Ignore;
+			bar.Visible = false;
+			return bar;
+		}
+
+		public void ShowRoomLetterbox(bool show)
+		{
+			show = show && Game.Settings.MobileFullscreen;
+			if (_roomLetterbox == show)
+			{
+				return;
+			}
+			_roomLetterbox = show;
+			Log.Info("Room cutscene letterbox: ", show ? "on" : "off");
+			UpdateRoomLetterbox();
+		}
+
+		private void UpdateRoomLetterbox()
+		{
+			if (!nRoomLetterboxL.IsValid() || !nRoomLetterboxR.IsValid())
+			{
+				return;
+			}
+			Vector2 baseSize = Game.Settings.BaseResolution;
+			Vector2 canvasSize = GDUtil.RenderBaseSize();
+			float offsetX = (canvasSize.x - baseSize.x) / 2f;
+			bool active = _roomLetterbox && offsetX > 0f;
+			nRoomLetterboxL.Visible = active;
+			nRoomLetterboxR.Visible = active;
+			if (!active)
+			{
+				return;
+			}
+			nRoomLetterboxL.RectPosition = Vector2.Zero;
+			nRoomLetterboxL.RectSize = new Vector2(offsetX, canvasSize.y);
+			nRoomLetterboxR.RectPosition = new Vector2(offsetX + baseSize.x, 0f);
+			nRoomLetterboxR.RectSize = new Vector2(offsetX, canvasSize.y);
+		}
+
 		public void QueueLayoutRefresh()
 		{
 			_layoutRefreshPending = true;
@@ -382,6 +436,7 @@ namespace LacieEngine.Core
 			{
 				nBlackOverlay.RectSize = baseSize;
 			}
+			UpdateRoomLetterbox();
 		}
 
 		private Vector2 PixelLayerSize()
@@ -411,7 +466,8 @@ namespace LacieEngine.Core
 		public Node GetCurrentScreen()
 		{
 			Node screenLayer = layers[IScreenManager.Layer.Screen];
-			return screenLayer.GetChildCount() > 0 ? screenLayer.GetChild(0) : null;
+			int count = screenLayer.GetChildCount();
+			return count > 0 ? screenLayer.GetChild(count - 1) : null;
 		}
 	}
 }

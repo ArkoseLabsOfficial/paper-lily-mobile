@@ -74,24 +74,31 @@ namespace LacieEngine.Core
 
 		private async void PerformLoading()
 		{
-			await GDUtil.DelayOneFrame();
-			await Game.Screen.ShowLoadingScreenInstantly();
-			await LoadingProc();
-			await GDUtil.DelayOneFrame();
-			await Game.Screen.HideLoadingScreen();
-			if (OS.HasFeature("mobile"))
+			try
 			{
-				Log.Info("Enabling mobile touch controls...");
-				Game.Root.AddChild(new MobileControlsLayer());
+				await GDUtil.DelayOneFrame();
+				await Game.Screen.ShowLoadingScreenInstantly();
+				await LoadingProc();
+				await GDUtil.DelayOneFrame();
+				await Game.Screen.HideLoadingScreen();
+				if (OS.HasFeature("mobile"))
+				{
+					Log.Info("Enabling mobile touch controls...");
+					Game.Root.AddChild(new MobileControlsLayer());
+				}
+				Log.Info(Game.Settings.ProductName, " ", Game.Settings.ProductVersion, ", Game start!");
+				if (Game.Language.GetAvailableLanguages().Count > 1 && Game.Settings.TranslationSelected.IsNullOrEmpty())
+				{
+					ShowLanguageSelection();
+				}
+				else
+				{
+					ShowFirstScreen();
+				}
 			}
-			Log.Info(Game.Settings.ProductName, " ", Game.Settings.ProductVersion, ", Game start!");
-			if (Game.Language.GetAvailableLanguages().Count > 1 && Game.Settings.TranslationSelected.IsNullOrEmpty())
+			catch (Exception exception)
 			{
-				ShowLanguageSelection();
-			}
-			else
-			{
-				ShowFirstScreen();
+				Log.Exception(exception, "An error occurred while showing the first screen.");
 			}
 			this.Delete();
 		}
@@ -233,7 +240,13 @@ namespace LacieEngine.Core
 			}
 			else
 			{
-				Game.Core.SwitchToScreen(Game.Settings.SceneProvider.FirstScreen);
+				PackedScene firstScreen = Game.Settings.SceneProvider.FirstScreen;
+				if (firstScreen == null)
+				{
+					Log.Error("SceneProvider.FirstScreen is null; cannot open the title screen.");
+					return;
+				}
+				Game.Core.SwitchToScreen(firstScreen);
 			}
 		}
 	}

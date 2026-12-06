@@ -49,6 +49,9 @@ msgstr "Os que enviaram e-mails de incentivo"
 msgid "And to You!"
 msgstr "E a ti!"
 
+msgid "Unofficial Mobile Version"
+msgstr "Versão móvel não oficial"
+
 msgid "Thank you for playing..."
 msgstr "Obrigado por jogares..."
 

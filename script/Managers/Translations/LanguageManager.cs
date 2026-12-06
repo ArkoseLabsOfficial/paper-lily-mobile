@@ -171,6 +171,10 @@ namespace LacieEngine.Translations
 			}
 			TranslationServer.AddTranslation(currentTranslation);
 			TranslationServer.SetLocale(locale);
+			foreach (ITranslatable translatable in Injector.GetAll<ITranslatable>())
+			{
+				translatable.ApplyTranslationOverrides();
+			}
 		}
 
 		public bool IsCaptionKey(string key)

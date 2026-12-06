@@ -15,8 +15,6 @@ namespace LacieEngine.Core
 
 		private Queue<string> _loadQueue;
 
-		private Task _task;
-
 		public void Init()
 		{
 			if (!IsInsideTree())
@@ -40,10 +38,7 @@ namespace LacieEngine.Core
 
 		public override void _Process(float delta)
 		{
-			if (!_loadQueue.IsEmpty())
-			{
-				StartBackgroundLoading();
-			}
+			DrainQueue(8);
 		}
 
 		public void SystemCache(string path)
@@ -62,9 +57,9 @@ namespace LacieEngine.Core
 
 		public async Task WaitForCompletion()
 		{
-			StartBackgroundLoading();
 			while (!_loadQueue.IsEmpty())
 			{
+				DrainQueue(8);
 				await GDUtil.DelayOneFrame();
 			}
 		}
@@ -76,26 +71,14 @@ namespace LacieEngine.Core
 			GC.Collect();
 		}
 
-		private void StartBackgroundLoading()
+		private void DrainQueue(int max)
 		{
-			if (_task == null || _task.IsCompleted)
+			for (int i = 0; i < max && !_loadQueue.IsEmpty(); i++)
 			{
-				_task = Task.Run(() =>
+				string path = _loadQueue.Dequeue();
+				if (!userCache.ContainsKey(path))
 				{
-					BackgroundLoadingProc();
-				});
-			}
-		}
-
-		private void BackgroundLoadingProc()
-		{
-			while (!_loadQueue.IsEmpty())
-			{
-				if (!_loadQueue.IsEmpty())
-				{
-					string path = _loadQueue.Peek();
 					userCache[path] = ResourceLoader.Load(path);
-					_loadQueue.Dequeue();
 				}
 			}
 		}

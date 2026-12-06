@@ -230,7 +230,7 @@ namespace LacieEngine.Mobile
 			Vector2 baseRes = Game.Settings.BaseResolution;
 			Vector2 canvas = CanvasSize();
 			float x = design.x;
-			if (design.x > baseRes.x * 0.5f)
+			if (design.x > baseRes.x * 0.4f)
 			{
 				x = canvas.x - (baseRes.x - design.x);
 			}
@@ -1360,6 +1360,8 @@ namespace LacieEngine.Mobile
 		private const int ModePhone = 5;
 		private const int ModeNotebook = 6;
 		private const int ModeTimingBar = 7;
+		private const int ModePointAndClick = 8;
+		private const int ModeBoxPuzzle = 9;
 
 		private MobileControls _controls;
 		private int _mode = ModeNone - 1;
@@ -1400,6 +1402,26 @@ namespace LacieEngine.Mobile
 		public override void _Process(float delta)
 		{
 			UpdateMode();
+			UpdateRoomLetterbox();
+		}
+
+		private void UpdateRoomLetterbox()
+		{
+			if (Game.Screen is ScreenManager screenManager)
+			{
+				screenManager.ShowRoomLetterbox(ShouldLetterboxRoom());
+			}
+		}
+
+		private static bool ShouldLetterboxRoom()
+		{
+			string room = Game.State.Room;
+			if (room == "Ch1_Cutscene_Meet_Sai")
+			{
+				return true;
+			}
+			var storyPlayer = Game.StoryPlayer;
+			return room == "Ch1_Facility_B2F_Hallway_East" && storyPlayer != null && storyPlayer.Running;
 		}
 
 		public override void _Input(InputEvent @event)
@@ -1432,6 +1454,7 @@ namespace LacieEngine.Mobile
 			{
 				storyPlayer.Next();
 			}
+			GetTree().SetInputAsHandled();
 		}
 
 		private void UpdateMode()
@@ -1462,6 +1485,14 @@ namespace LacieEngine.Mobile
 			else if (Game.InputProcessor == Inputs.Processor.Minigame && Game.Minigames?.Node is LacieEngine.Minigames.TimingBar)
 			{
 				mode = ModeTimingBar;
+			}
+			else if (Game.InputProcessor == Inputs.Processor.Minigame && Game.Minigames?.Node is LacieEngine.Minigames.PointAndClick)
+			{
+				mode = ModePointAndClick;
+			}
+			else if (Game.InputProcessor == Inputs.Processor.Minigame && Game.Minigames?.Node is LacieEngine.Minigames.BoxPuzzle)
+			{
+				mode = ModeBoxPuzzle;
 			}
 			else
 			{
@@ -1521,7 +1552,15 @@ namespace LacieEngine.Mobile
 			}
 			else if (mode == ModeTimingBar)
 			{
-				// intentionally no controls.
+			}
+			else if (mode == ModePointAndClick)
+			{
+				_controls.AddButton("pncClose");
+			}
+			else if (mode == ModeBoxPuzzle)
+			{
+				_controls.AddButton("boxPuzzle");
+				_controls.AddJoyStick("globalGame");
 			}
 			else if (mode == ModeGame)
 			{

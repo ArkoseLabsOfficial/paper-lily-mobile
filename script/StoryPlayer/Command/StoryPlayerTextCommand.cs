@@ -42,6 +42,12 @@ namespace LacieEngine.StoryPlayer
 		private const string FONT_PREFIX = "dialogue_";
 
 		[NonSerialized]
+		private string _baseText;
+
+		[NonSerialized]
+		private bool _hasBaseText;
+
+		[NonSerialized]
 		[Inject]
 		private ICharacterManager Characters;
 
@@ -202,9 +208,18 @@ namespace LacieEngine.StoryPlayer
 
 		public override void OverrideCaptions(ICaptionSet captions)
 		{
-			if (captions.ContainsKey(Text))
+			if (!_hasBaseText)
 			{
-				Text = captions.Get(Text, TextContext());
+				_baseText = Text;
+				_hasBaseText = true;
+			}
+			if (captions != null && captions.ContainsKey(_baseText))
+			{
+				Text = captions.Get(_baseText, TextContext());
+			}
+			else
+			{
+				Text = _baseText;
 			}
 		}
 

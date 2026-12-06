@@ -32,6 +32,18 @@ namespace LacieEngine.StoryPlayer
 
 		public string NewDescription { get; set; }
 
+		[NonSerialized]
+		private string _baseNewName;
+
+		[NonSerialized]
+		private bool _hasBaseNewName;
+
+		[NonSerialized]
+		private string _baseNewDescription;
+
+		[NonSerialized]
+		private bool _hasBaseNewDescription;
+
 		public int? Amount { get; set; }
 
 		public bool Silent { get; set; }
@@ -97,13 +109,23 @@ namespace LacieEngine.StoryPlayer
 		{
 			if (Operation == ItemOperation.Rename)
 			{
-				if (!NewName.IsNullOrEmpty() && captions.ContainsKey(NewName))
+				if (!NewName.IsNullOrEmpty())
 				{
-					NewName = captions.Get(NewName, ItemRenameNameContext());
+					if (!_hasBaseNewName)
+					{
+						_baseNewName = NewName;
+						_hasBaseNewName = true;
+					}
+					NewName = ((captions != null && captions.ContainsKey(_baseNewName)) ? captions.Get(_baseNewName, ItemRenameNameContext()) : _baseNewName);
 				}
-				if (!NewDescription.IsNullOrEmpty() && captions.ContainsKey(NewDescription))
+				if (!NewDescription.IsNullOrEmpty())
 				{
-					NewDescription = captions.Get(NewDescription, ItemRenameDescriptionContext());
+					if (!_hasBaseNewDescription)
+					{
+						_baseNewDescription = NewDescription;
+						_hasBaseNewDescription = true;
+					}
+					NewDescription = ((captions != null && captions.ContainsKey(_baseNewDescription)) ? captions.Get(_baseNewDescription, ItemRenameDescriptionContext()) : _baseNewDescription);
 				}
 			}
 		}

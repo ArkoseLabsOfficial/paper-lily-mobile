@@ -49,6 +49,9 @@ msgstr "Към тези, които изпратиха окуражаващ им
 msgid "And to You!"
 msgstr "И на Вас!"
 
+msgid "Unofficial Mobile Version"
+msgstr "Неофициална мобилна версия"
+
 msgid "Thank you for playing..."
 msgstr "Благодаря че играхте…"
 

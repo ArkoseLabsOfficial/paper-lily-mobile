@@ -49,6 +49,9 @@ msgstr "励ましのメールを送ってくれた皆様"
 msgid "And to You!"
 msgstr "そしてあなた！"
 
+msgid "Unofficial Mobile Version"
+msgstr "非公式モバイル版"
+
 msgid "Thank you for playing..."
 msgstr "プレイしてくださりありがとうございます……"
 
