@@ -1,0 +1,16 @@
+{
+  "dpads": [
+    {
+      "name": "game_dpad",
+      "id": ["up", "down", "left", "right"],
+      "texture": "dpad",
+      "spritesheet": "style-c-large",
+      "position": [10, 200],
+      "scale": 0.6,
+      "offset": [[0, -36], [0, 36], [-36, 0], [36, 0]],
+      "hitbox": [[56, 56], [56, 56], [56, 56], [56, 56]],
+      "showbounds": false,
+      "color": null
+    }
+  ]
+}

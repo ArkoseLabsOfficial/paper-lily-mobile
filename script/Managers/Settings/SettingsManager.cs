@@ -114,6 +114,8 @@ namespace LacieEngine.Settings
 
 		public bool MobileFullscreen { get; private set; }
 
+		public bool MobileDPad { get; private set; }
+
 		public bool ObjectiveNotifications { get; private set; }
 
 		public string InputProfile { get; private set; }
@@ -163,6 +165,7 @@ namespace LacieEngine.Settings
 			BatterySaver = GDUtil.ReadSetting<bool>("application/run/low_processor_mode");
 			HideCursor = GDUtil.ReadSetting<bool>("lacie_engine/input/hide_cursor");
 			MobileFullscreen = GDUtil.ReadSetting<bool>("lacie_engine/video/mobile_fullscreen");
+			MobileDPad = GDUtil.ReadSetting<bool>("lacie_engine/input/mobile_dpad");
 			ObjectiveNotifications = GDUtil.ReadSetting<bool>("lacie_engine/game/objective_notifications");
 			InputProfile = GDUtil.ReadSetting<string>("lacie_engine/input/profile");
 			InputProfileCustom = GDUtil.ReadSetting<bool>("lacie_engine/input/profile_custom");
@@ -293,6 +296,15 @@ namespace LacieEngine.Settings
 				MobileFullscreen = value;
 				unsaved["lacie_engine/video/mobile_fullscreen"] = MobileFullscreen;
 				ApplyMobileFullscreen();
+			}
+		}
+
+		public void SetMobileDPad(bool value)
+		{
+			if (MobileDPad != value)
+			{
+				MobileDPad = value;
+				unsaved["lacie_engine/input/mobile_dpad"] = MobileDPad;
 			}
 		}
 

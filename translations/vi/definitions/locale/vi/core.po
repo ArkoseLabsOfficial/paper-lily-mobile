@@ -486,3 +486,9 @@ msgstr "Thử lại"
 
 msgid "Give Up"
 msgstr "Bỏ cuộc"
+
+msgid "Experimental Fullscreen"
+msgstr "Toàn màn hình thử nghiệm"
+
+msgid "Use Mobile DPad"
+msgstr "Dùng D-Pad di động"

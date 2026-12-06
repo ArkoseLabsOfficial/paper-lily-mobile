@@ -483,3 +483,9 @@ msgstr "重试"
 
 msgid "Give Up"
 msgstr "放弃"
+
+msgid "Experimental Fullscreen"
+msgstr "实验性全屏"
+
+msgid "Use Mobile DPad"
+msgstr "使用移动方向键"

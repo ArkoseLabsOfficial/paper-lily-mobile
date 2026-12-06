@@ -184,6 +184,7 @@ input/default_profile_pad="ds4jp"
 input/profile_custom=false
 input/auto_switch=true
 input/joystick_deadzone=0.2
+input/mobile_dpad=false
 platform/steam=false
 platform/steam.steam=true
 platform/steam_app_id=1698960

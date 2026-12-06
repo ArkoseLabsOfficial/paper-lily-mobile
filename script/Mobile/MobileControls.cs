@@ -1560,15 +1560,27 @@ namespace LacieEngine.Mobile
 			else if (mode == ModeBoxPuzzle)
 			{
 				_controls.AddButton("boxPuzzle");
-				_controls.AddJoyStick("globalGame");
+				AddMovementControl();
 			}
 			else if (mode == ModeGame)
 			{
 				if (!_battleActive)
 				{
 					_controls.AddButton("globalGame");
-					_controls.AddJoyStick("globalGame");
+					AddMovementControl();
 				}
+			}
+		}
+
+		private void AddMovementControl()
+		{
+			if (Game.Settings.MobileDPad)
+			{
+				_controls.AddDPad("globalGame");
+			}
+			else
+			{
+				_controls.AddJoyStick("globalGame");
 			}
 		}
 

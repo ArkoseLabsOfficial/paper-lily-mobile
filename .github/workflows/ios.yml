@@ -116,6 +116,18 @@ jobs:
           test -f "$TPL/${GODOT_VERSION}.${GODOT_CHANNEL}.mono/bcl/monotouch/mscorlib.dll"
           rm -f "$TPZ"
 
+      - name: Cache Godot import data
+        # The import step re-imports thousands of assets on every run. Restore the
+        # previous .import cache so the editor only re-imports what changed, then
+        # save it back (actions/cache does that in its post step). Keyed on the
+        # asset *.import sidecars so a change to any asset invalidates the cache.
+        uses: actions/cache@v4
+        with:
+          path: .import
+          key: godot-import-${{ runner.os }}-${{ env.GODOT_VERSION }}-${{ hashFiles('**/*.import') }}
+          restore-keys: |
+            godot-import-${{ runner.os }}-${{ env.GODOT_VERSION }}-
+
       - name: Import project assets (generates .import data)
         # Godot 3.x imports assets on a background thread. `--editor --quit`
         # exits after the first frame and aborts that thread on a large project,

@@ -71,6 +71,7 @@ system.settings.gsync,G-Sync
 system.settings.compvsync,Comp.V-Sync
 system.settings.fullscreen,Full Screen
 system.settings.fullscreen_mobile,Experimental Fullscreen
+system.settings.mobile_dpad,Use Mobile DPad
 system.settings.resolutionscale,Internal Resolution
 system.settings.gamma,Gamma
 system.settings.renderer,Renderer

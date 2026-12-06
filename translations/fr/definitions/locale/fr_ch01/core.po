@@ -482,3 +482,9 @@ msgstr "Recommencer"
 
 msgid "Give Up"
 msgstr "Abandonner"
+
+msgid "Experimental Fullscreen"
+msgstr "Plein écran expérimental"
+
+msgid "Use Mobile DPad"
+msgstr "Utiliser la croix directionnelle"

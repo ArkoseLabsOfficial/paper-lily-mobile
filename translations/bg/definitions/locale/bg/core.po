@@ -478,3 +478,9 @@ msgstr "Повтори"
 
 msgid "Give Up"
 msgstr "Предай се"
+
+msgid "Experimental Fullscreen"
+msgstr "Експериментален цял екран"
+
+msgid "Use Mobile DPad"
+msgstr "Използване на мобилен D-Pad"

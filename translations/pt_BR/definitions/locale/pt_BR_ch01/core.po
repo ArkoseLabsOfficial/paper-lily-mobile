@@ -478,3 +478,9 @@ msgstr "Recomeçar"
 
 msgid "Give Up"
 msgstr "Desistir"
+
+msgid "Experimental Fullscreen"
+msgstr "Tela cheia experimental"
+
+msgid "Use Mobile DPad"
+msgstr "Usar D-Pad móvel"

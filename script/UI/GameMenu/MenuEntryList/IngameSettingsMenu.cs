@@ -46,6 +46,10 @@ namespace LacieEngine.UI
 			inputOptions.AddEntry(new SettingMenuEntry<InputTypeSetting, string>(inputOptions));
 			inputOptions.AddEntry(new SettingMenuEntry2<DeadzoneSetting, float>(inputOptions));
 			inputOptions.AddEntry(new SettingMenuEntry<InputAutoSwitchSetting, bool>(inputOptions));
+			if (Godot.OS.HasFeature("mobile"))
+			{
+				inputOptions.AddEntry(new SettingMenuEntry<MobileDPadSetting, bool>(inputOptions));
+			}
 			inputOptions.AddEntry(new InputBindingMenuEntry(inputOptions, "system.actions.up", "input_up"));
 			inputOptions.AddEntry(new InputBindingMenuEntry(inputOptions, "system.actions.down", "input_down"));
 			inputOptions.AddEntry(new InputBindingMenuEntry(inputOptions, "system.actions.left", "input_left"));

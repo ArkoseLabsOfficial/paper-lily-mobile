@@ -478,3 +478,9 @@ msgstr "Ponów próbę"
 
 msgid "Give Up"
 msgstr "Poddaj się"
+
+msgid "Experimental Fullscreen"
+msgstr "Eksperymentalny pełny ekran"
+
+msgid "Use Mobile DPad"
+msgstr "Używaj mobilnego D-Pada"

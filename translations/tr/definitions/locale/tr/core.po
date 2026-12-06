@@ -483,3 +483,9 @@ msgstr "Yeniden Dene"
 
 msgid "Give Up"
 msgstr "Pes Et"
+
+msgid "Experimental Fullscreen"
+msgstr "Deneysel Tam Ekran"
+
+msgid "Use Mobile DPad"
+msgstr "Mobil D-Pad Kullan"

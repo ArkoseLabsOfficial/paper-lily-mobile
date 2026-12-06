@@ -477,3 +477,9 @@ msgstr "Спробувати знову"
 
 msgid "Give Up"
 msgstr "Здатися"
+
+msgid "Experimental Fullscreen"
+msgstr "Експериментальний повноекранний режим"
+
+msgid "Use Mobile DPad"
+msgstr "Використовувати мобільний D-Pad"

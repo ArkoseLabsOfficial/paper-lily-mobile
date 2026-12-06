@@ -483,3 +483,9 @@ msgstr "リトライ"
 
 msgid "Give Up"
 msgstr "ギブアップ"
+
+msgid "Experimental Fullscreen"
+msgstr "実験的フルスクリーン"
+
+msgid "Use Mobile DPad"
+msgstr "モバイル十字キーを使用"
