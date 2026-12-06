@@ -35,7 +35,7 @@ namespace LacieEngine.Core
 
 		public void Exception(Exception exception, params object[] message)
 		{
-			GD.PrintErr("ERROR: ", string.Concat(message), "\n", exception.Message);
+			GD.PrintErr("ERROR: ", string.Concat(message), "\n", exception.ToString());
 		}
 
 		public void RotateLogLevel()

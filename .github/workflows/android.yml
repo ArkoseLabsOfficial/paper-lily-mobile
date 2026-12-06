@@ -214,11 +214,19 @@ jobs:
         run: dotnet build "Lacie Engine.sln" -c ${{ steps.mode.outputs.config }}
 
       - name: Point preset at the CI debug keystore
+        # Godot validates the *release* keystore even for a debug export, so the
+        # machine-local path committed in export_presets.cfg makes the build fail
+        # with "Release keystore incorrectly configured in the export preset".
+        # Point both keystores at the CI debug keystore; the release step below
+        # overrides them again when a real signing secret is present.
         run: |
           set -e
-          sed -i "s#^keystore/debug=.*#keystore/debug=\"$HOME/.android/debug.keystore\"#" export_presets.cfg
-          sed -i "s#^keystore/debug_user=.*#keystore/debug_user=\"androiddebugkey\"#" export_presets.cfg
-          sed -i "s#^keystore/debug_password=.*#keystore/debug_password=\"android\"#" export_presets.cfg
+          for kind in debug release; do
+            sed -i "s#^keystore/$kind=.*#keystore/$kind=\"$HOME/.android/debug.keystore\"#" export_presets.cfg
+            sed -i "s#^keystore/${kind}_user=.*#keystore/${kind}_user=\"androiddebugkey\"#" export_presets.cfg
+            sed -i "s#^keystore/${kind}_password=.*#keystore/${kind}_password=\"android\"#" export_presets.cfg
+          done
+          grep -E '^keystore/' export_presets.cfg
 
       - name: Prepare signing keystore
         if: steps.mode.outputs.release == 'true'

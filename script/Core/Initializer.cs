@@ -107,47 +107,90 @@ namespace LacieEngine.Core
 		{
 			try
 			{
-				Injector.Get<IPlatformInitializer>().Init();
-				Game.Memory.Init();
+				await RunLoadingStep("initializing the platform layer", () =>
+				{
+					Injector.Get<IPlatformInitializer>().Init();
+					return Task.CompletedTask;
+				});
+				await RunLoadingStep("initializing the memory manager", () =>
+				{
+					Game.Memory.Init();
+					return Task.CompletedTask;
+				});
 				await GDUtil.DelayOneFrame();
 				if (OS.HasFeature("mobile"))
 				{
 					Log.Info("Mobile build: skipping system preload.");
-					await ApplyMobileShaderQuality();
-					GDUtil.EnsureFolderExists(GDUtil.SaveDirectory);
+					await RunLoadingStep("applying the mobile water shaders", ApplyMobileShaderQuality);
+					await RunLoadingStep("preparing the save folder", () =>
+					{
+						GDUtil.EnsureFolderExists(GDUtil.SaveDirectory);
+						return Task.CompletedTask;
+					});
 				}
 				else
 				{
 					SystemPreload();
 				}
 				await GDUtil.DelayOneFrame();
-				Inputs.Init();
+				await RunLoadingStep("initializing inputs", () =>
+				{
+					Inputs.Init();
+					return Task.CompletedTask;
+				});
 				await GDUtil.DelayOneFrame();
-				Game.Core.InitPersistentState();
+				await RunLoadingStep("initializing the persistent state", () =>
+				{
+					Game.Core.InitPersistentState();
+					return Task.CompletedTask;
+				});
 				await GDUtil.DelayOneFrame();
 				Log.Info("Initializing modules...");
 				foreach (IModule module in Injector.GetAll<IModule>())
 				{
-					if (module is IAsyncModule asyncModule)
+					await RunLoadingStep("initializing the module " + module.GetType().Name, async () =>
 					{
-						await asyncModule.InitAsync();
-					}
-					else
-					{
-						module.Init();
-					}
+						if (module is IAsyncModule asyncModule)
+						{
+							await asyncModule.InitAsync();
+						}
+						else
+						{
+							module.Init();
+						}
+					});
 					await GDUtil.DelayOneFrame();
 				}
 				Log.Info("Modules initialized!");
 				await GDUtil.DelayOneFrame();
 				Log.Info("Initializing language...");
-				Game.Language.LoadLanguage(Game.Settings.TranslationSelected);
+				await RunLoadingStep("loading the language", () =>
+				{
+					Game.Language.LoadLanguage(Game.Settings.TranslationSelected);
+					return Task.CompletedTask;
+				});
 				await GDUtil.DelayOneFrame();
-				Game.Settings.ApplyAll();
+				await RunLoadingStep("applying the settings", () =>
+				{
+					Game.Settings.ApplyAll();
+					return Task.CompletedTask;
+				});
 			}
 			catch (Exception exception)
 			{
 				Log.Exception(exception, "An error occurred while initializing the game.");
+			}
+		}
+
+		private static async Task RunLoadingStep(string description, Func<Task> step)
+		{
+			try
+			{
+				await step();
+			}
+			catch (Exception exception)
+			{
+				Log.Exception(exception, "An error occurred while " + description + ".");
 			}
 		}
 
