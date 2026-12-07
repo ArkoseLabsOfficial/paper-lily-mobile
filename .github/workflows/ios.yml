@@ -182,6 +182,26 @@ jobs:
             exit 1
           fi
 
+      - name: Provide GodotSharp assemblies for the C# build
+        # The Godot.NET.Sdk references
+        #   .mono/assemblies/$(GodotApiConfiguration)/GodotSharp.dll
+        # where GodotApiConfiguration is "Debug" for ExportDebug and "Release"
+        # for ExportRelease. The Godot editor only populates Debug during import,
+        # so without this an ExportRelease build fails with
+        # "The type or namespace name 'Godot' could not be found". Copy both the
+        # Debug and Release API assemblies (same as the Android workflow).
+        run: |
+          set -e
+          for cfg in Debug Release ExportDebug ExportRelease; do
+            mkdir -p ".mono/assemblies/$cfg"
+          done
+          cp "$GSHARP/Api/Debug/"*.dll   ".mono/assemblies/Debug/" 2>/dev/null || true
+          cp "$GSHARP/Api/Release/"*.dll ".mono/assemblies/Release/" 2>/dev/null || true
+          cp "$GSHARP/Api/Debug/"*.dll   ".mono/assemblies/ExportDebug/" 2>/dev/null || true
+          cp "$GSHARP/Api/Release/"*.dll ".mono/assemblies/ExportRelease/" 2>/dev/null || true
+          test -f ".mono/assemblies/Release/GodotSharp.dll"
+          ls -la ".mono/assemblies/Release/"
+
       - name: Build C# solution (ExportRelease, matching the export config)
         run: dotnet build "Lacie Engine.sln" -c ExportRelease
 
