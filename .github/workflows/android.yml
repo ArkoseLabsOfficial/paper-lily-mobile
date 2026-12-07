@@ -2,13 +2,15 @@ name: Android
 
 # Builds the Paper Lily mobile port's Android APK with Godot 3.5.3 (Mono).
 #
-# Required repository secrets for a *signed* build:
+# Builds always export a *release* APK (release assemblies).
+#
+# Optional repository secrets for a *properly signed* build:
 #   ANDROID_KEYSTORE_BASE64   base64 of the release keystore (.jks/.keystore)
 #   ANDROID_KEYSTORE_USER     keystore key alias
 #   ANDROID_KEYSTORE_PASSWORD keystore/key password
 #
-# If the secrets are absent the workflow still runs and produces a debug-signed
-# APK (Godot's default debug keystore), which is fine for testing.
+# If the secrets are absent the workflow still produces a release APK, signed
+# with the CI debug keystore (installable, but not suitable for a store upload).
 
 on:
   workflow_dispatch:
@@ -209,27 +211,25 @@ jobs:
           ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
         run: |
           set -e
+          # Always export a release build (release assemblies, --export-release).
+          # If a real signing keystore secret is present it is used below;
+          # otherwise the release APK is signed with the CI debug keystore so the
+          # workflow still produces an installable release build.
+          echo "config=ExportRelease" >> "$GITHUB_OUTPUT"
+          echo "flag=--export-release" >> "$GITHUB_OUTPUT"
           if [ -n "$ANDROID_KEYSTORE_BASE64" ]; then
-            echo "config=ExportRelease" >> "$GITHUB_OUTPUT"
-            echo "flag=--export-release" >> "$GITHUB_OUTPUT"
-            echo "suffix=" >> "$GITHUB_OUTPUT"
-            echo "release=true" >> "$GITHUB_OUTPUT"
+            echo "signed=true" >> "$GITHUB_OUTPUT"
           else
-            # No signing secret: produce a debug-signed APK instead of failing.
-            echo "config=ExportDebug" >> "$GITHUB_OUTPUT"
-            echo "flag=--export-debug" >> "$GITHUB_OUTPUT"
-            echo "suffix=-debug" >> "$GITHUB_OUTPUT"
-            echo "release=false" >> "$GITHUB_OUTPUT"
+            echo "signed=false" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Build C# solution
         run: dotnet build "Lacie Engine.sln" -c ${{ steps.mode.outputs.config }}
 
       - name: Point preset at the CI debug keystore
-        # Godot validates the *release* keystore even for a debug export, so the
-        # machine-local path committed in export_presets.cfg makes the build fail
-        # with "Release keystore incorrectly configured in the export preset".
-        # Point both keystores at the CI debug keystore; the release step below
+        # The machine-local path committed in export_presets.cfg makes the build
+        # fail with "keystore incorrectly configured in the export preset".
+        # Point both keystores at the CI debug keystore; the signing step below
         # overrides them again when a real signing secret is present.
         run: |
           set -e
@@ -241,7 +241,7 @@ jobs:
           grep -E '^keystore/' export_presets.cfg
 
       - name: Prepare signing keystore
-        if: steps.mode.outputs.release == 'true'
+        if: steps.mode.outputs.signed == 'true'
         env:
           KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
           KEYSTORE_USER: ${{ secrets.ANDROID_KEYSTORE_USER }}
@@ -261,7 +261,7 @@ jobs:
         run: |
           set -e
           mkdir -p build
-          "$GODOT" --path . ${{ steps.mode.outputs.flag }} "$EXPORT_PRESET" "build/Paper Lily${{ steps.mode.outputs.suffix }}.apk"
+          "$GODOT" --path . ${{ steps.mode.outputs.flag }} "$EXPORT_PRESET" "build/Paper Lily.apk"
 
       - name: Upload APK
         uses: actions/upload-artifact@v4

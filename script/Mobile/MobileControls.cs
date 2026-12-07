@@ -1362,6 +1362,7 @@ namespace LacieEngine.Mobile
 		private const int ModeTimingBar = 7;
 		private const int ModePointAndClick = 8;
 		private const int ModeBoxPuzzle = 9;
+		private const int ModeInputCombination = 10;
 
 		private MobileControls _controls;
 		private int _mode = ModeNone - 1;
@@ -1415,6 +1416,10 @@ namespace LacieEngine.Mobile
 
 		private static bool ShouldLetterboxRoom()
 		{
+			if (Game.State == null)
+			{
+				return false;
+			}
 			string room = Game.State.Room;
 			if (room == "Ch1_Cutscene_Meet_Sai")
 			{
@@ -1494,6 +1499,10 @@ namespace LacieEngine.Mobile
 			{
 				mode = ModeBoxPuzzle;
 			}
+			else if (Game.InputProcessor == Inputs.Processor.Minigame && Game.Minigames?.Node is LacieEngine.Minigames.AlphanumericInput)
+			{
+				mode = ModeInputCombination;
+			}
 			else
 			{
 				switch (Game.InputProcessor)
@@ -1560,7 +1569,12 @@ namespace LacieEngine.Mobile
 			else if (mode == ModeBoxPuzzle)
 			{
 				_controls.AddButton("boxPuzzle");
-				AddMovementControl();
+				_controls.AddDPad("globalGame");
+			}
+			else if (mode == ModeInputCombination)
+			{
+				_controls.AddButton("globalMenu");
+				_controls.AddDPad("globalGame");
 			}
 			else if (mode == ModeGame)
 			{
