@@ -202,7 +202,7 @@ jobs:
           set -e
           rm -rf build/ios
           mkdir -p build/ios
-          "$GODOT" --path . --audio-driver Dummy --export-release "$EXPORT_PRESET" "build/ios/PaperLily"
+          "$GODOT" --path . --audio-driver Dummy --export "$EXPORT_PRESET" "build/ios/PaperLily"
 
           # Godot writes the Xcode project, engine xcframework, PCK and the
           # AOT-compiled C# static library next to the export path.

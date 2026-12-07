@@ -211,12 +211,12 @@ jobs:
           ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
         run: |
           set -e
-          # Always export a release build (release assemblies, --export-release).
+          # Always export a release build (release assemblies, `--export`).
           # If a real signing keystore secret is present it is used below;
           # otherwise the release APK is signed with the CI debug keystore so the
           # workflow still produces an installable release build.
           echo "config=ExportRelease" >> "$GITHUB_OUTPUT"
-          echo "flag=--export-release" >> "$GITHUB_OUTPUT"
+          echo "flag=--export" >> "$GITHUB_OUTPUT"
           if [ -n "$ANDROID_KEYSTORE_BASE64" ]; then
             echo "signed=true" >> "$GITHUB_OUTPUT"
           else
