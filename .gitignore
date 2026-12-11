@@ -1,37 +1,20 @@
-# ---------------------------------------------------------------------------
-# Godot 3.5 (Mono) generated data. Everything below is re-created automatically
-# by the CI workflows (`--editor --quit` imports assets, `dotnet build`
-# compiles C#), so it must NOT be committed.
-# ---------------------------------------------------------------------------
 
-# Import cache (regenerated from the per-asset *.import sidecar files).
-# NOTE: do NOT add a global `*.import` rule -- those sidecar files ARE needed.
 /.import/
 
-# .NET / Godot Mono build output (GodotSharp assemblies + compiled game dll).
 /.mono/
 
-# Godot 4 equivalent, in case the project is ever migrated.
 /.godot/
 
-# Exported builds.
 /build/
 
-# Crash dumps.
 mono_crash.*.json
 
-# ---------------------------------------------------------------------------
-# .NET build intermediates.
-# ---------------------------------------------------------------------------
 /bin/
 /obj/
 *.user
 *.suo
 .vs/
 
-# ---------------------------------------------------------------------------
-# Editor / OS junk.
-# ---------------------------------------------------------------------------
 .vscode/
 .DS_Store
 Thumbs.db

@@ -1,43 +1,5 @@
 name: iOS
 
-# Builds the Paper Lily mobile port for iOS with Godot 3.5.3 (Mono).
-#
-# This workflow needs NO Apple Developer account and NO Apple ID. It exports the
-# Xcode project and compiles an *unsigned* .ipa. That .ipa can later be signed
-# on any Mac/PC with AltStore, Sideloadly, etc. (those tools use the end user's
-# own Apple ID, not CI). No signing or App Store upload happens here.
-#
-# ---------------------------------------------------------------------------
-# Why macOS, and why the runner must be able to run x86_64 binaries
-# ---------------------------------------------------------------------------
-# Godot 3.5.3's Mono iOS exporter AOT-compiles the C# assemblies as part of the
-# *export* (modules/mono/.../AotBuilder.cs), using the cross-compiler shipped in
-# GodotSharp/Tools/aot-compilers/iphone-arm64. That tool is a macOS x86_64
-# Mach-O binary that targets arm64-ios, so:
-#   * the job must run on macOS (it fails on Linux/Windows), and
-#   * on an Apple Silicon runner it needs Rosetta 2 (installed below).
-#
-# ---------------------------------------------------------------------------
-# AOT / threading notes (do not "fix" these)
-# ---------------------------------------------------------------------------
-# * The exporter always AOT-compiles iOS assemblies with `--aot=interp,...`
-#   (UseInterpreter defaults to true). That is Mono's interpreter + full AOT:
-#   no LLVM, no JIT, App Store safe. Do not switch to llvmonly or disable it.
-# * Godot 3.5.3 itself forces `MONO_THREADS_SUSPEND=preemptive` before Mono
-#   starts (gd_mono.cpp, workaround for godotengine/godot#29812). Overriding it
-#   with `coop`/`hybrid` can deadlock native thread attach on Apple platforms,
-#   so this workflow deliberately leaves that variable unset and lets the engine
-#   apply its own workaround.
-# * Only the device (arm64/iphoneos) slice is built; the simulator slice is not
-#   needed for an installable IPA.
-#
-# Optional repository secrets (only needed for a personalised build):
-#   IOS_BUNDLE_ID  bundle identifier (defaults to com.arkoselabs.lacieengine)
-#   IOS_TEAM_ID    10-char Team ID placeholder written into the Xcode project
-#                  (defaults to ABCDE12345; unsigned builds never use it)
-#
-# The resulting IPA is unsigned and therefore not directly installable without
-# re-signing; see the "Package unsigned IPA" step.
 
 on:
   workflow_dispatch:
@@ -52,11 +14,12 @@ env:
   EXPORT_PRESET: "iOS"
   DEFAULT_BUNDLE_ID: "com.arkoselabs.lacieengine"
   DEFAULT_TEAM_ID: "ABCDE12345"
+  GODOT_CUSTOM_BASE: "https://github.com/ArkoseLabsOfficial/godot-3-astc/releases/download/v3.5.3-astc"
+  GODOT_OSX_EDITOR_ASSET: "Godot_v3.5.3-stable_mono_osx.universal_astc.zip"
+  GODOT_IOS_TEMPLATES_ASSET: "Godot_v3.5.3-stable_mono_export_templates_astc.tpz"
 
 jobs:
   build:
-    # macos-15 is the current Apple Silicon (arm64) image. If GitHub ever drops
-    # it, macos-15-intel runs Godot's x86_64 AOT compiler natively.
     runs-on: macos-15
     timeout-minutes: 240
 
@@ -64,34 +27,35 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
         with:
-          # The art/audio assets are large; keep them in Git LFS if possible.
           lfs: true
 
       - name: Setup .NET
         uses: actions/setup-dotnet@v4
         with:
-          # The project is verified against the .NET 10 SDK (netstandard2.1
-          # target, Godot.NET.Sdk 3.3.0); 8.x/6.x work too but 10.x is current.
           dotnet-version: "10.0.x"
 
       - name: Ensure Rosetta 2 (x86_64 AOT compiler on Apple Silicon)
         run: |
           set -e
           if [ "$(uname -m)" = "arm64" ]; then
-            # Godot's AOT cross-compiler is an x86_64 Mach-O binary.
             sudo softwareupdate --install-rosetta --agree-to-license || true
           fi
-          # Fail here with a clear message instead of a cryptic AOT error later.
           /usr/bin/arch -x86_64 /usr/bin/true
 
       - name: Install Godot 3.5.3 Mono (macOS)
         run: |
           set -e
-          BASE="https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}-${GODOT_CHANNEL}"
-          ZIP="Godot_v${GODOT_VERSION}-${GODOT_CHANNEL}_mono_osx.universal.zip"
-          curl -sSL -o "$ZIP" "$BASE/$ZIP"
+          if [ -n "$GODOT_CUSTOM_BASE" ]; then
+            echo "Using custom ASTC-enabled Godot: $GODOT_CUSTOM_BASE"
+            BASE="$GODOT_CUSTOM_BASE"
+            ZIP="$GODOT_OSX_EDITOR_ASSET"
+          else
+            echo "Using upstream Godot (ASTC disabled)."
+            BASE="https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}-${GODOT_CHANNEL}"
+            ZIP="Godot_v${GODOT_VERSION}-${GODOT_CHANNEL}_mono_osx.universal.zip"
+          fi
+          curl -fsSL -o "$ZIP" "$BASE/$ZIP"
           unzip -q "$ZIP"
-          # The Mono macOS build ships as Godot_mono.app (the non-Mono one is Godot.app).
           test -x "Godot_mono.app/Contents/MacOS/Godot"
           test -d "Godot_mono.app/Contents/Resources/GodotSharp"
           echo "GODOT=$PWD/Godot_mono.app/Contents/MacOS/Godot" >> "$GITHUB_ENV"
@@ -101,40 +65,33 @@ jobs:
       - name: Install Godot export templates
         run: |
           set -e
-          BASE="https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}-${GODOT_CHANNEL}"
-          TPZ="Godot_v${GODOT_VERSION}-${GODOT_CHANNEL}_mono_export_templates.tpz"
-          curl -sSL -o "$TPZ" "$BASE/$TPZ"
+          if [ -n "$GODOT_CUSTOM_BASE" ]; then
+            BASE="$GODOT_CUSTOM_BASE"
+            TPZ="$GODOT_IOS_TEMPLATES_ASSET"
+          else
+            BASE="https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}-${GODOT_CHANNEL}"
+            TPZ="Godot_v${GODOT_VERSION}-${GODOT_CHANNEL}_mono_export_templates.tpz"
+          fi
+          curl -fsSL -o "$TPZ" "$BASE/$TPZ"
           TPL="$HOME/Library/Application Support/Godot/templates"
           mkdir -p "$TPL"
           rm -rf "$TPL/templates" "$TPL/${GODOT_VERSION}.${GODOT_CHANNEL}.mono"
           unzip -q "$TPZ" -d "$TPL"
           mv "$TPL/templates" "$TPL/${GODOT_VERSION}.${GODOT_CHANNEL}.mono"
-          # The iOS exporter needs the engine template, the Mono libs and the
-          # iOS BCL. Fail early (and clearly) if any of them is missing.
           test -f "$TPL/${GODOT_VERSION}.${GODOT_CHANNEL}.mono/iphone.zip"
           test -d "$TPL/${GODOT_VERSION}.${GODOT_CHANNEL}.mono/iphone-mono-libs"
           test -f "$TPL/${GODOT_VERSION}.${GODOT_CHANNEL}.mono/bcl/monotouch/mscorlib.dll"
           rm -f "$TPZ"
 
       - name: Cache Godot import data
-        # The import step re-imports thousands of assets on every run. Restore the
-        # previous .import cache so the editor only re-imports what changed, then
-        # save it back (actions/cache does that in its post step). Keyed on the
-        # asset *.import sidecars so a change to any asset invalidates the cache.
         uses: actions/cache@v4
         with:
           path: .import
-          key: godot-import-${{ runner.os }}-${{ env.GODOT_VERSION }}-${{ hashFiles('**/*.import') }}
+          key: godot-import-${{ runner.os }}-${{ env.GODOT_VERSION }}-astc-${{ hashFiles('**/*.import') }}
           restore-keys: |
             godot-import-${{ runner.os }}-${{ env.GODOT_VERSION }}-
 
       - name: Import project assets (generates .import data)
-        # Godot 3.x imports assets on a background thread. `--editor --quit`
-        # exits after the first frame and aborts that thread on a large project,
-        # leaving .import/ incomplete (missing .oggstr/.stex files). The export
-        # then fails with "Cannot open file 'res://.import/...'". Run the editor
-        # and wait for the import cache to settle before stopping it, retrying
-        # in case the editor exits early.
         run: |
           set -e
           ogg_total=$(find . -name '*.ogg' -not -path './.import/*' | wc -l | tr -d ' ')
@@ -175,7 +132,6 @@ jobs:
             fi
             echo "Asset import incomplete; retrying."
           done
-          # Fail fast (and clearly) if audio did not import.
           oggstr=$(ls .import/*.oggstr 2>/dev/null | wc -l | tr -d ' ')
           if [ "$oggstr" -lt "$ogg_total" ]; then
             echo "::error::Asset import is incomplete ($oggstr/$ogg_total ogg files); aborting."
@@ -183,13 +139,6 @@ jobs:
           fi
 
       - name: Provide GodotSharp assemblies for the C# build
-        # The Godot.NET.Sdk references
-        #   .mono/assemblies/$(GodotApiConfiguration)/GodotSharp.dll
-        # where GodotApiConfiguration is "Debug" for ExportDebug and "Release"
-        # for ExportRelease. The Godot editor only populates Debug during import,
-        # so without this an ExportRelease build fails with
-        # "The type or namespace name 'Godot' could not be found". Copy both the
-        # Debug and Release API assemblies (same as the Android workflow).
         run: |
           set -e
           for cfg in Debug Release ExportDebug ExportRelease; do
@@ -224,23 +173,15 @@ jobs:
           mkdir -p build/ios
           "$GODOT" --path . --audio-driver Dummy --export "$EXPORT_PRESET" "build/ios/PaperLily"
 
-          # Godot writes the Xcode project, engine xcframework, PCK and the
-          # AOT-compiled C# static library next to the export path.
           test -d "build/ios/PaperLily.xcodeproj"
           test -d "build/ios/PaperLily.xcframework"
           test -f "build/ios/PaperLily.pck"
           AOT_LIB="$(find build/ios -maxdepth 1 -type d -name 'lib-aot-*.xcframework' | head -1)"
           test -n "$AOT_LIB"
           echo "AOT library: $AOT_LIB"
-          # If AOT silently failed, dummy.cpp would not contain the driver code,
-          # and the app would try to JIT (not allowed on iOS).
           grep -q "gd_mono_setup_aot" "build/ios/PaperLily/dummy.cpp"
 
       - name: Allow both landscape orientations
-        # Godot 3.5.3's iOS exporter maps the integer project setting
-        # display/window/handheld/orientation through a string-only lookup, so
-        # "sensor landscape" (4) falls back to landscape-left. Patch the plist so
-        # the game can rotate to either landscape side, matching Android.
         run: |
           set -e
           python3 - <<'PY'
@@ -295,9 +236,6 @@ jobs:
           rm -rf build/ios/ipa
           ls -la build/ios/PaperLily-unsigned.ipa
 
-          # GitHub artifacts have a per-file limit. The game data is ~1.8 GB, so
-          # split the IPA if it gets close to 2 GB. To reassemble:
-          #   cat PaperLily-unsigned.ipa.part-* > PaperLily-unsigned.ipa
           IPA="build/ios/PaperLily-unsigned.ipa"
           if [ "$(stat -f%z "$IPA")" -gt 1950000000 ]; then
             rm -rf build/ios/ipa-parts

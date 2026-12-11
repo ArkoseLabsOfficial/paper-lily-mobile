@@ -1,5 +1,3 @@
-// The decompiler dropped the qualifying type names for Godot's nested enums.
-// These global aliases restore the names that the original source would have used.
 global using AlignEnum = Godot.Label.AlignEnum;
 global using GenEditState = Godot.PackedScene.GenEditState;
 global using LayoutPreset = Godot.Control.LayoutPreset;

@@ -1,16 +1,5 @@
 name: Android
 
-# Builds the Paper Lily mobile port's Android APK with Godot 3.5.3 (Mono).
-#
-# Builds always export a *release* APK (release assemblies).
-#
-# Optional repository secrets for a *properly signed* build:
-#   ANDROID_KEYSTORE_BASE64   base64 of the release keystore (.jks/.keystore)
-#   ANDROID_KEYSTORE_USER     keystore key alias
-#   ANDROID_KEYSTORE_PASSWORD keystore/key password
-#
-# If the secrets are absent the workflow still produces a release APK, signed
-# with the CI debug keystore (installable, but not suitable for a store upload).
 
 on:
   workflow_dispatch:
@@ -23,6 +12,11 @@ env:
   GODOT_VERSION: "3.5.3"
   GODOT_CHANNEL: "stable"
   EXPORT_PRESET: "Android"
+  GODOT_CUSTOM_BASE: "https://github.com/ArkoseLabsOfficial/godot-3-astc/releases/download/v3.5.3-astc"
+  GODOT_EDITOR_ASSET: "Godot_v3.5.3-stable_mono_linux_headless_64_astc.zip"
+  GODOT_EDITOR_DIR: "Godot_v3.5.3-stable_mono_linux_headless_64"
+  GODOT_EDITOR_BIN: "Godot_v3.5.3-stable_mono_linux_headless.64"
+  GODOT_TEMPLATES_ASSET: "Godot_v3.5.3-stable_mono_export_templates_astc.tpz"
 
 jobs:
   build:
@@ -32,13 +26,11 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
         with:
-          # The art/audio assets are large; keep them in Git LFS if possible.
           lfs: true
 
       - name: Setup .NET
         uses: actions/setup-dotnet@v4
         with:
-          # Verified against the .NET 10 SDK on the dev machine.
           dotnet-version: "10.0.x"
 
       - name: Setup Java
@@ -48,10 +40,6 @@ jobs:
           java-version: "17"
 
       - name: Set up Android SDK
-        # Do NOT use android-actions/setup-android@v3: it runs `sdkmanager tools`,
-        # a package that no longer exists, which fails the whole job. The
-        # ubuntu-latest image already ships a complete Android SDK, so just use
-        # it and install the build tools the exporter needs.
         run: |
           set -e
           SDK="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-/usr/local/lib/android/sdk}}"
@@ -61,8 +49,6 @@ jobs:
           fi
           echo "ANDROID_SDK_ROOT=$SDK" >> "$GITHUB_ENV"
           echo "ANDROID_HOME=$SDK" >> "$GITHUB_ENV"
-          # Put the SDK tools on PATH. The cmdline-tools directory is versioned
-          # (e.g. cmdline-tools/16.0), so match whatever exists.
           for d in "$SDK"/cmdline-tools/latest/bin "$SDK"/cmdline-tools/*/bin "$SDK"/platform-tools "$SDK"/build-tools/*; do
             if [ -d "$d" ]; then
               echo "$d" >> "$GITHUB_PATH"
@@ -108,19 +94,30 @@ jobs:
       - name: Install Godot 3.5.3 Mono (headless)
         run: |
           set -e
-          BASE="https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}-${GODOT_CHANNEL}"
-          ZIP="Godot_v${GODOT_VERSION}-${GODOT_CHANNEL}_mono_linux_headless_64.zip"
+          if [ -n "$GODOT_CUSTOM_BASE" ]; then
+            echo "Using custom ASTC-enabled Godot: $GODOT_CUSTOM_BASE"
+            BASE="$GODOT_CUSTOM_BASE"
+            ZIP="$GODOT_EDITOR_ASSET"
+          else
+            echo "Using upstream Godot (ASTC disabled)."
+            BASE="https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}-${GODOT_CHANNEL}"
+            ZIP="Godot_v${GODOT_VERSION}-${GODOT_CHANNEL}_mono_linux_headless_64.zip"
+          fi
           wget -q "$BASE/$ZIP"
           unzip -q "$ZIP"
-          mv "Godot_v${GODOT_VERSION}-${GODOT_CHANNEL}_mono_linux_headless_64" godot-mono
-          # Keep the GodotSharp folder next to the binary so the Mono editor works.
-          echo "GODOT=$PWD/godot-mono/Godot_v${GODOT_VERSION}-${GODOT_CHANNEL}_mono_linux_headless.64" >> "$GITHUB_ENV"
+          mv "$GODOT_EDITOR_DIR" godot-mono
+          echo "GODOT=$PWD/godot-mono/$GODOT_EDITOR_BIN" >> "$GITHUB_ENV"
 
       - name: Install Godot export templates
         run: |
           set -e
-          BASE="https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}-${GODOT_CHANNEL}"
-          TPZ="Godot_v${GODOT_VERSION}-${GODOT_CHANNEL}_mono_export_templates.tpz"
+          if [ -n "$GODOT_CUSTOM_BASE" ]; then
+            BASE="$GODOT_CUSTOM_BASE"
+            TPZ="$GODOT_TEMPLATES_ASSET"
+          else
+            BASE="https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}-${GODOT_CHANNEL}"
+            TPZ="Godot_v${GODOT_VERSION}-${GODOT_CHANNEL}_mono_export_templates.tpz"
+          fi
           wget -q "$BASE/$TPZ"
           mkdir -p "$HOME/.local/share/godot/templates"
           unzip -q "$TPZ" -d "$HOME/.local/share/godot/templates"
@@ -139,24 +136,14 @@ jobs:
           cp godot-mono/GodotSharp/Api/Release/*.dll ".mono/assemblies/ExportRelease/" 2>/dev/null || true
 
       - name: Cache Godot import data
-        # The import step re-imports thousands of assets on every run. Restore the
-        # previous .import cache so the editor only re-imports what changed, then
-        # save it back (actions/cache does that in its post step). Keyed on the
-        # asset *.import sidecars so a change to any asset invalidates the cache.
         uses: actions/cache@v4
         with:
           path: .import
-          key: godot-import-${{ runner.os }}-${{ env.GODOT_VERSION }}-${{ hashFiles('**/*.import') }}
+          key: godot-import-${{ runner.os }}-${{ env.GODOT_VERSION }}-astc-${{ hashFiles('**/*.import') }}
           restore-keys: |
             godot-import-${{ runner.os }}-${{ env.GODOT_VERSION }}-
 
       - name: Import project assets
-        # Godot 3.x imports assets on a background thread. `--editor --quit`
-        # exits after the first frame and aborts that thread on a large project,
-        # leaving .import/ incomplete (missing .oggstr/.stex files) and breaking
-        # the export with "Cannot open file 'res://.import/...'". Run the editor
-        # and wait for the import cache to settle before stopping it, retrying
-        # in case the editor exits early.
         run: |
           set -e
           ogg_total=$(find . -name '*.ogg' -not -path './.import/*' | wc -l | tr -d ' ')
@@ -197,8 +184,6 @@ jobs:
             fi
             echo "Asset import incomplete; retrying."
           done
-          # Fail fast (and clearly) if audio did not import, instead of shipping a
-          # silently silent build.
           oggstr=$(ls .import/*.oggstr 2>/dev/null | wc -l | tr -d ' ')
           if [ "$oggstr" -lt "$ogg_total" ]; then
             echo "::error::Asset import is incomplete ($oggstr/$ogg_total ogg files); aborting."
@@ -211,10 +196,6 @@ jobs:
           ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
         run: |
           set -e
-          # Always export a release build (release assemblies, `--export`).
-          # If a real signing keystore secret is present it is used below;
-          # otherwise the release APK is signed with the CI debug keystore so the
-          # workflow still produces an installable release build.
           echo "config=ExportRelease" >> "$GITHUB_OUTPUT"
           echo "flag=--export" >> "$GITHUB_OUTPUT"
           if [ -n "$ANDROID_KEYSTORE_BASE64" ]; then
@@ -227,10 +208,6 @@ jobs:
         run: dotnet build "Lacie Engine.sln" -c ${{ steps.mode.outputs.config }}
 
       - name: Point preset at the CI debug keystore
-        # The machine-local path committed in export_presets.cfg makes the build
-        # fail with "keystore incorrectly configured in the export preset".
-        # Point both keystores at the CI debug keystore; the signing step below
-        # overrides them again when a real signing secret is present.
         run: |
           set -e
           for kind in debug release; do
@@ -249,7 +226,6 @@ jobs:
         run: |
           set -e
           echo "$KEYSTORE_B64" | base64 -d > "$PWD/android.keystore"
-          # Point the export preset at the CI keystore instead of a local path.
           sed -i "s#^keystore/debug=.*#keystore/debug=\"$PWD/android.keystore\"#" export_presets.cfg
           sed -i "s#^keystore/debug_user=.*#keystore/debug_user=\"$KEYSTORE_USER\"#" export_presets.cfg
           sed -i "s#^keystore/debug_password=.*#keystore/debug_password=\"$KEYSTORE_PASSWORD\"#" export_presets.cfg

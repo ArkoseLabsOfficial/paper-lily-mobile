@@ -1569,7 +1569,6 @@ namespace LacieEngine.Mobile
 			else if (mode == ModeBoxPuzzle)
 			{
 				_controls.AddButton("boxPuzzle");
-				_controls.AddDPad("globalGame");
 			}
 			else if (mode == ModeInputCombination)
 			{

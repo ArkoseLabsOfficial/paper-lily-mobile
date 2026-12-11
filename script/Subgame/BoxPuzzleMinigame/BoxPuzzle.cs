@@ -33,6 +33,12 @@ namespace LacieEngine.Minigames
 
 		private byte[,] _grid;
 
+		private Vector2 _swipeStart;
+
+		private bool _swipeTracking;
+
+		private bool _swipeUsed;
+
 		[Export(PropertyHint.None, "")]
 		public string OnSuccessEvent { get; private set; }
 
@@ -157,11 +163,66 @@ namespace LacieEngine.Minigames
 
 		public override void _Input(InputEvent @event)
 		{
-			string input = Inputs.Handle(@event, Inputs.Processor.Minigame, HandledInputs);
-			if (input == null)
+			if (ProcessSwipe(@event))
 			{
 				return;
 			}
+			string input = Inputs.Handle(@event, Inputs.Processor.Minigame, HandledInputs);
+			if (input != null)
+			{
+				ProcessInput(input);
+			}
+		}
+
+		private bool ProcessSwipe(InputEvent @event)
+		{
+			if (@event is InputEventScreenTouch touch)
+			{
+				if (touch.Pressed)
+				{
+					_swipeStart = touch.Position;
+					_swipeTracking = true;
+					_swipeUsed = false;
+				}
+				else if (_swipeTracking)
+				{
+					_swipeTracking = false;
+					if (!_swipeUsed)
+					{
+						return TrySwipeMove(touch.Position - _swipeStart);
+					}
+				}
+			}
+			else if (@event is InputEventScreenDrag drag && _swipeTracking && !_swipeUsed)
+			{
+				return TrySwipeMove(drag.Position - _swipeStart);
+			}
+			return false;
+		}
+
+		private bool TrySwipeMove(Vector2 delta)
+		{
+			float threshold = Mathf.Max(40f, GetViewportRect().Size.x * 0.05f);
+			if (delta.Length() < threshold)
+			{
+				return false;
+			}
+			_swipeUsed = true;
+			string input;
+			if (Mathf.Abs(delta.x) > Mathf.Abs(delta.y))
+			{
+				input = ((delta.x > 0f) ? "input_right" : "input_left");
+			}
+			else
+			{
+				input = ((delta.y > 0f) ? "input_down" : "input_up");
+			}
+			ProcessInput(input);
+			return true;
+		}
+
+		private void ProcessInput(string input)
+		{
 			FindPlayer(out var x, out var y);
 			switch (input)
 			{

@@ -1,4 +1,4 @@
-// Water Mobile shader version 1.0 by DeepSeek
+// Water shader version 1.0 by Mono
 shader_type canvas_item;
 
 // Overall appearance
@@ -16,8 +16,6 @@ uniform bool water_still = false;
 uniform float sparkle_amount = 2.8;
 uniform float sparkle_speed = 0.1;
 uniform float fps_limit = 12.0; // I recommend either 12 or 8
-// Enabled from Initializer on low-end mobile GPUs: skips the sparkle pass and
-// one noise sample to roughly halve the per-pixel cost of the water shader.
 uniform bool mobile = false;
 
 // Textures for technical purposes
@@ -28,8 +26,6 @@ uniform sampler2D cel_scale;
 
 uniform mat4 camera_matrix;
 
-// See sfx_water_mobile.gdshader. 0 = local, 1 = WORLD_MATRIX (camera), 2 = undo camera (world, default),
-// 3 = inside the fragment from FRAGCOORD (continuous across quadrants).
 uniform float coord_mode = 2.0;
 
 varying vec2 vert;
@@ -92,12 +88,6 @@ float get_blob_noise_value(vec2 at, vec2 flow_dir, float time) {
 }
 
 
-// Inlined water_cel_scale.png (128x2, nearest sampling). The original lookup
-// sampled a compressed/uncompressed LUT texture; if the sampler is lost or
-// decoded differently (seen on some mobile GLES3 drivers) it reads as white and
-// saturates the shine, turning the whole water surface white.
-//   row 0 (blobs):    0 until 44/128, +9/255 from 44/128, +8/255 from 55/128
-//   row 1 (sparkles): 0 until 111/128, +56/255 from 111/128, +122/255 from 122/128
 float cel_blob(float x) {
 	return step(0.34375, x) * 0.0352941 + step(0.4296875, x) * 0.0313725;
 }
@@ -140,8 +130,6 @@ void fragment() {
 
         // Below the surface.
         if (mobile) {
-            // Reading SCREEN_TEXTURE forces a full-screen copy every frame, which
-            // is expensive on low-end mobile GPUs. Only used if a material opts in.
             COLOR = water_color;
         } else {
             vec4 refraction = texture(SCREEN_TEXTURE, SCREEN_UV + displacement); // Different zoom factors may affect this effect. Needs further research.
@@ -203,7 +191,6 @@ void fragment() {
         sparkle_light = lifetime_value * noise_at_center * visibility;
         // Done with making sparkles.
 
-        // apply cel "shading" (LUT inlined above).
         blob_light = cel_blob(blob_light);
         sparkle_light = cel_sparkle(sparkle_light);
         

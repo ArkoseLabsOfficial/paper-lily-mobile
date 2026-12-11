@@ -232,5 +232,6 @@ common/physics_jitter_fix=0.0
 
 quality/intended_usage/framebuffer_allocation=0
 quality/intended_usage/framebuffer_allocation.mobile=1
+vram_compression/import_astc=true
 batching/precision/uv_contract=true
 quality/2d/use_pixel_snap=false
