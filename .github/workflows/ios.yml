@@ -13,7 +13,7 @@ env:
   GODOT_CHANNEL: "stable"
   EXPORT_PRESET: "iOS"
   DEFAULT_BUNDLE_ID: "com.arkoselabs.lacieengine"
-  DEFAULT_TEAM_ID: "ABCDE12345"
+  DEFAULT_TEAM_ID: ""
   GODOT_CUSTOM_BASE: "https://github.com/ArkoseLabsOfficial/godot-3-astc/releases/download/v3.5.3-astc"
   GODOT_OSX_EDITOR_ASSET: "Godot_v3.5.3-stable_mono_osx.universal_astc.zip"
   GODOT_IOS_TEMPLATES_ASSET: "Godot_v3.5.3-stable_mono_export_templates_astc.tpz"
@@ -58,6 +58,7 @@ jobs:
           unzip -q "$ZIP"
           test -x "Godot_mono.app/Contents/MacOS/Godot"
           test -d "Godot_mono.app/Contents/Resources/GodotSharp"
+          codesign --force --deep --sign - Godot_mono.app >/dev/null 2>&1 || true
           echo "GODOT=$PWD/Godot_mono.app/Contents/MacOS/Godot" >> "$GITHUB_ENV"
           echo "GSHARP=$PWD/Godot_mono.app/Contents/Resources/GodotSharp" >> "$GITHUB_ENV"
           rm -f "$ZIP"
@@ -171,7 +172,9 @@ jobs:
           set -e
           rm -rf build/ios
           mkdir -p build/ios
-          "$GODOT" --path . --audio-driver Dummy --export "$EXPORT_PRESET" "build/ios/PaperLily"
+          if ! "$GODOT" --path . --audio-driver Dummy --export "$EXPORT_PRESET" "build/ios/PaperLily"; then
+            echo "::warning::Godot's built-in Xcode archive failed (it needs a signing identity, which we do not have). The project, xcframework and AOT libs are written before that step, so continuing and building the app unsigned below."
+          fi
 
           test -d "build/ios/PaperLily.xcodeproj"
           test -d "build/ios/PaperLily.xcframework"
@@ -216,11 +219,12 @@ jobs:
             IPHONEOS_DEPLOYMENT_TARGET=12.0 \
             CODE_SIGNING_ALLOWED=NO \
             CODE_SIGNING_REQUIRED=NO \
-            CODE_SIGN_STYLE=Manual \
-            CODE_SIGN_IDENTITY= \
-            CODE_SIGN_ENTITLEMENTS= \
-            DEVELOPMENT_TEAM= \
-            PROVISIONING_PROFILE_SPECIFIER= \
+            CODE_SIGN_STYLE=Automatic \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGN_ENTITLEMENTS="" \
+            DEVELOPMENT_TEAM="" \
+            PROVISIONING_PROFILE_SPECIFIER="" \
+            OTHER_CODE_SIGN_FLAGS="" \
             build
 
       - name: Package unsigned IPA
