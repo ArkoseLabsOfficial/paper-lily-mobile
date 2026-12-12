@@ -103,9 +103,19 @@ jobs:
             BASE="https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}-${GODOT_CHANNEL}"
             ZIP="Godot_v${GODOT_VERSION}-${GODOT_CHANNEL}_mono_linux_headless_64.zip"
           fi
-          wget -q "$BASE/$ZIP"
-          unzip -q "$ZIP"
-          mv "$GODOT_EDITOR_DIR" godot-mono
+          mkdir -p godot-dl
+          wget -q "$BASE/$ZIP" -O godot-dl/editor.zip
+          unzip -q -o godot-dl/editor.zip -d godot-dl/editor
+          BIN="$(find godot-dl/editor -maxdepth 3 -type f -name "$GODOT_EDITOR_BIN" | head -1)"
+          if [ -z "$BIN" ]; then
+            echo "::error::Godot binary '$GODOT_EDITOR_BIN' not found inside $ZIP"
+            find godot-dl/editor -maxdepth 3 -print
+            exit 1
+          fi
+          rm -rf godot-mono
+          mv "$(dirname "$BIN")" godot-mono
+          test -x "godot-mono/$GODOT_EDITOR_BIN"
+          test -d "godot-mono/GodotSharp"
           echo "GODOT=$PWD/godot-mono/$GODOT_EDITOR_BIN" >> "$GITHUB_ENV"
 
       - name: Install Godot export templates
