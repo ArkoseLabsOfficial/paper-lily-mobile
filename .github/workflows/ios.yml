@@ -168,11 +168,16 @@ jobs:
           grep -E '^application/(identifier|app_store_team_id)=' export_presets.cfg
 
       - name: Export iOS Xcode project (runs the Mono AOT step)
+        env:
+          MONO_LOG_LEVEL: debug
+          MONO_LOG_MASK: dll
         run: |
           set -e
           rm -rf build/ios
           mkdir -p build/ios
-          "$GODOT" --path . --audio-driver Dummy --export "$EXPORT_PRESET" "build/ios/PaperLily"
+          if ! "$GODOT" --path . --audio-driver Dummy --export "$EXPORT_PRESET" "build/ios/PaperLily"; then
+            echo "::warning::Godot's built-in Xcode archive failed (it needs a signing identity, which we do not have). The project, xcframework and AOT libs are written before that step, so continuing and building the app unsigned below."
+          fi
 
           test -d "build/ios/PaperLily.xcodeproj"
           test -d "build/ios/PaperLily.xcframework"
@@ -181,6 +186,15 @@ jobs:
           test -n "$AOT_LIB"
           echo "AOT library: $AOT_LIB"
           grep -q "gd_mono_setup_aot" "build/ios/PaperLily/dummy.cpp"
+
+      - name: Show mono log
+        if: always()
+        run: |
+          LOGDIR="$HOME/Library/Application Support/Godot/mono/mono_logs"
+          ls -la "$LOGDIR" 2>/dev/null || true
+          LOG="$(ls -t "$LOGDIR"/*.log 2>/dev/null | head -1)"
+          echo "mono log: ${LOG:-none}"
+          if [ -n "$LOG" ]; then tail -400 "$LOG"; fi
 
       - name: Allow both landscape orientations
         run: |
@@ -217,12 +231,11 @@ jobs:
             IPHONEOS_DEPLOYMENT_TARGET=12.0 \
             CODE_SIGNING_ALLOWED=NO \
             CODE_SIGNING_REQUIRED=NO \
-            CODE_SIGN_STYLE=Automatic \
-            CODE_SIGN_IDENTITY="" \
-            CODE_SIGN_ENTITLEMENTS="" \
-            DEVELOPMENT_TEAM="" \
-            PROVISIONING_PROFILE_SPECIFIER="" \
-            OTHER_CODE_SIGN_FLAGS="" \
+            CODE_SIGN_STYLE=Manual \
+            CODE_SIGN_IDENTITY= \
+            CODE_SIGN_ENTITLEMENTS= \
+            DEVELOPMENT_TEAM= \
+            PROVISIONING_PROFILE_SPECIFIER= \
             build
 
       - name: Package unsigned IPA
